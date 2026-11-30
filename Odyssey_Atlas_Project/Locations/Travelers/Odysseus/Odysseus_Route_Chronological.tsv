@@ -1,0 +1,68 @@
+//This is what actually happens.
+
+Order	ID	Label	Kind	RouteGroup
+1	16	Troy	cities	Wanderings
+2	58	Ismarus	cities	Wanderings
+3	59	Land of the Lotus-Eaters	cities	Wanderings
+4	60	Land of the Cyclopes	cities	Wanderings
+5	61	Goat Island	islands	Wanderings
+6	62	Goat Island Harbor	harbors	Wanderings
+7	63	Cyclops Cave	misc_landmarks	Wanderings
+8	64	Aeolia	islands	Wanderings
+9	65	Home of Aeolus	cities	Wanderings
+10	92	Coast of Ithaca	coastlines	NearHome
+11	107	Aeolia (Second Visit)	islands	Wanderings
+12	108	Home of Aeolus (Second Visit)	cities	Wanderings
+13	66	Telepylus	cities	Wanderings
+14	67	Laestrygonian Harbor	harbors	Wanderings
+15	68	Land of the Laestrygonians	cities	Wanderings
+16	69	Aeaea	islands	Circe
+17	70	House of Circe	misc_landmarks	Circe
+
+18	72	Shore of Oceanus	coastlines	Underworld
+19	71	Cimmeria	realms	Underworld
+20	40	Oceanus	realms	Underworld
+21	75	Underworld Trench	misc_landmarks	Underworld
+22	74	Erebus	realms	Underworld
+23	73	Hades	realms	Underworld
+24	76	House of Hades	misc_landmarks	Underworld
+25	102	Meadow of Asphodel	misc_landmarks	Underworld
+
+26	109	Aeaea (Return)	islands	Circe
+27	77	Island of the Sirens	misc_landmarks	ReturnVoyage
+28	78	Passage of Scylla and Charybdis	sea-passages	ReturnVoyage
+29	79	Scylla	misc_landmarks	ReturnVoyage
+30	80	Charybdis	misc_landmarks	ReturnVoyage
+31	81	Thrinacia	islands	ReturnVoyage
+32	82	Thrinacian Harbor	harbors	ReturnVoyage
+33	83	Helios Pastures	misc_landmarks	ReturnVoyage
+
+34	1	Ogygia	islands	Calypso
+
+35	55	Ogygia-to-Scheria Route	sea-passages	ReturnHome
+36	47	Scherian Coast	coastlines	ReturnHome
+37	48	Scherian River Mouth	coastlines	ReturnHome
+38	50	Athena Grove	misc_landmarks	ReturnHome
+39	46	Phaeacian City	cities	ReturnHome
+40	51	Palace of Alcinous	misc_landmarks	ReturnHome
+41	49	Phaeacian Harbor	harbors	ReturnHome
+42	45	Scheria	islands	ReturnHome
+43	52	Land of the Phaeacians	cities	ReturnHome
+44	57	Scherian Sea Lanes	sea-passages	ReturnHome
+45	56	Phaeacian Convoy Route	sea-passages	ReturnHome
+
+46	2	Ithaca	cities	Homecoming
+47	84	Phorcys Harbor	harbors	Homecoming
+48	85	Cave of the Naiads	misc_landmarks	Homecoming
+49	86	Olive Tree of Athena	misc_landmarks	Homecoming
+50	87	Raven's Crag	misc_landmarks	Homecoming
+51	88	Spring of Arethusa	misc_landmarks	Homecoming
+52	91	Eumaeus' Farmstead	misc_landmarks	Homecoming
+53	98	Assembly Road to Town	misc_landmarks	Homecoming
+54	94	Fountain of Ithaca	misc_landmarks	Homecoming
+55	97	Goatherd's Route	misc_landmarks	Homecoming
+56	99	Outer Court of Odysseus' House	misc_landmarks	Homecoming
+57	96	Stone Threshold of Odysseus' Hall	misc_landmarks	Homecoming
+58	100	Cloister Court	misc_landmarks	Homecoming
+59	106	Store Room of Odysseus' House	misc_landmarks	Homecoming
+60	95	Farm of Laertes	misc_landmarks	Restoration

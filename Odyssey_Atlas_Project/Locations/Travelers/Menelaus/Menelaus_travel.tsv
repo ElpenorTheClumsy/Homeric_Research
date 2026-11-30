@@ -1,0 +1,37 @@
+// Empty fields marked with '-'
+// Direction, WindDirection, Duration are *from* the previous place.
+// Kind: realms, cities, islands, coastlines, harbors, sea-passages, misc_landmarks
+// Units for Direction, WindDirction: ??
+// Units for Duration: ??
+
+//TRAVEL FOR MENELAUS
+
+ID	Kind	Label	World	Navigation	Citation	Direction	WindDirection
+17	cities	Tenedos	Real	Stopping point after departure from Troy	3.151-183	-	-
+18	islands	Lesbos	Real	Route decision point during return	3.151-183	-	-
+19	islands	Chios	Real	Navigation marker during return	3.151-183	-	-
+20	misc_landmarks	Psyra	Real	Landmark near Chios	3.151-183	-	-
+21	misc_landmarks	Mimas Headland	Real	Headland used in route decision	3.151-183	-	-
+22	islands	Euboea	Real	Destination reached with favorable winds	3.151-183	westward	fair wind
+23	cities	Geraistos	Real	Port reached after crossing to Euboea	3.151-183	-	fair wind
+24	cities	Argos	Real	Associated destination of returning Greeks	3.151-183	-	-
+25	cities	Cyprus	Real	Visited during wanderings	4.76-112	-	-
+26	cities	Phoenicia	Real	Visited during wanderings	4.76-112	-	-
+27	cities	Egypt	Real	Major destination during wanderings	4.76-112	-	-
+28	cities	Libya	Real	Visited during wanderings	4.76-112	-	-
+29	islands	Pharos	Real	Island off Egypt where fleet was trapped	4.351-381	off Egypt	-
+30	harbors	Pharos Harbor	Real	Watering harbor for ships	4.351-381	-	-
+31	sea-passages	Pharos Waters	Real	Becalmed for twenty days	4.351-381	-	no wind
+32	realms	Sea of Proteus	Myth	Domain of Proteus	4.382-570	-	-
+33	misc_landmarks	Proteus Cave	Myth	Cave associated with Proteus	4.398-424	-	-
+34	misc_landmarks	Cape Malea	Real	Storm scatters fleets here	4.276-308	around Malea	gale
+35	cities	Crete	Real	Fleet driven here by storm	4.276-308	south	gale
+36	misc_landmarks	River Iardanos	Real	River landmark on Cretan coast	4.276-308	-	south wind
+37	cities	Gortyn	Real	Coastal landmark on Crete	4.276-308	-	south wind
+38	cities	Phaistos	Real	Nearby coastal region	4.276-308	-	south wind
+39	realms	Elysium	Cosmic	Promised destination after death	4.554-566	at world's end	west wind
+40	realms	Oceanus	Cosmic	Cosmic boundary associated with Elysium	4.554-566	-	west wind
+15	cities	Lacedaemon	Real	Referenced as Menelaus' residence visited by Telemachus	5.15-20	-	-
+15	cities	Lacedaemon	Real	Telemachus departs from Menelaus' court	15.1-43	westward	-
+15	cities	Lacedaemon	Real	Referenced in account of Iphitus and Odysseus	21.10-15	-	-
+39	realms	Elysium	Cosmic	Referenced as Menelaus' destined resting place	24.80-95	-	-

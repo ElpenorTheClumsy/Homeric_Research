@@ -1,0 +1,702 @@
+/* ==========================================================================
+   THE ODYSSEY INTERACTIVE ATLAS — MAP CANVAS & MARKER SYMBOLOGY (map.css)
+   ========================================================================== */
+
+.map-container {
+  flex: 1;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  /* Dark cartographer's desk backdrop surrounding the framed atlas page */
+  background: radial-gradient(circle at 50% 45%, #121c22 0%, #090e13 100%);
+  user-select: none;
+}
+
+.map-canvas {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  cursor: grab;
+}
+
+.map-canvas:active {
+  cursor: grabbing;
+}
+
+/* SVG Root inside Map Engine */
+.atlas-svg-root {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ==========================================================================
+   BASEMAP FEATURES — PAINTED 3D SHADED-RELIEF RPG ATLAS + CRISP SHORELINE INK
+   ========================================================================== */
+.basemap-relief-image {
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.basemap-real-coastline {
+  fill: none;
+  stroke: rgba(24, 18, 12, 0.55);
+  stroke-width: 0.9px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.basemap-hybrid-anchor {
+  fill: none;
+  stroke: rgba(45, 32, 16, 0.65);
+  stroke-width: 1.0px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-mythic-island {
+  fill: none;
+  stroke: rgba(68, 44, 16, 0.62);
+  stroke-width: 1.0px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.basemap-mythic-hub {
+  fill: none;
+  stroke: rgba(217, 119, 6, 0.72);
+  stroke-width: 1.3px;
+  vector-effect: non-scaling-stroke;
+}
+
+.basemap-mythic-liminal {
+  fill: none;
+  stroke: rgba(56, 189, 248, 0.75);
+  stroke-width: 1.3px;
+  stroke-dasharray: 5 2;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Intricate World-Edge Antique Atlas Frame Border (Degree Neatline + Corner Medallions) */
+.atlas-world-frame {
+  pointer-events: none;
+}
+
+.atlas-frame-band {
+  fill: #24190e;
+}
+
+.atlas-frame-bar-gold {
+  fill: #c9a45c;
+  opacity: 0.78;
+}
+
+.atlas-frame-bar-dark {
+  fill: #3a2918;
+  opacity: 0.9;
+}
+
+.atlas-frame-outer {
+  fill: none;
+  stroke: #5e4425;
+  stroke-width: 2.2px;
+  vector-effect: non-scaling-stroke;
+}
+
+.atlas-frame-inner {
+  fill: none;
+  stroke: #e2be74;
+  stroke-width: 1.25px;
+  opacity: 0.9;
+  vector-effect: non-scaling-stroke;
+}
+
+.atlas-frame-corner-box {
+  fill: #24190e;
+  stroke: #e2be74;
+  stroke-width: 1.1px;
+  vector-effect: non-scaling-stroke;
+}
+
+.atlas-frame-stud {
+  fill: #e8c77b;
+  stroke: #2c1e10;
+  stroke-width: 0.6px;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Engraved Compass Rose */
+.atlas-compass-rose {
+  pointer-events: none;
+  opacity: 0.62;
+}
+
+.compass-ring-outer {
+  fill: rgba(11, 32, 42, 0.28);
+  stroke: #d6b26a;
+  stroke-width: 1.1px;
+  vector-effect: non-scaling-stroke;
+}
+
+.compass-ring-inner {
+  fill: none;
+  stroke: rgba(214, 178, 106, 0.55);
+  stroke-width: 0.7px;
+  stroke-dasharray: 2 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.compass-needle-n {
+  fill: #e6c67c;
+  stroke: #24190d;
+  stroke-width: 0.6px;
+  vector-effect: non-scaling-stroke;
+}
+
+.compass-needle-s {
+  fill: rgba(214, 178, 106, 0.45);
+  stroke: #d6b26a;
+  stroke-width: 0.6px;
+  vector-effect: non-scaling-stroke;
+}
+
+.compass-needle-minor {
+  fill: rgba(214, 178, 106, 0.35);
+}
+
+.compass-hub {
+  fill: #1b2830;
+  stroke: #e6c67c;
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+}
+
+.compass-cardinal {
+  font-family: var(--font-display);
+  font-size: 9px;
+  font-weight: 700;
+  fill: #e6c67c;
+  text-anchor: middle;
+}
+
+/* Nested Topographic Elevation Contours (Lowland Green -> Foothill Ochre -> Highland Umber) */
+.basemap-topo-elev-1 {
+  fill: #c3be86;
+  stroke: rgba(74, 60, 38, 0.45);
+  stroke-width: 0.75px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-topo-elev-2 {
+  fill: #b0986a;
+  stroke: rgba(68, 49, 28, 0.55);
+  stroke-width: 0.75px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-cosmic-topo-1 {
+  fill: rgba(109, 88, 148, 0.28);
+  stroke: rgba(196, 181, 253, 0.35);
+  stroke-width: 0.75px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-cosmic-topo-2 {
+  fill: rgba(139, 92, 246, 0.22);
+  stroke: rgba(216, 180, 254, 0.42);
+  stroke-width: 0.75px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-modern-ghost {
+  fill: none;
+  stroke: #e2e8f0;
+  stroke-width: 1.1px;
+  stroke-dasharray: 5 4;
+  opacity: 0.26;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+/* Smooth Open-Curve River Oceanus (Zero Holes, Zero Self-Intersection) */
+.basemap-oceanus-glow {
+  fill: none;
+  stroke: url(#oceanusStreamGrad);
+  stroke-width: 11px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.42;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-oceanus-current {
+  fill: none;
+  stroke: #7dd3fc;
+  stroke-width: 2.2px;
+  stroke-dasharray: 8 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.88;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+/* Turquoise Shallow Coastal Shelf & Concentric Shoreline Ripples */
+.coastline-water-ripple-outer {
+  fill: none;
+  stroke: rgba(147, 213, 238, 0.26);
+  stroke-width: 9.5px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.coastline-water-ripple-inner {
+  fill: none;
+  stroke: rgba(191, 232, 247, 0.44);
+  stroke-width: 4.0px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+/* Hand-Drawn Illustrated Terrain Flourishes (Mountains, Sacred Forests, Whirlpool, Waves) */
+.terrain-mountain-stroke {
+  fill: none;
+  stroke: #6b4e31;
+  stroke-width: 1.25px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.terrain-mountain-shade {
+  fill: rgba(107, 78, 49, 0.25);
+  pointer-events: none;
+}
+
+.terrain-forest-canopy {
+  fill: rgba(45, 106, 79, 0.22);
+  stroke: rgba(45, 106, 79, 0.58);
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.terrain-whirlpool-spiral {
+  fill: none;
+  stroke: #0284c7;
+  stroke-width: 1.35px;
+  stroke-dasharray: 3 1.5;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.terrain-sea-wave {
+  fill: none;
+  stroke: rgba(191, 232, 247, 0.34);
+  stroke-width: 1.1px;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.basemap-cosmic-zone-1 {
+  fill: rgba(58, 46, 82, 0.30);
+  stroke: none;
+}
+
+.basemap-cosmic-zone-2 {
+  fill: rgba(39, 27, 66, 0.42);
+  stroke: none;
+}
+
+.basemap-cosmic-zone-3 {
+  fill: rgba(26, 17, 48, 0.50);
+  stroke: none;
+}
+
+.basemap-cosmic-zone-4 {
+  fill: rgba(15, 9, 28, 0.64);
+  stroke: none;
+}
+
+/* Realistic Sculpted Cosmic Continents & Islands (Crisp Shoreline Accents over Painted Relief) */
+.basemap-cosmic-island {
+  fill: none;
+  stroke-width: 1.0px;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.basemap-cosmic-land-1 {
+  stroke: rgba(167, 139, 250, 0.45);
+}
+
+.basemap-cosmic-land-2 {
+  stroke: rgba(139, 92, 246, 0.42);
+}
+
+.basemap-cosmic-land-3 {
+  stroke: rgba(196, 181, 253, 0.45);
+}
+
+.basemap-cosmic-land-4 {
+  stroke: rgba(225, 29, 72, 0.45);
+}
+
+.basemap-cosmic-elysium {
+  stroke: rgba(251, 191, 36, 0.78);
+  stroke-width: 1.3px;
+}
+
+.coastline-cosmic-ripple-outer {
+  fill: none;
+  stroke: rgba(139, 92, 246, 0.14);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.coastline-cosmic-ripple-inner {
+  fill: none;
+  stroke: rgba(167, 139, 250, 0.26);
+  stroke-width: 3.4px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+/* Graticule & Realm Watermarks */
+.graticule-line {
+  stroke: rgba(186, 224, 245, 0.08);
+  stroke-width: 0.7px;
+  stroke-dasharray: 3 4;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.realm-watermark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  pointer-events: none;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: rgba(7, 17, 23, 0.72);
+  stroke-width: 2.2px;
+  vector-effect: non-scaling-stroke;
+}
+
+.watermark-human {
+  fill: rgba(234, 248, 238, 0.56);
+}
+
+.watermark-wonder {
+  fill: rgba(252, 234, 182, 0.58);
+}
+
+.watermark-cosmic {
+  fill: rgba(224, 206, 255, 0.56);
+}
+
+.threshold-label-light {
+  fill: #bae6fd;
+  stroke: rgba(8, 16, 24, 0.92);
+}
+
+/* ==========================================================================
+   THRESHOLD & LIMINAL OVERLAYS (thresholdPane)
+   ========================================================================== */
+.threshold-malea-arc {
+  fill: none;
+  stroke: #b8332a;
+  stroke-width: 2.2px;
+  stroke-dasharray: 7 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.threshold-scheria-halo {
+  fill: rgba(37, 99, 235, 0.08);
+  stroke: #2563eb;
+  stroke-width: 2px;
+  stroke-dasharray: 6 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.threshold-aeaea-rose {
+  fill: rgba(217, 119, 6, 0.08);
+  stroke: #d97706;
+  stroke-width: 1.6px;
+  stroke-dasharray: 4 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.threshold-label {
+  font-family: var(--font-display);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  fill: #f3dfb6;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: rgba(8, 18, 24, 0.92);
+  stroke-width: 2.8px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+/* ==========================================================================
+   ROUTE POLYLINES & ANIMATION (routePane)
+   ========================================================================== */
+.route-segment {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  transition: opacity 0.2s ease, stroke-width 0.15s ease;
+}
+
+.route-segment:hover {
+  stroke-width: 4.5px !important;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8));
+}
+
+.route-odysseus {
+  stroke: var(--route-odysseus);
+  stroke-width: 2.8px;
+}
+
+.route-odysseus.is-flashback {
+  stroke-dasharray: 8 4;
+}
+
+.route-telemachus {
+  stroke: var(--route-telemachus);
+  stroke-width: 2.5px;
+}
+
+.route-menelaus {
+  stroke: var(--route-menelaus);
+  stroke-width: 2.4px;
+}
+
+.route-menelaus.is-prophetic {
+  stroke: #eab308;
+  stroke-dasharray: 4 4;
+  stroke-width: 2.2px;
+}
+
+.route-suitors {
+  stroke: var(--route-suitors);
+  stroke-dasharray: 5 3;
+  stroke-width: 2.2px;
+}
+
+.route-referenced-past {
+  stroke: var(--route-past);
+  stroke-dasharray: 3 4;
+  stroke-width: 1.8px;
+}
+
+.route-sea-passage {
+  stroke: #0284c7;
+  stroke-width: 3.4px;
+  stroke-dasharray: 10 4;
+  opacity: 0.85;
+}
+
+.route-segment.dimmed {
+  opacity: 0.16;
+}
+
+.route-segment.cumulative-past {
+  opacity: 0.52;
+}
+
+.route-segment.active-highlight {
+  stroke-width: 4.2px;
+  filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.85));
+}
+
+/* Narrator Frame Anchor Pulse (Scheria in Books 9-12, Sparta in Book 4) */
+@keyframes narratorPulse {
+  0% { r: 14px; opacity: 0.95; }
+  100% { r: 34px; opacity: 0; }
+}
+
+.narrator-anchor-pulse {
+  fill: none;
+  stroke: #f59e0b;
+  stroke-width: 2.5px;
+  animation: narratorPulse 2s infinite ease-out;
+  pointer-events: none;
+}
+
+/* Stationary Story Event Beacon Pulse */
+@keyframes beaconPulse {
+  0% { transform: scale(0.9); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.65; }
+  100% { transform: scale(0.9); opacity: 1; }
+}
+
+.story-event-beacon {
+  fill: rgba(250, 204, 21, 0.28);
+  stroke: #eab308;
+  stroke-width: 2.5px;
+  animation: beaconPulse 1.5s infinite ease-in-out;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   LOCATION MARKERS, CONFIDENCE RINGS & SPIDERFIER (markerPane & labelPane)
+   ========================================================================== */
+.atlas-marker-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.atlas-marker-node:hover {
+  filter: brightness(1.15) drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+}
+
+.atlas-marker-node.dimmed {
+  opacity: 0.22;
+}
+
+.atlas-marker-node.selected .marker-core {
+  stroke: #fef08a;
+  stroke-width: 3px;
+  filter: drop-shadow(0 0 8px rgba(250, 204, 21, 0.95));
+}
+
+.spider-spoke-line {
+  stroke: #e6c67c;
+  stroke-width: 1.4px;
+  stroke-dasharray: 3 2;
+  pointer-events: none;
+}
+
+.marker-label {
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  fill: #faf3e0;
+  paint-order: stroke;
+  stroke: rgba(8, 18, 24, 0.94);
+  stroke-width: 3.4px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.marker-label.label-cosmic {
+  fill: #e9d5ff;
+  stroke: rgba(12, 8, 26, 0.94);
+  stroke-width: 3.4px;
+}
+
+.marker-label.label-level-2,
+.marker-label.label-level-3 {
+  font-family: var(--font-serif);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.marker-citation-pill {
+  font-family: var(--font-sans);
+  font-size: 9.5px;
+  font-weight: 600;
+  fill: #e5cfa0;
+  paint-order: stroke;
+  stroke: rgba(8, 18, 24, 0.92);
+  stroke-width: 2.6px;
+  pointer-events: none;
+}
+
+.marker-citation-pill.label-cosmic {
+  fill: #d8b4fe;
+  stroke: rgba(12, 8, 26, 0.94);
+}
+
+/* ==========================================================================
+   FLOATING MAP CONTROLS & STATUS PILL
+   ========================================================================== */
+.map-floating-controls {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 800;
+}
+
+.map-ctrl-btn {
+  width: 34px;
+  height: 34px;
+  background: var(--panel-bg);
+  color: var(--ink-primary);
+  border: 1.5px solid var(--bronze-border);
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.14s ease;
+}
+
+.map-ctrl-btn:hover {
+  background: var(--bronze-gold);
+  color: #1a120c;
+}
+
+.map-status-pill {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(30, 22, 16, 0.86);
+  color: #e6d7b8;
+  border: 1px solid rgba(184, 139, 74, 0.5);
+  border-radius: 16px;
+  padding: 4px 14px;
+  font-size: 11.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 800;
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.status-sep {
+  color: var(--bronze-gold);
+}

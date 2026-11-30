@@ -1,0 +1,32 @@
+Order	ID	Label	Kind	RouteGroup	BookRange
+1	15	Lacedaemon	cities	FrameStory	4
+
+2	16	Troy	cities	HomecomingBackstory	4
+3	17	Tenedos	cities	HomecomingBackstory	4
+4	18	Lesbos	islands	HomecomingBackstory	4
+5	19	Chios	islands	HomecomingBackstory	4
+6	20	Psyra	misc_landmarks	HomecomingBackstory	4
+7	21	Mimas Headland	misc_landmarks	HomecomingBackstory	4
+8	22	Euboea	islands	HomecomingBackstory	4
+9	23	Geraistos	cities	HomecomingBackstory	4
+10	24	Argos	cities	HomecomingBackstory	4
+
+11	34	Cape Malea	misc_landmarks	Wanderings	4
+12	35	Crete	cities	Wanderings	4
+13	36	River Iardanos	misc_landmarks	Wanderings	4
+14	37	Gortyn	cities	Wanderings	4
+15	38	Phaistos	cities	Wanderings	4
+
+16	25	Cyprus	cities	Wanderings	4
+17	26	Phoenicia	cities	Wanderings	4
+18	27	Egypt	cities	Wanderings	4
+19	28	Libya	cities	Wanderings	4
+
+20	29	Pharos	islands	ProteusEpisode	4
+21	30	Pharos Harbor	harbors	ProteusEpisode	4
+22	31	Pharos Waters	sea-passages	ProteusEpisode	4
+23	32	Sea of Proteus	realms	ProteusEpisode	4
+24	33	Proteus Cave	misc_landmarks	ProteusEpisode	4
+
+25	40	Oceanus	realms	ProteusProphecy	4
+26	39	Elysium	realms	ProteusProphecy	4

@@ -1,0 +1,26 @@
+Order	ID	Label	Kind	RouteGroup	BookRange
+1	12	Ithacan Shore	coastlines	Journey	2
+2	11	Ithaca Harbor	harbors	Journey	2
+3	13	Pylian Shore	coastlines	Journey	3
+4	3	Pylos	cities	Journey	3
+5	14	Pherae	cities	Journey	3
+6	15	Lacedaemon	cities	Journey	4
+
+7	41	Asteris	islands	AmbushSubplot	4-15
+8	42	Asteris Harbors	harbors	AmbushSubplot	4-15
+9	43	Strait of Ithaca and Samos	sea-passages	AmbushSubplot	4-15
+
+10	14	Pherae	cities	Return	15
+11	3	Pylos	cities	Return	15
+12	92	Coast of Ithaca	coastlines	Return	15
+13	2	Ithaca	cities	Return	15
+
+14	89	Hill of Hermes	misc_landmarks	Homecoming	16
+15	91	Eumaeus' Farmstead	misc_landmarks	Homecoming	16
+
+16	99	Outer Court of Odysseus' House	misc_landmarks	Palace	17
+17	100	Cloister Court	misc_landmarks	Palace	17-20
+18	96	Stone Threshold of Odysseus' Hall	misc_landmarks	Palace	17-21
+
+19	90	Ithacan Countryside	coastlines	Restoration	24
+20	95	Farm of Laertes	misc_landmarks	Restoration	24

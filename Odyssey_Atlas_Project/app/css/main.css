@@ -1,0 +1,290 @@
+/* ==========================================================================
+   THE ODYSSEY INTERACTIVE ATLAS — MAIN THEME & LAYOUT (main.css)
+   Aged Vellum Parchment, Classical Bronze, Aegean Emerald, Mythic Gold & Chthonic Purple
+   ========================================================================== */
+
+:root {
+  /* Parchment & Ink Palette */
+  --parchment-light: #f6edd9;
+  --parchment-base: #ede0c4;
+  --parchment-deep: #dfd0ae;
+  --parchment-dark: #c9b68e;
+  --ink-primary: #231911;
+  --ink-secondary: #4e3b2b;
+  --ink-muted: #78624c;
+  --bronze-border: #8c6d46;
+  --bronze-gold: #b88b4a;
+  --panel-bg: rgba(247, 238, 218, 0.94);
+  --panel-dark-bg: rgba(30, 22, 16, 0.92);
+
+  /* World Colors */
+  --world-real: #2d6a4f;
+  --world-real-light: #d8f3dc;
+  --world-myth: #d97706;
+  --world-myth-light: #fef3c7;
+  --world-cosmic: #6d28d9;
+  --world-cosmic-light: #ede9fe;
+  --world-liminal: #1d4ed8;
+
+  /* Traveler Route Colors */
+  --route-odysseus: #b8332a;
+  --route-telemachus: #255c99;
+  --route-menelaus: #c47d1c;
+  --route-suitors: #7c3aed;
+  --route-past: #6b7280;
+
+  /* Typography */
+  --font-display: "Cinzel", "Palatino Linotype", "Book Antiqua", "Georgia", serif;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", "Georgia", serif;
+  --font-greek: "Gentium Plus", "Palatino Linotype", "Noto Serif", "Georgia", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Dimensions */
+  --header-height: 56px;
+  --timeline-height: 118px;
+  --left-panel-width: 295px;
+  --right-drawer-width: 420px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #1c140d;
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.atlas-app {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ==========================================================================
+   TOP HEADER BAR
+   ========================================================================== */
+.top-header {
+  height: var(--header-height);
+  min-height: var(--header-height);
+  background: linear-gradient(180deg, #241a12 0%, #1a120c 100%);
+  color: var(--parchment-light);
+  border-bottom: 2px solid var(--bronze-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  gap: 12px;
+  z-index: 1200;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-compass {
+  color: var(--bronze-gold);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-titles {
+  min-width: 0;
+}
+
+.atlas-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #f8eedb;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.atlas-subtitle {
+  font-family: var(--font-serif);
+  font-size: 12px;
+  color: #cbb894;
+  font-style: italic;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Camera Jump Buttons */
+.camera-jumps {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(184, 139, 74, 0.3);
+}
+
+.jumps-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #bfa980;
+  margin-right: 4px;
+  font-weight: 600;
+}
+
+.jump-btn {
+  background: transparent;
+  color: #e4d5b7;
+  border: 1px solid transparent;
+  padding: 4px 9px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.jump-btn:hover {
+  background: rgba(184, 139, 74, 0.22);
+  color: #fff;
+}
+
+.jump-btn.active {
+  background: var(--bronze-gold);
+  color: #1a120c;
+  font-weight: 600;
+  border-color: #d6ad60;
+}
+
+/* Header Search & Share Actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-omnibox-wrap {
+  position: relative;
+  width: 265px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b8a37e;
+  pointer-events: none;
+}
+
+.location-search-input {
+  width: 100%;
+  background: rgba(246, 237, 217, 0.11);
+  border: 1px solid rgba(184, 139, 74, 0.45);
+  border-radius: 5px;
+  padding: 5px 10px 5px 30px;
+  color: #f8eedb;
+  font-size: 12.5px;
+  font-family: var(--font-sans);
+  outline: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.location-search-input::placeholder {
+  color: #b09b78;
+}
+
+.location-search-input:focus {
+  background: rgba(246, 237, 217, 0.18);
+  border-color: #e2b86b;
+}
+
+.action-pill-btn, .icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(184, 139, 74, 0.2);
+  color: #f3e5c8;
+  border: 1px solid rgba(184, 139, 74, 0.5);
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.action-pill-btn:hover, .icon-btn:hover {
+  background: var(--bronze-gold);
+  color: #1a120c;
+}
+
+/* ==========================================================================
+   MAIN WORKSPACE AREA
+   ========================================================================== */
+.atlas-workspace {
+  flex: 1;
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Toast Notification */
+.atlas-toast {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(28, 20, 13, 0.94);
+  color: #f6edd9;
+  border: 1px solid var(--bronze-gold);
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 500;
+  z-index: 1100;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+@media (max-width: 1150px) {
+  .atlas-subtitle, .jumps-label {
+    display: none;
+  }
+  .search-omnibox-wrap {
+    width: 195px;
+  }
+}
+
+@media (max-width: 860px) {
+  .camera-jumps {
+    display: none;
+  }
+}

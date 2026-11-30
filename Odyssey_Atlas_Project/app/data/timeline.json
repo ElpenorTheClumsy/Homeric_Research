@@ -1,0 +1,5244 @@
+{
+  "narrativeBooks": [
+    {
+      "book": 1,
+      "title": "Council on Olympus \u0026 Athena Visits Ithaca",
+      "activeCharacters": [
+        "Telemachus",
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Calypso"
+      ],
+      "summary": "While Poseidon feasts in far Ethiopia, the gods on Olympus decree Odysseus\u0027 release from Calypso\u0027s island of Ogygia, and Athena descends to Ithaca to inspire Telemachus.",
+      "primaryLocationIds": [
+        1,
+        54,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        3,
+        4,
+        10,
+        16,
+        44,
+        53,
+        110
+      ],
+      "activeSegmentIds": [
+        
+      ],
+      "referencedSegmentIds": [
+        "odysseus-past-ephyra"
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          25.957,
+          -12.178
+        ],
+        [
+          41.928,
+          37.988
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b1-loc-1",
+          "character": "Odysseus",
+          "routeGroup": "Calypso",
+          "segmentId": null,
+          "locationIds": [
+            1
+          ],
+          "label": "Ogygia",
+          "summary": "Ogygia in Book 1: Council on Olympus \u0026 Athena Visits Ithaca",
+          "citationKeys": [
+            "1.44-63"
+          ]
+        },
+        {
+          "eventId": "b1-loc-54",
+          "character": "Telemachus",
+          "routeGroup": "Calypso",
+          "segmentId": null,
+          "locationIds": [
+            54
+          ],
+          "label": "Olympus",
+          "summary": "Olympus in Book 1: Council on Olympus \u0026 Athena Visits Ithaca",
+          "citationKeys": [
+            "1.26-102"
+          ]
+        },
+        {
+          "eventId": "b1-loc-2",
+          "character": "Telemachus",
+          "routeGroup": "Calypso",
+          "segmentId": null,
+          "locationIds": [
+            2
+          ],
+          "label": "Ithaca",
+          "summary": "Ithaca in Book 1: Council on Olympus \u0026 Athena Visits Ithaca",
+          "citationKeys": [
+            "1.55-60"
+          ]
+        },
+        {
+          "eventId": "b1-loc-5",
+          "character": "Telemachus",
+          "routeGroup": "Calypso",
+          "segmentId": null,
+          "locationIds": [
+            5
+          ],
+          "label": "Rheithron Harbor",
+          "summary": "Rheithron Harbor in Book 1: Council on Olympus \u0026 Athena Visits Ithaca",
+          "citationKeys": [
+            "1.185"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 2,
+      "title": "Assembly on Ithaca \u0026 Telemachus Sets Sail",
+      "activeCharacters": [
+        "Telemachus"
+      ],
+      "routeGroups": [
+        "Journey"
+      ],
+      "summary": "Telemachus confronts the suitors in assembly, prays on the Ithacan Shore, and embarks by night from Ithaca Harbor with Athena.",
+      "primaryLocationIds": [
+        2,
+        12,
+        11,
+        3,
+        4
+      ],
+      "activeSegmentIds": [
+        "telemachus-leg-1",
+        "telemachus-leg-2"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          36.463,
+          20.054
+        ],
+        [
+          38.882,
+          23.03
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b2-step-1",
+          "character": "Telemachus",
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-1",
+          "locationIds": [
+            2,
+            12
+          ],
+          "label": "Ithaca → Ithacan Shore",
+          "summary": "Telemachus goes down to the Ithacan Shore to pray to Athena.",
+          "citationKeys": [
+            "2.260-265"
+          ]
+        },
+        {
+          "eventId": "b2-step-2",
+          "character": "Telemachus",
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-2",
+          "locationIds": [
+            12,
+            11
+          ],
+          "label": "Ithacan Shore → Ithaca Harbor",
+          "summary": "Embarking at night from Ithaca Harbor with Athena disguised as Mentor.",
+          "citationKeys": [
+            "2.382-434"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 3,
+      "title": "Telemachus with Nestor at Sandy Pylos",
+      "activeCharacters": [
+        "Telemachus",
+        "Menelaus"
+      ],
+      "routeGroups": [
+        "Journey",
+        "HomecomingBackstory"
+      ],
+      "summary": "Telemachus lands on the Pylian Shore, hears Nestor\u0027s account of the Aegean return from Troy via Tenedos, Lesbos, Chios, and Geraistos, and rides by chariot to Pherae.",
+      "primaryLocationIds": [
+        13,
+        3,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        11
+      ],
+      "activeSegmentIds": [
+        "telemachus-leg-3",
+        "telemachus-leg-4",
+        "telemachus-leg-5",
+        "menelaus-leg-1",
+        "menelaus-leg-2",
+        "menelaus-leg-3",
+        "menelaus-leg-4",
+        "menelaus-leg-5",
+        "menelaus-leg-6",
+        "menelaus-leg-7",
+        "menelaus-leg-8"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          36.456,
+          19.812
+        ],
+        [
+          40.414,
+          27.655
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b3-step-1",
+          "character": "Telemachus",
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-3",
+          "locationIds": [
+            11,
+            13
+          ],
+          "label": "Ithaca Harbor → Pylian Shore",
+          "summary": "Sailing south all night with a fair West Wind to the Pylian Shore.",
+          "citationKeys": [
+            "3.1-12"
+          ]
+        },
+        {
+          "eventId": "b3-step-2",
+          "character": "Telemachus",
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-4",
+          "locationIds": [
+            13,
+            3
+          ],
+          "label": "Pylian Shore → Pylos",
+          "summary": "Received by King Nestor at Pylos during the sacrifice to Poseidon.",
+          "citationKeys": [
+            "1.280-285"
+          ]
+        },
+        {
+          "eventId": "b3-step-3",
+          "character": "Telemachus",
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-5",
+          "locationIds": [
+            3,
+            14
+          ],
+          "label": "Pylos → Pherae",
+          "summary": "Driving by chariot with Pisistratus to an overnight lodging at Pherae.",
+          "citationKeys": [
+            "3.477-497"
+          ]
+        },
+        {
+          "eventId": "b3-step-4",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-1",
+          "locationIds": [
+            16,
+            17
+          ],
+          "label": "Troy → Tenedos",
+          "summary": "Sailing from Troy to Tenedos after the sack of the city.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-5",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-2",
+          "locationIds": [
+            17,
+            18
+          ],
+          "label": "Tenedos → Lesbos",
+          "summary": "Joining Nestor at Lesbos to debate the Aegean crossing.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-6",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-3",
+          "locationIds": [
+            18,
+            19
+          ],
+          "label": "Lesbos → Chios",
+          "summary": "Sailing past Chios along the eastern Aegean.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-7",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-4",
+          "locationIds": [
+            19,
+            20
+          ],
+          "label": "Chios → Psyra",
+          "summary": "Passing windward of Psyra island.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-8",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-5",
+          "locationIds": [
+            20,
+            21
+          ],
+          "label": "Psyra → Mimas Headland",
+          "summary": "Navigating past windy Mimas Headland.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-9",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-6",
+          "locationIds": [
+            21,
+            22
+          ],
+          "label": "Mimas Headland → Euboea",
+          "summary": "Crossing the open Aegean westward to Euboea with a fair wind.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-10",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-7",
+          "locationIds": [
+            22,
+            23
+          ],
+          "label": "Euboea → Geraistos",
+          "summary": "Landing by night at Geraistos at the southern tip of Euboea.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "b3-step-11",
+          "character": "Menelaus",
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-8",
+          "locationIds": [
+            23,
+            24
+          ],
+          "label": "Geraistos → Argos",
+          "summary": "Nestor\u0027s companions sail on toward Argos while Menelaus steers south.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 4,
+      "title": "Menelaus \u0026 Helen at Sparta; Tales of Pharos \u0026 Ambush at Asteris",
+      "activeCharacters": [
+        "Telemachus",
+        "Menelaus",
+        "Suitors"
+      ],
+      "routeGroups": [
+        "Journey",
+        "Wanderings",
+        "ProteusEpisode",
+        "ReturnHome",
+        "ProteusProphecy",
+        "AmbushSubplot"
+      ],
+      "summary": "At Lacedaemon, Menelaus recounts his storm-driven wanderings from Cape Malea to Crete, Cyprus, Phoenicia, Egypt, Libya, and Proteus\u0027 cave off Pharos, while the suitors set an ambush at Asteris.",
+      "primaryLocationIds": [
+        4,
+        15,
+        16,
+        34,
+        35,
+        36,
+        37,
+        38,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        39,
+        40,
+        41,
+        42,
+        43,
+        93,
+        14,
+        24,
+        11
+      ],
+      "activeSegmentIds": [
+        "telemachus-leg-6",
+        "menelaus-leg-9",
+        "menelaus-leg-10",
+        "menelaus-leg-11",
+        "menelaus-leg-12",
+        "menelaus-leg-13",
+        "menelaus-leg-14",
+        "menelaus-leg-15",
+        "menelaus-leg-16",
+        "menelaus-leg-17",
+        "menelaus-leg-18",
+        "menelaus-leg-19",
+        "menelaus-leg-20",
+        "menelaus-leg-21",
+        "menelaus-leg-22",
+        "menelaus-leg-23",
+        "menelaus-prophecy-1",
+        "menelaus-prophecy-2",
+        "suitors-ambush-1",
+        "suitors-ambush-2",
+        "suitors-ambush-3"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": {
+        "isFlashback": true,
+        "speaker": "Menelaus",
+        "frameLocationId": 15,
+        "frameLocationLabel": "Palace of Menelaus, Lacedaemon (Sparta)",
+        "description": "Telemachus and Menelaus converse in Sparta while Menelaus recounts his eastern wanderings and Proteus\u0027 prophecy."
+      },
+      "cameraBounds": [
+        [
+          0.906,
+          -9.979
+        ],
+        [
+          45.051,
+          41.841
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b4-step-1",
+          "character": "Telemachus",
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-6",
+          "locationIds": [
+            14,
+            15
+          ],
+          "label": "Pherae → Lacedaemon",
+          "summary": "Driving across the plain from Pherae to Menelaus\u0027 palace in Lacedaemon (Sparta).",
+          "citationKeys": [
+            "4.1-20"
+          ]
+        },
+        {
+          "eventId": "b4-step-2",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-9",
+          "locationIds": [
+            24,
+            34
+          ],
+          "label": "Argos → Cape Malea",
+          "summary": "Rounding the treacherous headland of Cape Malea where Zeus sends a mountain-high gale.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "b4-step-3",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-10",
+          "locationIds": [
+            34,
+            35
+          ],
+          "label": "Cape Malea → Crete",
+          "summary": "Half of Menelaus\u0027 fleet is driven south by the storm to Crete.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "b4-step-4",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-11",
+          "locationIds": [
+            35,
+            36
+          ],
+          "label": "Crete → River Iardanos",
+          "summary": "Passing the Cretan landmark of River Iardanos.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "b4-step-5",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-12",
+          "locationIds": [
+            36,
+            37
+          ],
+          "label": "River Iardanos → Gortyn",
+          "summary": "Ships dashed against the sheer cliffs on the border of Gortyn.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "b4-step-6",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-13",
+          "locationIds": [
+            37,
+            38
+          ],
+          "label": "Gortyn → Phaistos",
+          "summary": "Surviving crews cast ashore near the smooth rock of Phaistos.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "b4-step-7",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-14",
+          "locationIds": [
+            38,
+            25
+          ],
+          "label": "Phaistos → Cyprus",
+          "summary": "Wandering eastward across the sea to Cyprus.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "b4-step-8",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-15",
+          "locationIds": [
+            25,
+            26
+          ],
+          "label": "Cyprus → Phoenicia",
+          "summary": "Sailing to the maritime ports of Phoenicia.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "b4-step-9",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-16",
+          "locationIds": [
+            26,
+            27
+          ],
+          "label": "Phoenicia → Egypt",
+          "summary": "Entering the Nile Delta of Egypt and gathering wealth.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "b4-step-10",
+          "character": "Menelaus",
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-17",
+          "locationIds": [
+            27,
+            28
+          ],
+          "label": "Egypt → Libya",
+          "summary": "Voyaging along the Cyrenaican coast of Libya where lambs are born horned.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "b4-step-11",
+          "character": "Menelaus",
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-18",
+          "locationIds": [
+            28,
+            29
+          ],
+          "label": "Libya → Pharos",
+          "summary": "Returning off Egypt to Pharos Island.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "b4-step-12",
+          "character": "Menelaus",
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-19",
+          "locationIds": [
+            29,
+            30
+          ],
+          "label": "Pharos → Pharos Harbor",
+          "summary": "Drawing fresh water and launching ships from Pharos Harbor.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "b4-step-13",
+          "character": "Menelaus",
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-20",
+          "locationIds": [
+            30,
+            31
+          ],
+          "label": "Pharos Harbor → Pharos Waters",
+          "summary": "Detained twenty days without a breeze in Pharos Waters.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "b4-step-14",
+          "character": "Menelaus",
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-21",
+          "locationIds": [
+            31,
+            32
+          ],
+          "label": "Pharos Waters → Sea of Proteus",
+          "summary": "Entering the Sea of Proteus with Eidothea\u0027s guidance.",
+          "citationKeys": [
+            "4.382-570"
+          ]
+        },
+        {
+          "eventId": "b4-step-15",
+          "character": "Menelaus",
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-22",
+          "locationIds": [
+            32,
+            33
+          ],
+          "label": "Sea of Proteus → Proteus Cave",
+          "summary": "Ambushing the Old Man of the Sea at Proteus Cave to learn the way home.",
+          "citationKeys": [
+            "4.398-424"
+          ]
+        },
+        {
+          "eventId": "b4-step-16",
+          "character": "Menelaus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "menelaus-leg-23",
+          "locationIds": [
+            33,
+            15
+          ],
+          "label": "Proteus Cave → Lacedaemon",
+          "summary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "b4-step-17",
+          "character": "Menelaus",
+          "routeGroup": "ProteusProphecy",
+          "segmentId": "menelaus-prophecy-1",
+          "locationIds": [
+            33,
+            40
+          ],
+          "label": "Proteus Cave → Oceanus",
+          "summary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+          "citationKeys": [
+            "4.554-566"
+          ]
+        },
+        {
+          "eventId": "b4-step-18",
+          "character": "Menelaus",
+          "routeGroup": "ProteusProphecy",
+          "segmentId": "menelaus-prophecy-2",
+          "locationIds": [
+            40,
+            39
+          ],
+          "label": "Oceanus → Elysium",
+          "summary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+          "citationKeys": [
+            "4.554-566",
+            "24.80-95"
+          ]
+        },
+        {
+          "eventId": "b4-step-19",
+          "character": "Suitors",
+          "routeGroup": "AmbushSubplot",
+          "segmentId": "suitors-ambush-1",
+          "locationIds": [
+            11,
+            41
+          ],
+          "label": "Ithaca Harbor → Asteris",
+          "summary": "Antinous and the suitors man a black ship from Ithaca Harbor to set an ambush at rocky Asteris.",
+          "citationKeys": [
+            "4.842-847"
+          ]
+        },
+        {
+          "eventId": "b4-step-20",
+          "character": "Suitors",
+          "routeGroup": "AmbushSubplot",
+          "segmentId": "suitors-ambush-2",
+          "locationIds": [
+            41,
+            42
+          ],
+          "label": "Asteris → Asteris Harbors",
+          "summary": "Suitors station their ambush ship inside the twin-entranced Asteris Harbors.",
+          "citationKeys": [
+            "4.842-847"
+          ]
+        },
+        {
+          "eventId": "b4-step-21",
+          "character": "Suitors",
+          "routeGroup": "AmbushSubplot",
+          "segmentId": "suitors-ambush-3",
+          "locationIds": [
+            42,
+            43
+          ],
+          "label": "Asteris Harbors → Strait of Ithaca and Samos",
+          "summary": "Suitors watch the Strait of Ithaca and Samos awaiting Telemachus\u0027 ship.",
+          "citationKeys": [
+            "4.663-673",
+            "4.842-847"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 5,
+      "title": "Hermes on Ogygia \u0026 Odysseus\u0027 Raft Voyage to Scheria",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "ReturnHome"
+      ],
+      "summary": "Hermes flies from Olympus to Ogygia; Odysseus builds his raft and sails eighteen days across the sea, surviving Poseidon\u0027s tempest to reach the Scherian River Mouth.",
+      "primaryLocationIds": [
+        54,
+        1,
+        53,
+        55,
+        45,
+        52,
+        47,
+        48,
+        56,
+        2,
+        3,
+        15
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-35",
+        "odysseus-leg-36"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          25.957,
+          -7.13
+        ],
+        [
+          41.928,
+          37.33
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b5-step-1",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-35",
+          "locationIds": [
+            1,
+            47
+          ],
+          "label": "Ogygia → Scherian Coast",
+          "summary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+          "citationKeys": [
+            "5.30-35"
+          ]
+        },
+        {
+          "eventId": "b5-step-2",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-36",
+          "locationIds": [
+            47,
+            48
+          ],
+          "label": "Scherian Coast → Scherian River Mouth",
+          "summary": "Swimming along the Scherian cliffs to the sheltered Scherian River Mouth.",
+          "citationKeys": [
+            "5.441-493"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 6,
+      "title": "Nausicaa \u0026 the Grove of Athena on Scheria",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "ReturnHome"
+      ],
+      "summary": "Nausicaa discovers Odysseus by the river mouth and guides him to the sacred poplar grove of Athena outside the Phaeacian city.",
+      "primaryLocationIds": [
+        45,
+        47,
+        48,
+        50,
+        46,
+        49,
+        52
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-37"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          34.65,
+          16.4
+        ],
+        [
+          35.65,
+          17.5
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b6-step-1",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-37",
+          "locationIds": [
+            48,
+            50
+          ],
+          "label": "Scherian River Mouth → Athena Grove",
+          "summary": "Following Nausicaa\u0027s wagon to the roadside poplar Athena Grove.",
+          "citationKeys": [
+            "6.291-331"
+          ]
+        },
+        {
+          "eventId": "b6-loc-45",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": null,
+          "locationIds": [
+            45
+          ],
+          "label": "Scheria",
+          "summary": "Scheria in Book 6: Nausicaa \u0026 the Grove of Athena on Scheria",
+          "citationKeys": [
+            "5.30-40"
+          ]
+        },
+        {
+          "eventId": "b6-loc-47",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": null,
+          "locationIds": [
+            47
+          ],
+          "label": "Scherian Coast",
+          "summary": "Scherian Coast in Book 6: Nausicaa \u0026 the Grove of Athena on Scheria",
+          "citationKeys": [
+            "5.388-464"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 7,
+      "title": "The Palace \u0026 Gardens of King Alcinous",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "ReturnHome"
+      ],
+      "summary": "Wrapped in Athena\u0027s mist, Odysseus enters the harbor-flanked Phaeacian city and crosses the bronze threshold of Alcinous\u0027 palace.",
+      "primaryLocationIds": [
+        45,
+        50,
+        46,
+        49,
+        51,
+        52,
+        1,
+        16
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-38",
+        "odysseus-leg-39"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          34.65,
+          16.4
+        ],
+        [
+          35.65,
+          17.5
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b7-step-1",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-38",
+          "locationIds": [
+            50,
+            46
+          ],
+          "label": "Athena Grove → Phaeacian City",
+          "summary": "Entering the walled Phaeacian City wrapped in Athena\u0027s protective mist.",
+          "citationKeys": [
+            "7.14-45"
+          ]
+        },
+        {
+          "eventId": "b7-step-2",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-39",
+          "locationIds": [
+            46,
+            51
+          ],
+          "label": "Phaeacian City → Palace of Alcinous",
+          "summary": "Crossing the bronze threshold into the Palace of Alcinous.",
+          "citationKeys": [
+            "7.81-135"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 8,
+      "title": "Phaeacian Games \u0026 Songs of Troy",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "ReturnHome"
+      ],
+      "summary": "After the Phaeacian games and Demodocus\u0027 song of the Trojan Horse, Alcinous describes the pilotless Scherian sea lanes and asks Odysseus to reveal his identity and wanderings.",
+      "primaryLocationIds": [
+        45,
+        46,
+        51,
+        49,
+        57,
+        52,
+        16
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-40",
+        "odysseus-leg-41",
+        "sea-passage-57"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          34.65,
+          16.4
+        ],
+        [
+          35.65,
+          17.5
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b8-step-1",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-40",
+          "locationIds": [
+            51,
+            45
+          ],
+          "label": "Palace of Alcinous → Scheria",
+          "summary": "Assembly and games on the island of Scheria.",
+          "citationKeys": [
+            "8.50-56"
+          ]
+        },
+        {
+          "eventId": "b8-step-2",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-41",
+          "locationIds": [
+            45,
+            52
+          ],
+          "label": "Scheria → Land of the Phaeacians",
+          "summary": "Hospitality of the nobles across the Land of the Phaeacians.",
+          "citationKeys": [
+            "5.35-40"
+          ]
+        },
+        {
+          "eventId": "b8-step-3",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "sea-passage-57",
+          "locationIds": [
+            49,
+            45
+          ],
+          "label": "Phaeacian Harbor → Scheria",
+          "summary": "ID 57 Scherian Sea Lanes: Pilotless sentient Phaeacian ships that know the thoughts of men and every city on earth.",
+          "citationKeys": [
+            "8.548-566"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 9,
+      "title": "Flashback Begins: Ismarus, Malea, Lotus-Eaters \u0026 Polyphemus",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Wanderings"
+      ],
+      "summary": "Seated at Alcinous\u0027 court on Scheria, Odysseus narrates his departure from Troy to Ismarus, the nine-day gale off Cape Malea to the Lotus-Eaters, and the blinding of Polyphemus in the Cyclops Cave.",
+      "primaryLocationIds": [
+        51,
+        16,
+        58,
+        34,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-1",
+        "odysseus-leg-2",
+        "odysseus-leg-3",
+        "odysseus-leg-4",
+        "odysseus-leg-5",
+        "odysseus-leg-6",
+        "odysseus-leg-7"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": {
+        "isFlashback": true,
+        "speaker": "Odysseus",
+        "frameLocationId": 51,
+        "frameLocationLabel": "Palace of Alcinous, Scheria",
+        "description": "Odysseus is physically seated in Alcinous\u0027 hall on Scheria while narrating his flashback wanderings."
+      },
+      "cameraBounds": [
+        [
+          34.53,
+          -6.845
+        ],
+        [
+          42.07,
+          30.553
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b9-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-1",
+          "locationIds": [
+            16,
+            58
+          ],
+          "label": "Troy → Ismarus",
+          "summary": "Departure from Troy to Ismarus, city of the Cicones.",
+          "citationKeys": [
+            "9.39-61"
+          ]
+        },
+        {
+          "eventId": "b9-step-2",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-2",
+          "locationIds": [
+            58,
+            34
+          ],
+          "label": "Ismarus → Cape Malea",
+          "summary": "Sailing south through the Aegean to the threshold of Cape Malea.",
+          "citationKeys": [
+            "9.80-81"
+          ]
+        },
+        {
+          "eventId": "b9-step-3",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-3",
+          "locationIds": [
+            34,
+            59
+          ],
+          "label": "Cape Malea → Land of the Lotus-Eaters",
+          "summary": "Nine-day north gale blows fleet beyond Cape Malea to the Lotus-Eaters.",
+          "citationKeys": [
+            "9.82-104"
+          ]
+        },
+        {
+          "eventId": "b9-step-4",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-4",
+          "locationIds": [
+            59,
+            60
+          ],
+          "label": "Land of the Lotus-Eaters → Land of the Cyclopes",
+          "summary": "Voyage across the Mythological Sea to the lawless Land of the Cyclopes.",
+          "citationKeys": [
+            "9.105-115"
+          ]
+        },
+        {
+          "eventId": "b9-step-5",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-5",
+          "locationIds": [
+            60,
+            61
+          ],
+          "label": "Land of the Cyclopes → Goat Island",
+          "summary": "Approaching the wooded offshore Goat Island opposite the Cyclops coast.",
+          "citationKeys": [
+            "9.116-141"
+          ]
+        },
+        {
+          "eventId": "b9-step-6",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-6",
+          "locationIds": [
+            61,
+            62
+          ],
+          "label": "Goat Island → Goat Island Harbor",
+          "summary": "Beaching the fleet inside the sheltered Goat Island Harbor.",
+          "citationKeys": [
+            "9.136-141"
+          ]
+        },
+        {
+          "eventId": "b9-step-7",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-7",
+          "locationIds": [
+            62,
+            63
+          ],
+          "label": "Goat Island Harbor → Cyclops Cave",
+          "summary": "Crossing with one ship from the harbor to Polyphemus\u0027 cave on the headland.",
+          "citationKeys": [
+            "9.181-245"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 10,
+      "title": "Aeolia, the Bag of Winds, Telepylus \u0026 Circe\u0027s Island of Aeaea",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Wanderings",
+        "NearHome",
+        "Circe"
+      ],
+      "summary": "Odysseus sails to Aeolia, comes within sight of the Coast of Ithaca before the wind-bag is opened, is expelled from Aeolia, loses eleven ships at Telepylus, and reaches Circe\u0027s island of Aeaea.",
+      "primaryLocationIds": [
+        51,
+        64,
+        65,
+        92,
+        2,
+        107,
+        108,
+        66,
+        67,
+        68,
+        69,
+        70,
+        63
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-8",
+        "odysseus-leg-9",
+        "odysseus-leg-10",
+        "odysseus-leg-11",
+        "odysseus-leg-12",
+        "odysseus-leg-13",
+        "odysseus-leg-14",
+        "odysseus-leg-15",
+        "odysseus-leg-16",
+        "odysseus-leg-17"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": {
+        "isFlashback": true,
+        "speaker": "Odysseus",
+        "frameLocationId": 51,
+        "frameLocationLabel": "Palace of Alcinous, Scheria",
+        "description": "Odysseus is physically seated in Alcinous\u0027 hall on Scheria while narrating his flashback wanderings."
+      },
+      "cameraBounds": [
+        [
+          31.025,
+          -5.178
+        ],
+        [
+          39.475,
+          24.095
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b10-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-8",
+          "locationIds": [
+            63,
+            64
+          ],
+          "label": "Cyclops Cave → Aeolia",
+          "summary": "Escape from the blinded Cyclops to the floating bronze-walled island of Aeolia.",
+          "citationKeys": [
+            "10.1-14"
+          ]
+        },
+        {
+          "eventId": "b10-step-2",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-9",
+          "locationIds": [
+            64,
+            65
+          ],
+          "label": "Aeolia → Home of Aeolus",
+          "summary": "Received for a month at the Home of Aeolus, who binds the winds in a leather bag.",
+          "citationKeys": [
+            "10.1-79"
+          ]
+        },
+        {
+          "eventId": "b10-step-3",
+          "character": "Odysseus",
+          "routeGroup": "NearHome",
+          "segmentId": "odysseus-leg-10",
+          "locationIds": [
+            65,
+            92
+          ],
+          "label": "Home of Aeolus → Coast of Ithaca",
+          "summary": "Nine days sailing with Zephyrus within sight of the Coast of Ithaca\u0027s watchfires.",
+          "citationKeys": [
+            "10.26-31"
+          ]
+        },
+        {
+          "eventId": "b10-step-4",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-11",
+          "locationIds": [
+            92,
+            107
+          ],
+          "label": "Coast of Ithaca → Aeolia (Second Visit)",
+          "summary": "Crew opens the bag of winds; tempest blasts the ships back to Aeolia.",
+          "citationKeys": [
+            "10.54-76"
+          ]
+        },
+        {
+          "eventId": "b10-step-5",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-12",
+          "locationIds": [
+            107,
+            108
+          ],
+          "label": "Aeolia (Second Visit) → Home of Aeolus (Second Visit)",
+          "summary": "Aeolus expels Odysseus from the Home of Aeolus on his second visit.",
+          "citationKeys": [
+            "10.54-76"
+          ]
+        },
+        {
+          "eventId": "b10-step-6",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-13",
+          "locationIds": [
+            108,
+            66
+          ],
+          "label": "Home of Aeolus (Second Visit) → Telepylus",
+          "summary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+          "citationKeys": [
+            "10.80-132"
+          ]
+        },
+        {
+          "eventId": "b10-step-7",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-14",
+          "locationIds": [
+            66,
+            67
+          ],
+          "label": "Telepylus → Laestrygonian Harbor",
+          "summary": "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.",
+          "citationKeys": [
+            "10.87-94"
+          ]
+        },
+        {
+          "eventId": "b10-step-8",
+          "character": "Odysseus",
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-15",
+          "locationIds": [
+            67,
+            68
+          ],
+          "label": "Laestrygonian Harbor → Land of the Laestrygonians",
+          "summary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+          "citationKeys": [
+            "10.106-132"
+          ]
+        },
+        {
+          "eventId": "b10-step-9",
+          "character": "Odysseus",
+          "routeGroup": "Circe",
+          "segmentId": "odysseus-leg-16",
+          "locationIds": [
+            68,
+            69
+          ],
+          "label": "Land of the Laestrygonians → Aeaea",
+          "summary": "Odysseus\u0027 lone surviving ship cuts its cable and escapes to Circe\u0027s island of Aeaea.",
+          "citationKeys": [
+            "10.135-198"
+          ]
+        },
+        {
+          "eventId": "b10-step-10",
+          "character": "Odysseus",
+          "routeGroup": "Circe",
+          "segmentId": "odysseus-leg-17",
+          "locationIds": [
+            69,
+            70
+          ],
+          "label": "Aeaea → House of Circe",
+          "summary": "Marching inland through the sacred woods to the stone House of Circe.",
+          "citationKeys": [
+            "10.210-243"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 11,
+      "title": "Katabasis: Across Oceanus \u0026 Cimmeria into the Underworld",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Underworld"
+      ],
+      "summary": "From Aeaea, Odysseus sails across the cosmic stream of Oceanus to Cimmeria and the Underworld Trench, conversing with shades from Erebus, the Meadow of Asphodel, and the House of Hades.",
+      "primaryLocationIds": [
+        51,
+        69,
+        40,
+        72,
+        71,
+        75,
+        74,
+        102,
+        73,
+        76,
+        70
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-18",
+        "odysseus-leg-19",
+        "odysseus-leg-20",
+        "odysseus-leg-21",
+        "odysseus-leg-22",
+        "odysseus-leg-23",
+        "odysseus-leg-24",
+        "odysseus-leg-25"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": {
+        "isFlashback": true,
+        "speaker": "Odysseus",
+        "frameLocationId": 51,
+        "frameLocationLabel": "Palace of Alcinous, Scheria",
+        "description": "Odysseus is physically seated in Alcinous\u0027 hall on Scheria while narrating his flashback wanderings."
+      },
+      "cameraBounds": [
+        [
+          -9.91,
+          -11.8
+        ],
+        [
+          41.31,
+          55.8
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b11-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-18",
+          "locationIds": [
+            70,
+            40
+          ],
+          "label": "House of Circe → Oceanus",
+          "summary": "Sailing southwest from Aeaea with Circe\u0027s North Wind to the cosmic stream of Oceanus.",
+          "citationKeys": [
+            "11.13-22"
+          ]
+        },
+        {
+          "eventId": "b11-step-2",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-19",
+          "locationIds": [
+            40,
+            72
+          ],
+          "label": "Oceanus → Shore of Oceanus",
+          "summary": "Crossing the stream of Oceanus to beach the ship on the further Shore of Oceanus.",
+          "citationKeys": [
+            "11.13-22"
+          ]
+        },
+        {
+          "eventId": "b11-step-3",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-20",
+          "locationIds": [
+            72,
+            71
+          ],
+          "label": "Shore of Oceanus → Cimmeria",
+          "summary": "Entering the fog-shrouded realm of Cimmeria where Helios never shines.",
+          "citationKeys": [
+            "11.13-19"
+          ]
+        },
+        {
+          "eventId": "b11-step-4",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-21",
+          "locationIds": [
+            71,
+            75
+          ],
+          "label": "Cimmeria → Underworld Trench",
+          "summary": "Marching along the bank to dig the votive Underworld Trench for the dead.",
+          "citationKeys": [
+            "11.23-36"
+          ]
+        },
+        {
+          "eventId": "b11-step-5",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-22",
+          "locationIds": [
+            75,
+            74
+          ],
+          "label": "Underworld Trench → Erebus",
+          "summary": "Shades swarm upward from the dark pit of Erebus.",
+          "citationKeys": [
+            "11.34-43"
+          ]
+        },
+        {
+          "eventId": "b11-step-6",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-23",
+          "locationIds": [
+            74,
+            102
+          ],
+          "label": "Erebus → Meadow of Asphodel",
+          "summary": "Encountering Tiresias, Antikleia, and the heroes across the Meadow of Asphodel.",
+          "citationKeys": [
+            "11.538-540"
+          ]
+        },
+        {
+          "eventId": "b11-step-7",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-24",
+          "locationIds": [
+            102,
+            73
+          ],
+          "label": "Meadow of Asphodel → Hades",
+          "summary": "Gazing deeper into the realm of Hades and the judgments of the dead.",
+          "citationKeys": [
+            "11.150-224"
+          ]
+        },
+        {
+          "eventId": "b11-step-8",
+          "character": "Odysseus",
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-25",
+          "locationIds": [
+            73,
+            76
+          ],
+          "label": "Hades → House of Hades",
+          "summary": "The dread House of Hades and Persephone at the eastern abyss.",
+          "citationKeys": [
+            "10.561-566"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 12,
+      "title": "Return to Aeaea, Sirens, Scylla \u0026 Charybdis, and Thrinacia",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Circe",
+        "ReturnVoyage",
+        "Calypso"
+      ],
+      "summary": "Returning to Aeaea, Odysseus sails past the Island of the Sirens, threads the Strait of Messina between Scylla and Charybdis, is stranded on Thrinacia, and drifts alone to Ogygia.",
+      "primaryLocationIds": [
+        51,
+        109,
+        69,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        1,
+        75
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-26",
+        "odysseus-leg-27",
+        "odysseus-leg-28",
+        "odysseus-leg-29",
+        "odysseus-leg-30",
+        "odysseus-leg-31",
+        "odysseus-leg-32",
+        "odysseus-leg-33",
+        "odysseus-leg-34"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": {
+        "isFlashback": true,
+        "speaker": "Odysseus",
+        "frameLocationId": 51,
+        "frameLocationLabel": "Palace of Alcinous, Scheria",
+        "description": "Odysseus is physically seated in Alcinous\u0027 hall on Scheria while narrating his flashback wanderings."
+      },
+      "cameraBounds": [
+        [
+          6.19,
+          -4.85
+        ],
+        [
+          39.21,
+          19.85
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b12-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Circe",
+          "segmentId": "odysseus-leg-26",
+          "locationIds": [
+            75,
+            109
+          ],
+          "label": "Underworld Trench → Aeaea (Return)",
+          "summary": "Sailing back down the stream of Oceanus from the Underworld Trench to Aeaea (Return).",
+          "citationKeys": [
+            "12.1-35"
+          ]
+        },
+        {
+          "eventId": "b12-step-2",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-27",
+          "locationIds": [
+            109,
+            77
+          ],
+          "label": "Aeaea (Return) → Island of the Sirens",
+          "summary": "Departing Aeaea past the flowery meadow of the Island of the Sirens.",
+          "citationKeys": [
+            "12.39-54"
+          ]
+        },
+        {
+          "eventId": "b12-step-3",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-28",
+          "locationIds": [
+            77,
+            78
+          ],
+          "label": "Island of the Sirens → Passage of Scylla and Charybdis",
+          "summary": "Entering the narrow Passage of Scylla and Charybdis (modeled on the Strait of Messina).",
+          "citationKeys": [
+            "12.73-110"
+          ]
+        },
+        {
+          "eventId": "b12-step-4",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-29",
+          "locationIds": [
+            78,
+            79
+          ],
+          "label": "Passage of Scylla and Charybdis → Scylla",
+          "summary": "Steering beneath the sheer cliff of six-headed Scylla on the northern shore.",
+          "citationKeys": [
+            "12.85-100"
+          ]
+        },
+        {
+          "eventId": "b12-step-5",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-30",
+          "locationIds": [
+            79,
+            80
+          ],
+          "label": "Scylla → Charybdis",
+          "summary": "Skirting the boiling whirlpool of Charybdis beneath the wild fig tree.",
+          "citationKeys": [
+            "12.101-110"
+          ]
+        },
+        {
+          "eventId": "b12-step-6",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-31",
+          "locationIds": [
+            80,
+            81
+          ],
+          "label": "Charybdis → Thrinacia",
+          "summary": "Emerging eastward from the narrow strait to the sacred island of Thrinacia.",
+          "citationKeys": [
+            "12.127-141"
+          ]
+        },
+        {
+          "eventId": "b12-step-7",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-32",
+          "locationIds": [
+            81,
+            82
+          ],
+          "label": "Thrinacia → Thrinacian Harbor",
+          "summary": "Mooring inside the hollow Thrinacian Harbor beside a freshwater spring.",
+          "citationKeys": [
+            "12.305-315"
+          ]
+        },
+        {
+          "eventId": "b12-step-8",
+          "character": "Odysseus",
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-33",
+          "locationIds": [
+            82,
+            83
+          ],
+          "label": "Thrinacian Harbor → Helios Pastures",
+          "summary": "Starving crew slaughters the immortal cattle in the Helios Pastures while Odysseus sleeps.",
+          "citationKeys": [
+            "12.325-330"
+          ]
+        },
+        {
+          "eventId": "b12-step-9",
+          "character": "Odysseus",
+          "routeGroup": "Calypso",
+          "segmentId": "odysseus-leg-34",
+          "locationIds": [
+            83,
+            1
+          ],
+          "label": "Helios Pastures → Ogygia",
+          "summary": "Shipwrecked by Zeus\u0027 thunderbolt; Odysseus drifts nine days on the keel to Ogygia.",
+          "citationKeys": [
+            "12.426-447"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 13,
+      "title": "Phaeacian Convoy to Phorcys Harbor \u0026 Cave of the Naiads",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "ReturnHome",
+        "Homecoming"
+      ],
+      "summary": "The Phaeacian convoy carries sleeping Odysseus across the threshold back to Phorcys Harbor on Ithaca, where he and Athena hide his treasures in the Cave of the Naiads.",
+      "primaryLocationIds": [
+        45,
+        49,
+        56,
+        2,
+        84,
+        85,
+        86,
+        87,
+        88,
+        90,
+        93,
+        52
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-42",
+        "odysseus-leg-43",
+        "odysseus-leg-44",
+        "odysseus-leg-45",
+        "odysseus-leg-46",
+        "odysseus-leg-47"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          34.485,
+          16.336
+        ],
+        [
+          38.947,
+          22.094
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b13-step-1",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-42",
+          "locationIds": [
+            52,
+            49
+          ],
+          "label": "Land of the Phaeacians → Phaeacian Harbor",
+          "summary": "Embarking at dusk from the Phaeacian Harbor after completing the flashback tale.",
+          "citationKeys": [
+            "13.1-80"
+          ]
+        },
+        {
+          "eventId": "b13-step-2",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-43",
+          "locationIds": [
+            49,
+            84
+          ],
+          "label": "Phaeacian Harbor → Phorcys Harbor",
+          "summary": "Supernatural overnight voyage aboard the Phaeacian convoy ship to Phorcys Harbor on Ithaca.",
+          "citationKeys": [
+            "13.80-125"
+          ]
+        },
+        {
+          "eventId": "b13-step-3",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-44",
+          "locationIds": [
+            84,
+            85
+          ],
+          "label": "Phorcys Harbor → Cave of the Naiads",
+          "summary": "Stowing the Phaeacian gifts inside the sacred Cave of the Naiads.",
+          "citationKeys": [
+            "13.102-112"
+          ]
+        },
+        {
+          "eventId": "b13-step-4",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-45",
+          "locationIds": [
+            85,
+            86
+          ],
+          "label": "Cave of the Naiads → Olive Tree of Athena",
+          "summary": "Sitting with Athena beneath the sacred Olive Tree of Athena to plan the suitors\u0027 downfall.",
+          "citationKeys": [
+            "13.116-125"
+          ]
+        },
+        {
+          "eventId": "b13-step-5",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-46",
+          "locationIds": [
+            86,
+            87
+          ],
+          "label": "Olive Tree of Athena → Raven\u0027s Crag",
+          "summary": "Climbing the rugged upland path toward Raven\u0027s Crag.",
+          "citationKeys": [
+            "13.344-351"
+          ]
+        },
+        {
+          "eventId": "b13-step-6",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-47",
+          "locationIds": [
+            87,
+            88
+          ],
+          "label": "Raven\u0027s Crag → Spring of Arethusa",
+          "summary": "Passing the dark waters of the Spring of Arethusa.",
+          "citationKeys": [
+            "13.407-408"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 14,
+      "title": "Disguised Odysseus at Eumaeus\u0027 Upland Farmstead",
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Homecoming"
+      ],
+      "summary": "Climbing past Raven\u0027s Crag and the Spring of Arethusa, the disguised Odysseus receives loyal hospitality from the swineherd Eumaeus at his farmstead.",
+      "primaryLocationIds": [
+        91,
+        87,
+        88,
+        90,
+        2
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-48"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b14-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-48",
+          "locationIds": [
+            88,
+            91
+          ],
+          "label": "Spring of Arethusa → Eumaeus\u0027 Farmstead",
+          "summary": "Arriving in beggar\u0027s disguise at Eumaeus\u0027 Farmstead.",
+          "citationKeys": [
+            "14.1-45"
+          ]
+        },
+        {
+          "eventId": "b14-loc-87",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": null,
+          "locationIds": [
+            87
+          ],
+          "label": "Raven\u0027s Crag",
+          "summary": "Raven\u0027s Crag in Book 14: Disguised Odysseus at Eumaeus\u0027 Upland Farmstead",
+          "citationKeys": [
+            "13.344-351"
+          ]
+        },
+        {
+          "eventId": "b14-loc-90",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": null,
+          "locationIds": [
+            90
+          ],
+          "label": "Ithacan Countryside",
+          "summary": "Ithacan Countryside in Book 14: Disguised Odysseus at Eumaeus\u0027 Upland Farmstead",
+          "citationKeys": [
+            "13.340-430"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 15,
+      "title": "Telemachus Returns from Sparta Past Pylos \u0026 Elis to Ithaca",
+      "activeCharacters": [
+        "Telemachus",
+        "Odysseus",
+        "Menelaus"
+      ],
+      "routeGroups": [
+        "Return"
+      ],
+      "summary": "Prompted by Athena at Lacedaemon, Telemachus drives back via Pherae to Pylos and sails past Elis to the Coast of Ithaca, evading the suitors\u0027 ambush in the strait.",
+      "primaryLocationIds": [
+        15,
+        14,
+        3,
+        93,
+        41,
+        42,
+        43,
+        92,
+        2,
+        91,
+        95
+      ],
+      "activeSegmentIds": [
+        "telemachus-leg-7",
+        "telemachus-leg-8",
+        "telemachus-leg-9",
+        "telemachus-leg-10"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          36.463,
+          20.008
+        ],
+        [
+          38.882,
+          23.03
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b15-step-1",
+          "character": "Telemachus",
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-7",
+          "locationIds": [
+            15,
+            14
+          ],
+          "label": "Lacedaemon → Pherae",
+          "summary": "Departing Lacedaemon by chariot and halting again overnight at Pherae.",
+          "citationKeys": [
+            "15.185-193"
+          ]
+        },
+        {
+          "eventId": "b15-step-2",
+          "character": "Telemachus",
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-8",
+          "locationIds": [
+            14,
+            3
+          ],
+          "label": "Pherae → Pylos",
+          "summary": "Returning to his ship at Pylos and boarding Theoclymenus.",
+          "citationKeys": [
+            "15.194-222"
+          ]
+        },
+        {
+          "eventId": "b15-step-3",
+          "character": "Telemachus",
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-9",
+          "locationIds": [
+            3,
+            93
+          ],
+          "label": "Pylos → Elis",
+          "summary": "Sailing north past sandy Phea and divine Elis, evading the suitors\u0027 ambush.",
+          "citationKeys": [
+            "15.295-300"
+          ]
+        },
+        {
+          "eventId": "b15-step-4",
+          "character": "Telemachus",
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-10",
+          "locationIds": [
+            93,
+            92
+          ],
+          "label": "Elis → Coast of Ithaca",
+          "summary": "Making landfall on the southern Coast of Ithaca at dawn.",
+          "citationKeys": [
+            "15.495-500"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 16,
+      "title": "Father and Son Reunite at Eumaeus\u0027 Farmstead",
+      "activeCharacters": [
+        "Telemachus",
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Homecoming"
+      ],
+      "summary": "Telemachus walks inland to Eumaeus\u0027 farmstead where Odysseus reveals himself to his son, while the suitors\u0027 ambush ship returns past the Hill of Hermes into Ithaca Harbor.",
+      "primaryLocationIds": [
+        91,
+        89,
+        11,
+        2,
+        92
+      ],
+      "activeSegmentIds": [
+        "telemachus-leg-11",
+        "telemachus-leg-12"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b16-step-1",
+          "character": "Telemachus",
+          "routeGroup": "Homecoming",
+          "segmentId": "telemachus-leg-11",
+          "locationIds": [
+            92,
+            91
+          ],
+          "label": "Coast of Ithaca → Eumaeus\u0027 Farmstead",
+          "summary": "Walking inland to Eumaeus\u0027 Farmstead where he reunites with Odysseus.",
+          "citationKeys": [
+            "16.1-220"
+          ]
+        },
+        {
+          "eventId": "b16-step-2",
+          "character": "Telemachus",
+          "routeGroup": "Homecoming",
+          "segmentId": "telemachus-leg-12",
+          "locationIds": [
+            91,
+            89
+          ],
+          "label": "Eumaeus\u0027 Farmstead → Hill of Hermes",
+          "summary": "Returning toward the city past the Hill of Hermes overlooking Ithaca Harbor.",
+          "citationKeys": [
+            "16.470-474"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 17,
+      "title": "Along the Assembly Road \u0026 Stone Fountain into Odysseus\u0027 Palace",
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus"
+      ],
+      "routeGroups": [
+        "Homecoming",
+        "Palace"
+      ],
+      "summary": "Odysseus and Eumaeus walk down the Assembly Road past the Fountain of Ithaca and the Goatherd\u0027s Route into the Outer Court and Stone Threshold of the palace.",
+      "primaryLocationIds": [
+        91,
+        98,
+        94,
+        97,
+        99,
+        96,
+        100,
+        2,
+        89
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-49",
+        "odysseus-leg-50",
+        "odysseus-leg-51",
+        "odysseus-leg-52",
+        "odysseus-leg-53",
+        "telemachus-leg-13"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b17-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-49",
+          "locationIds": [
+            91,
+            98
+          ],
+          "label": "Eumaeus\u0027 Farmstead → Assembly Road to Town",
+          "summary": "Walking down the rugged Assembly Road to Town with Eumaeus.",
+          "citationKeys": [
+            "17.1-40"
+          ]
+        },
+        {
+          "eventId": "b17-step-2",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-50",
+          "locationIds": [
+            98,
+            94
+          ],
+          "label": "Assembly Road to Town → Fountain of Ithaca",
+          "summary": "Pausing at the stone Fountain of Ithaca outside the town.",
+          "citationKeys": [
+            "17.204-211"
+          ]
+        },
+        {
+          "eventId": "b17-step-3",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-51",
+          "locationIds": [
+            94,
+            97
+          ],
+          "label": "Fountain of Ithaca → Goatherd\u0027s Route",
+          "summary": "Encountering Melanthius along the Goatherd\u0027s Route.",
+          "citationKeys": [
+            "17.212-260"
+          ]
+        },
+        {
+          "eventId": "b17-step-4",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-52",
+          "locationIds": [
+            97,
+            99
+          ],
+          "label": "Goatherd\u0027s Route → Outer Court of Odysseus\u0027 House",
+          "summary": "Entering the Outer Court of Odysseus\u0027 House where old Argos recognizes his master.",
+          "citationKeys": [
+            "17.260-330"
+          ]
+        },
+        {
+          "eventId": "b17-step-5",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-53",
+          "locationIds": [
+            99,
+            96
+          ],
+          "label": "Outer Court of Odysseus\u0027 House → Stone Threshold of Odysseus\u0027 Hall",
+          "summary": "Taking his seat as a beggar upon the ash-wood Stone Threshold of Odysseus\u0027 Hall.",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        },
+        {
+          "eventId": "b17-step-6",
+          "character": "Telemachus",
+          "routeGroup": "Palace",
+          "segmentId": "telemachus-leg-13",
+          "locationIds": [
+            89,
+            99
+          ],
+          "label": "Hill of Hermes → Outer Court of Odysseus\u0027 House",
+          "summary": "Entering the Outer Court and palace hall ahead of the disguised Odysseus.",
+          "citationKeys": [
+            "17.328-355"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 18,
+      "title": "Confrontations Upon the Threshold of the Hall",
+      "activeCharacters": [
+        "Telemachus",
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Palace"
+      ],
+      "summary": "Inside the palace hall on Ithaca, the disguised Odysseus endures the insults of the suitors and wrestles Irus at the threshold.",
+      "primaryLocationIds": [
+        96,
+        99,
+        100,
+        2
+      ],
+      "activeSegmentIds": [
+        
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b18-loc-96",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            96
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall",
+          "summary": "Stone Threshold of Odysseus\u0027 Hall in Book 18: Confrontations Upon the Threshold of the Hall",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        },
+        {
+          "eventId": "b18-loc-99",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            99
+          ],
+          "label": "Outer Court of Odysseus\u0027 House",
+          "summary": "Outer Court of Odysseus\u0027 House in Book 18: Confrontations Upon the Threshold of the Hall",
+          "citationKeys": [
+            "17.260-330"
+          ]
+        },
+        {
+          "eventId": "b18-loc-100",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            100
+          ],
+          "label": "Cloister Court",
+          "summary": "Cloister Court in Book 18: Confrontations Upon the Threshold of the Hall",
+          "citationKeys": [
+            "20.1-392"
+          ]
+        },
+        {
+          "eventId": "b18-loc-2",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            2
+          ],
+          "label": "Ithaca",
+          "summary": "Ithaca in Book 18: Confrontations Upon the Threshold of the Hall",
+          "citationKeys": [
+            "1.55-60"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 19,
+      "title": "Night Interview with Penelope \u0026 the Scar of Odysseus",
+      "activeCharacters": [
+        "Telemachus",
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Palace"
+      ],
+      "summary": "By night in the hall, Odysseus speaks with Penelope of Crete and the twin Gates of Dreams while Eurycleia recognizes his scar.",
+      "primaryLocationIds": [
+        100,
+        96,
+        2,
+        35,
+        105
+      ],
+      "activeSegmentIds": [
+        
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b19-loc-100",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            100
+          ],
+          "label": "Cloister Court",
+          "summary": "Cloister Court in Book 19: Night Interview with Penelope \u0026 the Scar of Odysseus",
+          "citationKeys": [
+            "20.1-392"
+          ]
+        },
+        {
+          "eventId": "b19-loc-96",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            96
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall",
+          "summary": "Stone Threshold of Odysseus\u0027 Hall in Book 19: Night Interview with Penelope \u0026 the Scar of Odysseus",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        },
+        {
+          "eventId": "b19-loc-2",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            2
+          ],
+          "label": "Ithaca",
+          "summary": "Ithaca in Book 19: Night Interview with Penelope \u0026 the Scar of Odysseus",
+          "citationKeys": [
+            "1.55-60"
+          ]
+        },
+        {
+          "eventId": "b19-loc-35",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            35
+          ],
+          "label": "Crete",
+          "summary": "Crete in Book 19: Night Interview with Penelope \u0026 the Scar of Odysseus",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 20,
+      "title": "Omens in the Cloister Court on the Eve of the Feast",
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus"
+      ],
+      "routeGroups": [
+        "Palace"
+      ],
+      "summary": "Dawn breaks over the Cloister Court and palace precincts as Zeus sends thunder from Olympus and Theoclymenus prophesies the suitors\u0027 doom.",
+      "primaryLocationIds": [
+        100,
+        99,
+        96,
+        2,
+        54
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-54"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b20-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-54",
+          "locationIds": [
+            96,
+            100
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall → Cloister Court",
+          "summary": "Moving through the Cloister Court on the eve of the bow contest.",
+          "citationKeys": [
+            "20.1-392"
+          ]
+        },
+        {
+          "eventId": "b20-loc-99",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            99
+          ],
+          "label": "Outer Court of Odysseus\u0027 House",
+          "summary": "Outer Court of Odysseus\u0027 House in Book 20: Omens in the Cloister Court on the Eve of the Feast",
+          "citationKeys": [
+            "17.260-330"
+          ]
+        },
+        {
+          "eventId": "b20-loc-2",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            2
+          ],
+          "label": "Ithaca",
+          "summary": "Ithaca in Book 20: Omens in the Cloister Court on the Eve of the Feast",
+          "citationKeys": [
+            "1.55-60"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 21,
+      "title": "The Store Room \u0026 the Contest of the Great Bow",
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus"
+      ],
+      "routeGroups": [
+        "Palace"
+      ],
+      "summary": "Penelope fetches the great bow of Iphitus (given to Odysseus at Messene) from the Store Room; Odysseus strings the bow from the Stone Threshold.",
+      "primaryLocationIds": [
+        106,
+        100,
+        96,
+        2,
+        15,
+        101,
+        93
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-55"
+      ],
+      "referencedSegmentIds": [
+        "odysseus-past-messene"
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b21-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-55",
+          "locationIds": [
+            100,
+            106
+          ],
+          "label": "Cloister Court → Store Room of Odysseus\u0027 House",
+          "summary": "Penelope retrieves Odysseus\u0027 bow from the inner Store Room; the reckoning begins.",
+          "citationKeys": [
+            "21.1-40"
+          ]
+        },
+        {
+          "eventId": "b21-loc-96",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            96
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall",
+          "summary": "Stone Threshold of Odysseus\u0027 Hall in Book 21: The Store Room \u0026 the Contest of the Great Bow",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        },
+        {
+          "eventId": "b21-loc-2",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            2
+          ],
+          "label": "Ithaca",
+          "summary": "Ithaca in Book 21: The Store Room \u0026 the Contest of the Great Bow",
+          "citationKeys": [
+            "21.1-43",
+            "21.101-135"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 22,
+      "title": "Reckoning with the Suitors in the Palace Hall",
+      "activeCharacters": [
+        "Telemachus",
+        "Odysseus"
+      ],
+      "routeGroups": [
+        "Palace"
+      ],
+      "summary": "From the Stone Threshold, Odysseus and Telemachus slay the suitors across the hall and Cloister Court and purify the palace.",
+      "primaryLocationIds": [
+        96,
+        100,
+        99,
+        106,
+        2
+      ],
+      "activeSegmentIds": [
+        
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b22-loc-96",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            96
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall",
+          "summary": "Stone Threshold of Odysseus\u0027 Hall in Book 22: Reckoning with the Suitors in the Palace Hall",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        },
+        {
+          "eventId": "b22-loc-100",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            100
+          ],
+          "label": "Cloister Court",
+          "summary": "Cloister Court in Book 22: Reckoning with the Suitors in the Palace Hall",
+          "citationKeys": [
+            "20.1-392"
+          ]
+        },
+        {
+          "eventId": "b22-loc-99",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            99
+          ],
+          "label": "Outer Court of Odysseus\u0027 House",
+          "summary": "Outer Court of Odysseus\u0027 House in Book 22: Reckoning with the Suitors in the Palace Hall",
+          "citationKeys": [
+            "17.260-330"
+          ]
+        },
+        {
+          "eventId": "b22-loc-106",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            106
+          ],
+          "label": "Store Room of Odysseus\u0027 House",
+          "summary": "Store Room of Odysseus\u0027 House in Book 22: Reckoning with the Suitors in the Palace Hall",
+          "citationKeys": [
+            "21.1-40"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 23,
+      "title": "The Olive-Tree Bed \u0026 Recognition of Penelope",
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus"
+      ],
+      "routeGroups": [
+        "Homecoming"
+      ],
+      "summary": "Penelope tests Odysseus with the secret of their olive-tree bed, and Odysseus recounts his entire journey from Troy to Ithaca.",
+      "primaryLocationIds": [
+        100,
+        96,
+        2,
+        106
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-56"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": true,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          38.31,
+          20.66
+        ],
+        [
+          38.42,
+          20.76
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b23-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-56",
+          "locationIds": [
+            106,
+            2
+          ],
+          "label": "Store Room of Odysseus\u0027 House → Ithaca",
+          "summary": "Reclaiming rule over his house and homeland on Ithaca.",
+          "citationKeys": [
+            "23.205-246"
+          ]
+        },
+        {
+          "eventId": "b23-loc-100",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            100
+          ],
+          "label": "Cloister Court",
+          "summary": "Cloister Court in Book 23: The Olive-Tree Bed \u0026 Recognition of Penelope",
+          "citationKeys": [
+            "20.1-392"
+          ]
+        },
+        {
+          "eventId": "b23-loc-96",
+          "character": "Odysseus",
+          "routeGroup": "Palace",
+          "segmentId": null,
+          "locationIds": [
+            96
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall",
+          "summary": "Stone Threshold of Odysseus\u0027 Hall in Book 23: The Olive-Tree Bed \u0026 Recognition of Penelope",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        }
+      ]
+    },
+    {
+      "book": 24,
+      "title": "Hermes Leads the Shades to Asphodel \u0026 Peace at Laertes\u0027 Farm",
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus",
+        "Suitors",
+        "Menelaus"
+      ],
+      "routeGroups": [
+        "Restoration",
+        "Psychopomp"
+      ],
+      "summary": "Hermes leads the suitors\u0027 shades past Oceanus, the Rock of Leucas, and the Gates of the Sun and Dreams to the Meadow of Asphodel, while Odysseus and Telemachus reunite with Laertes at his farm.",
+      "primaryLocationIds": [
+        2,
+        40,
+        103,
+        104,
+        105,
+        102,
+        39,
+        90,
+        95,
+        99
+      ],
+      "activeSegmentIds": [
+        "odysseus-leg-57",
+        "odysseus-leg-58",
+        "telemachus-leg-14",
+        "psychopomp-leg-1",
+        "psychopomp-leg-2",
+        "psychopomp-leg-3",
+        "psychopomp-leg-4",
+        "psychopomp-leg-5"
+      ],
+      "referencedSegmentIds": [
+        
+      ],
+      "isInteriorStationary": false,
+      "frameContext": null,
+      "cameraBounds": [
+        [
+          -5.765,
+          -32.7
+        ],
+        [
+          44.197,
+          42.7
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "b24-step-1",
+          "character": "Odysseus",
+          "routeGroup": "Restoration",
+          "segmentId": "odysseus-leg-57",
+          "locationIds": [
+            2,
+            90
+          ],
+          "label": "Ithaca → Ithacan Countryside",
+          "summary": "Setting out at dawn across the Ithacan Countryside with Telemachus.",
+          "citationKeys": [
+            "24.205-340"
+          ]
+        },
+        {
+          "eventId": "b24-step-2",
+          "character": "Odysseus",
+          "routeGroup": "Restoration",
+          "segmentId": "odysseus-leg-58",
+          "locationIds": [
+            90,
+            95
+          ],
+          "label": "Ithacan Countryside → Farm of Laertes",
+          "summary": "Reuniting with aged Laertes in the orchard at the Farm of Laertes.",
+          "citationKeys": [
+            "24.205-340"
+          ]
+        },
+        {
+          "eventId": "b24-step-3",
+          "character": "Telemachus",
+          "routeGroup": "Restoration",
+          "segmentId": "telemachus-leg-14",
+          "locationIds": [
+            99,
+            95
+          ],
+          "label": "Outer Court of Odysseus\u0027 House → Farm of Laertes",
+          "summary": "Accompanying Odysseus across the countryside to the Farm of Laertes.",
+          "citationKeys": [
+            "24.205-340"
+          ]
+        },
+        {
+          "eventId": "b24-step-4",
+          "character": "Suitors",
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-1",
+          "locationIds": [
+            2,
+            40
+          ],
+          "label": "Ithaca → Oceanus",
+          "summary": "Hermes leads the gibbering shades of the slain suitors from Ithaca along the dank ways to the stream of Oceanus.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "b24-step-5",
+          "character": "Suitors",
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-2",
+          "locationIds": [
+            40,
+            103
+          ],
+          "label": "Oceanus → Rock of Leucas",
+          "summary": "Passing beyond Oceanus to the gleaming White Rock of Leucas at the threshold of the dead.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "b24-step-6",
+          "character": "Suitors",
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-3",
+          "locationIds": [
+            103,
+            104
+          ],
+          "label": "Rock of Leucas → Gates of the Sun",
+          "summary": "Passing the cosmic Gates of the Sun along the outer rim.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "b24-step-7",
+          "character": "Suitors",
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-4",
+          "locationIds": [
+            104,
+            105
+          ],
+          "label": "Gates of the Sun → Gates of Dreams",
+          "summary": "Passing the land and twin Gates of Dreams.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "b24-step-8",
+          "character": "Suitors",
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-5",
+          "locationIds": [
+            105,
+            102
+          ],
+          "label": "Gates of Dreams → Meadow of Asphodel",
+          "summary": "Arriving swiftly at the Meadow of Asphodel where the phantoms of the dead dwell.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        }
+      ]
+    }
+  ],
+  "chronologicalPhases": [
+    {
+      "phase": 1,
+      "title": "Fall of Troy \u0026 Aegean Departures (Year 1)",
+      "correspondingBooks": [
+        3,
+        4,
+        9
+      ],
+      "activeCharacters": [
+        "Odysseus",
+        "Menelaus"
+      ],
+      "summary": "Odysseus departs Troy for Ismarus and Cape Malea, while Menelaus and Nestor cross the Aegean via Tenedos, Lesbos, Chios, and Geraistos to Cape Malea.",
+      "locationIds": [
+        16,
+        58,
+        34,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "segmentIds": [
+        "odysseus-leg-1",
+        "odysseus-leg-2",
+        "menelaus-leg-1",
+        "menelaus-leg-2",
+        "menelaus-leg-3",
+        "menelaus-leg-4",
+        "menelaus-leg-5",
+        "menelaus-leg-6",
+        "menelaus-leg-7",
+        "menelaus-leg-8",
+        "menelaus-leg-9"
+      ],
+      "cameraBounds": [
+        [
+          35.791,
+          22.13
+        ],
+        [
+          41.552,
+          27.353
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p1-step-1",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-1",
+          "locationIds": [
+            16,
+            58
+          ],
+          "label": "Troy → Ismarus (Book 9)",
+          "summary": "Departure from Troy to Ismarus, city of the Cicones.",
+          "citationKeys": [
+            "9.39-61"
+          ]
+        },
+        {
+          "eventId": "p1-step-2",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-2",
+          "locationIds": [
+            58,
+            34
+          ],
+          "label": "Ismarus → Cape Malea (Book 9)",
+          "summary": "Sailing south through the Aegean to the threshold of Cape Malea.",
+          "citationKeys": [
+            "9.80-81"
+          ]
+        },
+        {
+          "eventId": "p1-step-3",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-1",
+          "locationIds": [
+            16,
+            17
+          ],
+          "label": "Troy → Tenedos (Book 3)",
+          "summary": "Sailing from Troy to Tenedos after the sack of the city.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-4",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-2",
+          "locationIds": [
+            17,
+            18
+          ],
+          "label": "Tenedos → Lesbos (Book 3)",
+          "summary": "Joining Nestor at Lesbos to debate the Aegean crossing.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-5",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-3",
+          "locationIds": [
+            18,
+            19
+          ],
+          "label": "Lesbos → Chios (Book 3)",
+          "summary": "Sailing past Chios along the eastern Aegean.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-6",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-4",
+          "locationIds": [
+            19,
+            20
+          ],
+          "label": "Chios → Psyra (Book 3)",
+          "summary": "Passing windward of Psyra island.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-7",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-5",
+          "locationIds": [
+            20,
+            21
+          ],
+          "label": "Psyra → Mimas Headland (Book 3)",
+          "summary": "Navigating past windy Mimas Headland.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-8",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-6",
+          "locationIds": [
+            21,
+            22
+          ],
+          "label": "Mimas Headland → Euboea (Book 3)",
+          "summary": "Crossing the open Aegean westward to Euboea with a fair wind.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-9",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-7",
+          "locationIds": [
+            22,
+            23
+          ],
+          "label": "Euboea → Geraistos (Book 3)",
+          "summary": "Landing by night at Geraistos at the southern tip of Euboea.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-10",
+          "character": "Menelaus",
+          "narrativeBook": 3,
+          "routeGroup": "HomecomingBackstory",
+          "segmentId": "menelaus-leg-8",
+          "locationIds": [
+            23,
+            24
+          ],
+          "label": "Geraistos → Argos (Book 3)",
+          "summary": "Nestor\u0027s companions sail on toward Argos while Menelaus steers south.",
+          "citationKeys": [
+            "3.151-183"
+          ]
+        },
+        {
+          "eventId": "p1-step-11",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-9",
+          "locationIds": [
+            24,
+            34
+          ],
+          "label": "Argos → Cape Malea (Book 4)",
+          "summary": "Rounding the treacherous headland of Cape Malea where Zeus sends a mountain-high gale.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "title": "Early Mythological-World Wanderings \u0026 Eastern Storms (Years 1–2)",
+      "correspondingBooks": [
+        4,
+        9,
+        10
+      ],
+      "activeCharacters": [
+        "Odysseus",
+        "Menelaus"
+      ],
+      "summary": "Gales at Cape Malea sweep Odysseus into the Mythological World (Lotus-Eaters, Cyclopes, Aeolia, Telepylus, Aeaea) and Menelaus to Crete, Cyprus, Phoenicia, Egypt, and Libya.",
+      "locationIds": [
+        34,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        92,
+        107,
+        108,
+        66,
+        67,
+        68,
+        69,
+        70,
+        35,
+        36,
+        37,
+        38,
+        25,
+        26,
+        27,
+        28
+      ],
+      "segmentIds": [
+        "odysseus-leg-3",
+        "odysseus-leg-4",
+        "odysseus-leg-5",
+        "odysseus-leg-6",
+        "odysseus-leg-7",
+        "odysseus-leg-8",
+        "odysseus-leg-9",
+        "odysseus-leg-10",
+        "odysseus-leg-11",
+        "odysseus-leg-12",
+        "odysseus-leg-13",
+        "odysseus-leg-14",
+        "odysseus-leg-15",
+        "odysseus-leg-16",
+        "odysseus-leg-17",
+        "menelaus-leg-10",
+        "menelaus-leg-11",
+        "menelaus-leg-12",
+        "menelaus-leg-13",
+        "menelaus-leg-14",
+        "menelaus-leg-15",
+        "menelaus-leg-16",
+        "menelaus-leg-17"
+      ],
+      "cameraBounds": [
+        [
+          24.105,
+          -8.289
+        ],
+        [
+          43.43,
+          41.621
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p2-step-1",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-3",
+          "locationIds": [
+            34,
+            59
+          ],
+          "label": "Cape Malea → Land of the Lotus-Eaters (Book 9)",
+          "summary": "Nine-day north gale blows fleet beyond Cape Malea to the Lotus-Eaters.",
+          "citationKeys": [
+            "9.82-104"
+          ]
+        },
+        {
+          "eventId": "p2-step-2",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-4",
+          "locationIds": [
+            59,
+            60
+          ],
+          "label": "Land of the Lotus-Eaters → Land of the Cyclopes (Book 9)",
+          "summary": "Voyage across the Mythological Sea to the lawless Land of the Cyclopes.",
+          "citationKeys": [
+            "9.105-115"
+          ]
+        },
+        {
+          "eventId": "p2-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-5",
+          "locationIds": [
+            60,
+            61
+          ],
+          "label": "Land of the Cyclopes → Goat Island (Book 9)",
+          "summary": "Approaching the wooded offshore Goat Island opposite the Cyclops coast.",
+          "citationKeys": [
+            "9.116-141"
+          ]
+        },
+        {
+          "eventId": "p2-step-4",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-6",
+          "locationIds": [
+            61,
+            62
+          ],
+          "label": "Goat Island → Goat Island Harbor (Book 9)",
+          "summary": "Beaching the fleet inside the sheltered Goat Island Harbor.",
+          "citationKeys": [
+            "9.136-141"
+          ]
+        },
+        {
+          "eventId": "p2-step-5",
+          "character": "Odysseus",
+          "narrativeBook": 9,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-7",
+          "locationIds": [
+            62,
+            63
+          ],
+          "label": "Goat Island Harbor → Cyclops Cave (Book 9)",
+          "summary": "Crossing with one ship from the harbor to Polyphemus\u0027 cave on the headland.",
+          "citationKeys": [
+            "9.181-245"
+          ]
+        },
+        {
+          "eventId": "p2-step-6",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-8",
+          "locationIds": [
+            63,
+            64
+          ],
+          "label": "Cyclops Cave → Aeolia (Book 10)",
+          "summary": "Escape from the blinded Cyclops to the floating bronze-walled island of Aeolia.",
+          "citationKeys": [
+            "10.1-14"
+          ]
+        },
+        {
+          "eventId": "p2-step-7",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-9",
+          "locationIds": [
+            64,
+            65
+          ],
+          "label": "Aeolia → Home of Aeolus (Book 10)",
+          "summary": "Received for a month at the Home of Aeolus, who binds the winds in a leather bag.",
+          "citationKeys": [
+            "10.1-79"
+          ]
+        },
+        {
+          "eventId": "p2-step-8",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "NearHome",
+          "segmentId": "odysseus-leg-10",
+          "locationIds": [
+            65,
+            92
+          ],
+          "label": "Home of Aeolus → Coast of Ithaca (Book 10)",
+          "summary": "Nine days sailing with Zephyrus within sight of the Coast of Ithaca\u0027s watchfires.",
+          "citationKeys": [
+            "10.26-31"
+          ]
+        },
+        {
+          "eventId": "p2-step-9",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-11",
+          "locationIds": [
+            92,
+            107
+          ],
+          "label": "Coast of Ithaca → Aeolia (Second Visit) (Book 10)",
+          "summary": "Crew opens the bag of winds; tempest blasts the ships back to Aeolia.",
+          "citationKeys": [
+            "10.54-76"
+          ]
+        },
+        {
+          "eventId": "p2-step-10",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-12",
+          "locationIds": [
+            107,
+            108
+          ],
+          "label": "Aeolia (Second Visit) → Home of Aeolus (Second Visit) (Book 10)",
+          "summary": "Aeolus expels Odysseus from the Home of Aeolus on his second visit.",
+          "citationKeys": [
+            "10.54-76"
+          ]
+        },
+        {
+          "eventId": "p2-step-11",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-13",
+          "locationIds": [
+            108,
+            66
+          ],
+          "label": "Home of Aeolus (Second Visit) → Telepylus (Book 10)",
+          "summary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+          "citationKeys": [
+            "10.80-132"
+          ]
+        },
+        {
+          "eventId": "p2-step-12",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-14",
+          "locationIds": [
+            66,
+            67
+          ],
+          "label": "Telepylus → Laestrygonian Harbor (Book 10)",
+          "summary": "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.",
+          "citationKeys": [
+            "10.87-94"
+          ]
+        },
+        {
+          "eventId": "p2-step-13",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Wanderings",
+          "segmentId": "odysseus-leg-15",
+          "locationIds": [
+            67,
+            68
+          ],
+          "label": "Laestrygonian Harbor → Land of the Laestrygonians (Book 10)",
+          "summary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+          "citationKeys": [
+            "10.106-132"
+          ]
+        },
+        {
+          "eventId": "p2-step-14",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Circe",
+          "segmentId": "odysseus-leg-16",
+          "locationIds": [
+            68,
+            69
+          ],
+          "label": "Land of the Laestrygonians → Aeaea (Book 10)",
+          "summary": "Odysseus\u0027 lone surviving ship cuts its cable and escapes to Circe\u0027s island of Aeaea.",
+          "citationKeys": [
+            "10.135-198"
+          ]
+        },
+        {
+          "eventId": "p2-step-15",
+          "character": "Odysseus",
+          "narrativeBook": 10,
+          "routeGroup": "Circe",
+          "segmentId": "odysseus-leg-17",
+          "locationIds": [
+            69,
+            70
+          ],
+          "label": "Aeaea → House of Circe (Book 10)",
+          "summary": "Marching inland through the sacred woods to the stone House of Circe.",
+          "citationKeys": [
+            "10.210-243"
+          ]
+        },
+        {
+          "eventId": "p2-step-16",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-10",
+          "locationIds": [
+            34,
+            35
+          ],
+          "label": "Cape Malea → Crete (Book 4)",
+          "summary": "Half of Menelaus\u0027 fleet is driven south by the storm to Crete.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "p2-step-17",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-11",
+          "locationIds": [
+            35,
+            36
+          ],
+          "label": "Crete → River Iardanos (Book 4)",
+          "summary": "Passing the Cretan landmark of River Iardanos.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "p2-step-18",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-12",
+          "locationIds": [
+            36,
+            37
+          ],
+          "label": "River Iardanos → Gortyn (Book 4)",
+          "summary": "Ships dashed against the sheer cliffs on the border of Gortyn.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "p2-step-19",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-13",
+          "locationIds": [
+            37,
+            38
+          ],
+          "label": "Gortyn → Phaistos (Book 4)",
+          "summary": "Surviving crews cast ashore near the smooth rock of Phaistos.",
+          "citationKeys": [
+            "4.276-308"
+          ]
+        },
+        {
+          "eventId": "p2-step-20",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-14",
+          "locationIds": [
+            38,
+            25
+          ],
+          "label": "Phaistos → Cyprus (Book 4)",
+          "summary": "Wandering eastward across the sea to Cyprus.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "p2-step-21",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-15",
+          "locationIds": [
+            25,
+            26
+          ],
+          "label": "Cyprus → Phoenicia (Book 4)",
+          "summary": "Sailing to the maritime ports of Phoenicia.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "p2-step-22",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-16",
+          "locationIds": [
+            26,
+            27
+          ],
+          "label": "Phoenicia → Egypt (Book 4)",
+          "summary": "Entering the Nile Delta of Egypt and gathering wealth.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        },
+        {
+          "eventId": "p2-step-23",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "Wanderings",
+          "segmentId": "menelaus-leg-17",
+          "locationIds": [
+            27,
+            28
+          ],
+          "label": "Egypt → Libya (Book 4)",
+          "summary": "Voyaging along the Cyrenaican coast of Libya where lambs are born horned.",
+          "citationKeys": [
+            "4.76-112"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "title": "Book 11 Katabasis to the Cosmic Underworld (Year 2)",
+      "correspondingBooks": [
+        10,
+        11,
+        12
+      ],
+      "activeCharacters": [
+        "Odysseus"
+      ],
+      "summary": "From Aeaea, Odysseus sails across the cosmic boundary of Oceanus to Cimmeria and the Underworld Trench, progressing through Erebus, Asphodel, and Hades before returning to Aeaea.",
+      "locationIds": [
+        70,
+        40,
+        72,
+        71,
+        75,
+        74,
+        102,
+        73,
+        76,
+        109
+      ],
+      "segmentIds": [
+        "odysseus-leg-18",
+        "odysseus-leg-19",
+        "odysseus-leg-20",
+        "odysseus-leg-21",
+        "odysseus-leg-22",
+        "odysseus-leg-23",
+        "odysseus-leg-24",
+        "odysseus-leg-25",
+        "odysseus-leg-26"
+      ],
+      "cameraBounds": [
+        [
+          -9.4,
+          -11.8
+        ],
+        [
+          37.4,
+          55.8
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p3-step-1",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-18",
+          "locationIds": [
+            70,
+            40
+          ],
+          "label": "House of Circe → Oceanus (Book 11)",
+          "summary": "Sailing southwest from Aeaea with Circe\u0027s North Wind to the cosmic stream of Oceanus.",
+          "citationKeys": [
+            "11.13-22"
+          ]
+        },
+        {
+          "eventId": "p3-step-2",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-19",
+          "locationIds": [
+            40,
+            72
+          ],
+          "label": "Oceanus → Shore of Oceanus (Book 11)",
+          "summary": "Crossing the stream of Oceanus to beach the ship on the further Shore of Oceanus.",
+          "citationKeys": [
+            "11.13-22"
+          ]
+        },
+        {
+          "eventId": "p3-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-20",
+          "locationIds": [
+            72,
+            71
+          ],
+          "label": "Shore of Oceanus → Cimmeria (Book 11)",
+          "summary": "Entering the fog-shrouded realm of Cimmeria where Helios never shines.",
+          "citationKeys": [
+            "11.13-19"
+          ]
+        },
+        {
+          "eventId": "p3-step-4",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-21",
+          "locationIds": [
+            71,
+            75
+          ],
+          "label": "Cimmeria → Underworld Trench (Book 11)",
+          "summary": "Marching along the bank to dig the votive Underworld Trench for the dead.",
+          "citationKeys": [
+            "11.23-36"
+          ]
+        },
+        {
+          "eventId": "p3-step-5",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-22",
+          "locationIds": [
+            75,
+            74
+          ],
+          "label": "Underworld Trench → Erebus (Book 11)",
+          "summary": "Shades swarm upward from the dark pit of Erebus.",
+          "citationKeys": [
+            "11.34-43"
+          ]
+        },
+        {
+          "eventId": "p3-step-6",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-23",
+          "locationIds": [
+            74,
+            102
+          ],
+          "label": "Erebus → Meadow of Asphodel (Book 11)",
+          "summary": "Encountering Tiresias, Antikleia, and the heroes across the Meadow of Asphodel.",
+          "citationKeys": [
+            "11.538-540"
+          ]
+        },
+        {
+          "eventId": "p3-step-7",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-24",
+          "locationIds": [
+            102,
+            73
+          ],
+          "label": "Meadow of Asphodel → Hades (Book 11)",
+          "summary": "Gazing deeper into the realm of Hades and the judgments of the dead.",
+          "citationKeys": [
+            "11.150-224"
+          ]
+        },
+        {
+          "eventId": "p3-step-8",
+          "character": "Odysseus",
+          "narrativeBook": 11,
+          "routeGroup": "Underworld",
+          "segmentId": "odysseus-leg-25",
+          "locationIds": [
+            73,
+            76
+          ],
+          "label": "Hades → House of Hades (Book 11)",
+          "summary": "The dread House of Hades and Persephone at the eastern abyss.",
+          "citationKeys": [
+            "10.561-566"
+          ]
+        },
+        {
+          "eventId": "p3-step-9",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "Circe",
+          "segmentId": "odysseus-leg-26",
+          "locationIds": [
+            75,
+            109
+          ],
+          "label": "Underworld Trench → Aeaea (Return) (Book 12)",
+          "summary": "Sailing back down the stream of Oceanus from the Underworld Trench to Aeaea (Return).",
+          "citationKeys": [
+            "12.1-35"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "title": "The Mythic Gauntlet, Strait of Messina \u0026 Shipwreck (Years 2–3)",
+      "correspondingBooks": [
+        4,
+        12
+      ],
+      "activeCharacters": [
+        "Odysseus",
+        "Menelaus"
+      ],
+      "summary": "Odysseus passes the Sirens, threads the Strait of Messina between Scylla and Charybdis, is stranded on Thrinacia, and drifts to Ogygia; Menelaus consults Proteus off Pharos and returns to Sparta.",
+      "locationIds": [
+        109,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        1,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        15,
+        40,
+        39
+      ],
+      "segmentIds": [
+        "odysseus-leg-27",
+        "odysseus-leg-28",
+        "odysseus-leg-29",
+        "odysseus-leg-30",
+        "odysseus-leg-31",
+        "odysseus-leg-32",
+        "odysseus-leg-33",
+        "odysseus-leg-34",
+        "menelaus-leg-18",
+        "menelaus-leg-19",
+        "menelaus-leg-20",
+        "menelaus-leg-21",
+        "menelaus-leg-22",
+        "menelaus-leg-23",
+        "menelaus-prophecy-1",
+        "menelaus-prophecy-2"
+      ],
+      "cameraBounds": [
+        [
+          1.339,
+          -9.7
+        ],
+        [
+          41.736,
+          39.7
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p4-step-1",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-27",
+          "locationIds": [
+            109,
+            77
+          ],
+          "label": "Aeaea (Return) → Island of the Sirens (Book 12)",
+          "summary": "Departing Aeaea past the flowery meadow of the Island of the Sirens.",
+          "citationKeys": [
+            "12.39-54"
+          ]
+        },
+        {
+          "eventId": "p4-step-2",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-28",
+          "locationIds": [
+            77,
+            78
+          ],
+          "label": "Island of the Sirens → Passage of Scylla and Charybdis (Book 12)",
+          "summary": "Entering the narrow Passage of Scylla and Charybdis (modeled on the Strait of Messina).",
+          "citationKeys": [
+            "12.73-110"
+          ]
+        },
+        {
+          "eventId": "p4-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-29",
+          "locationIds": [
+            78,
+            79
+          ],
+          "label": "Passage of Scylla and Charybdis → Scylla (Book 12)",
+          "summary": "Steering beneath the sheer cliff of six-headed Scylla on the northern shore.",
+          "citationKeys": [
+            "12.85-100"
+          ]
+        },
+        {
+          "eventId": "p4-step-4",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-30",
+          "locationIds": [
+            79,
+            80
+          ],
+          "label": "Scylla → Charybdis (Book 12)",
+          "summary": "Skirting the boiling whirlpool of Charybdis beneath the wild fig tree.",
+          "citationKeys": [
+            "12.101-110"
+          ]
+        },
+        {
+          "eventId": "p4-step-5",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-31",
+          "locationIds": [
+            80,
+            81
+          ],
+          "label": "Charybdis → Thrinacia (Book 12)",
+          "summary": "Emerging eastward from the narrow strait to the sacred island of Thrinacia.",
+          "citationKeys": [
+            "12.127-141"
+          ]
+        },
+        {
+          "eventId": "p4-step-6",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-32",
+          "locationIds": [
+            81,
+            82
+          ],
+          "label": "Thrinacia → Thrinacian Harbor (Book 12)",
+          "summary": "Mooring inside the hollow Thrinacian Harbor beside a freshwater spring.",
+          "citationKeys": [
+            "12.305-315"
+          ]
+        },
+        {
+          "eventId": "p4-step-7",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "ReturnVoyage",
+          "segmentId": "odysseus-leg-33",
+          "locationIds": [
+            82,
+            83
+          ],
+          "label": "Thrinacian Harbor → Helios Pastures (Book 12)",
+          "summary": "Starving crew slaughters the immortal cattle in the Helios Pastures while Odysseus sleeps.",
+          "citationKeys": [
+            "12.325-330"
+          ]
+        },
+        {
+          "eventId": "p4-step-8",
+          "character": "Odysseus",
+          "narrativeBook": 12,
+          "routeGroup": "Calypso",
+          "segmentId": "odysseus-leg-34",
+          "locationIds": [
+            83,
+            1
+          ],
+          "label": "Helios Pastures → Ogygia (Book 12)",
+          "summary": "Shipwrecked by Zeus\u0027 thunderbolt; Odysseus drifts nine days on the keel to Ogygia.",
+          "citationKeys": [
+            "12.426-447"
+          ]
+        },
+        {
+          "eventId": "p4-step-9",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-18",
+          "locationIds": [
+            28,
+            29
+          ],
+          "label": "Libya → Pharos (Book 4)",
+          "summary": "Returning off Egypt to Pharos Island.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "p4-step-10",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-19",
+          "locationIds": [
+            29,
+            30
+          ],
+          "label": "Pharos → Pharos Harbor (Book 4)",
+          "summary": "Drawing fresh water and launching ships from Pharos Harbor.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "p4-step-11",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-20",
+          "locationIds": [
+            30,
+            31
+          ],
+          "label": "Pharos Harbor → Pharos Waters (Book 4)",
+          "summary": "Detained twenty days without a breeze in Pharos Waters.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "p4-step-12",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-21",
+          "locationIds": [
+            31,
+            32
+          ],
+          "label": "Pharos Waters → Sea of Proteus (Book 4)",
+          "summary": "Entering the Sea of Proteus with Eidothea\u0027s guidance.",
+          "citationKeys": [
+            "4.382-570"
+          ]
+        },
+        {
+          "eventId": "p4-step-13",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusEpisode",
+          "segmentId": "menelaus-leg-22",
+          "locationIds": [
+            32,
+            33
+          ],
+          "label": "Sea of Proteus → Proteus Cave (Book 4)",
+          "summary": "Ambushing the Old Man of the Sea at Proteus Cave to learn the way home.",
+          "citationKeys": [
+            "4.398-424"
+          ]
+        },
+        {
+          "eventId": "p4-step-14",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ReturnHome",
+          "segmentId": "menelaus-leg-23",
+          "locationIds": [
+            33,
+            15
+          ],
+          "label": "Proteus Cave → Lacedaemon (Book 4)",
+          "summary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
+          "citationKeys": [
+            "4.351-381"
+          ]
+        },
+        {
+          "eventId": "p4-step-15",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusProphecy",
+          "segmentId": "menelaus-prophecy-1",
+          "locationIds": [
+            33,
+            40
+          ],
+          "label": "Proteus Cave → Oceanus (Book 4)",
+          "summary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+          "citationKeys": [
+            "4.554-566"
+          ]
+        },
+        {
+          "eventId": "p4-step-16",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ProteusProphecy",
+          "segmentId": "menelaus-prophecy-2",
+          "locationIds": [
+            40,
+            39
+          ],
+          "label": "Oceanus → Elysium (Book 4)",
+          "summary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+          "citationKeys": [
+            "4.554-566",
+            "24.80-95"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "title": "Seven Years on Ogygia \u0026 The Telemachy (Years 3–10)",
+      "correspondingBooks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus",
+        "Suitors"
+      ],
+      "summary": "While Calypso detains Odysseus on Ogygia, Telemachus sails from Ithaca to Pylos, Pherae, and Lacedaemon, and the suitors set their naval ambush at Asteris.",
+      "locationIds": [
+        1,
+        54,
+        44,
+        110,
+        2,
+        12,
+        11,
+        13,
+        3,
+        14,
+        15,
+        41,
+        42,
+        43
+      ],
+      "segmentIds": [
+        "telemachus-leg-1",
+        "telemachus-leg-2",
+        "telemachus-leg-3",
+        "telemachus-leg-4",
+        "telemachus-leg-5",
+        "telemachus-leg-6",
+        "suitors-ambush-1",
+        "suitors-ambush-2",
+        "suitors-ambush-3"
+      ],
+      "cameraBounds": [
+        [
+          32.087,
+          -10.713
+        ],
+        [
+          41.128,
+          26.753
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p5-step-1",
+          "character": "Telemachus",
+          "narrativeBook": 2,
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-1",
+          "locationIds": [
+            2,
+            12
+          ],
+          "label": "Ithaca → Ithacan Shore (Book 2)",
+          "summary": "Telemachus goes down to the Ithacan Shore to pray to Athena.",
+          "citationKeys": [
+            "2.260-265"
+          ]
+        },
+        {
+          "eventId": "p5-step-2",
+          "character": "Telemachus",
+          "narrativeBook": 2,
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-2",
+          "locationIds": [
+            12,
+            11
+          ],
+          "label": "Ithacan Shore → Ithaca Harbor (Book 2)",
+          "summary": "Embarking at night from Ithaca Harbor with Athena disguised as Mentor.",
+          "citationKeys": [
+            "2.382-434"
+          ]
+        },
+        {
+          "eventId": "p5-step-3",
+          "character": "Telemachus",
+          "narrativeBook": 3,
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-3",
+          "locationIds": [
+            11,
+            13
+          ],
+          "label": "Ithaca Harbor → Pylian Shore (Book 3)",
+          "summary": "Sailing south all night with a fair West Wind to the Pylian Shore.",
+          "citationKeys": [
+            "3.1-12"
+          ]
+        },
+        {
+          "eventId": "p5-step-4",
+          "character": "Telemachus",
+          "narrativeBook": 3,
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-4",
+          "locationIds": [
+            13,
+            3
+          ],
+          "label": "Pylian Shore → Pylos (Book 3)",
+          "summary": "Received by King Nestor at Pylos during the sacrifice to Poseidon.",
+          "citationKeys": [
+            "1.280-285"
+          ]
+        },
+        {
+          "eventId": "p5-step-5",
+          "character": "Telemachus",
+          "narrativeBook": 3,
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-5",
+          "locationIds": [
+            3,
+            14
+          ],
+          "label": "Pylos → Pherae (Book 3)",
+          "summary": "Driving by chariot with Pisistratus to an overnight lodging at Pherae.",
+          "citationKeys": [
+            "3.477-497"
+          ]
+        },
+        {
+          "eventId": "p5-step-6",
+          "character": "Telemachus",
+          "narrativeBook": 4,
+          "routeGroup": "Journey",
+          "segmentId": "telemachus-leg-6",
+          "locationIds": [
+            14,
+            15
+          ],
+          "label": "Pherae → Lacedaemon (Book 4)",
+          "summary": "Driving across the plain from Pherae to Menelaus\u0027 palace in Lacedaemon (Sparta).",
+          "citationKeys": [
+            "4.1-20"
+          ]
+        },
+        {
+          "eventId": "p5-step-7",
+          "character": "Suitors",
+          "narrativeBook": 4,
+          "routeGroup": "AmbushSubplot",
+          "segmentId": "suitors-ambush-1",
+          "locationIds": [
+            11,
+            41
+          ],
+          "label": "Ithaca Harbor → Asteris (Book 4)",
+          "summary": "Antinous and the suitors man a black ship from Ithaca Harbor to set an ambush at rocky Asteris.",
+          "citationKeys": [
+            "4.842-847"
+          ]
+        },
+        {
+          "eventId": "p5-step-8",
+          "character": "Suitors",
+          "narrativeBook": 4,
+          "routeGroup": "AmbushSubplot",
+          "segmentId": "suitors-ambush-2",
+          "locationIds": [
+            41,
+            42
+          ],
+          "label": "Asteris → Asteris Harbors (Book 4)",
+          "summary": "Suitors station their ambush ship inside the twin-entranced Asteris Harbors.",
+          "citationKeys": [
+            "4.842-847"
+          ]
+        },
+        {
+          "eventId": "p5-step-9",
+          "character": "Suitors",
+          "narrativeBook": 4,
+          "routeGroup": "AmbushSubplot",
+          "segmentId": "suitors-ambush-3",
+          "locationIds": [
+            42,
+            43
+          ],
+          "label": "Asteris Harbors → Strait of Ithaca and Samos (Book 4)",
+          "summary": "Suitors watch the Strait of Ithaca and Samos awaiting Telemachus\u0027 ship.",
+          "citationKeys": [
+            "4.663-673",
+            "4.842-847"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "title": "Liminal Crossing via Scheria \u0026 Parallel Return to Ithaca (Year 10)",
+      "correspondingBooks": [
+        5,
+        6,
+        7,
+        8,
+        13,
+        15
+      ],
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus"
+      ],
+      "summary": "Odysseus crosses by raft from Ogygia to the liminal island of Scheria and returns aboard the Phaeacian convoy to Phorcys Harbor, while Telemachus sails back from Sparta past Pylos and Elis to Ithaca.",
+      "locationIds": [
+        1,
+        47,
+        48,
+        50,
+        46,
+        51,
+        45,
+        52,
+        49,
+        84,
+        15,
+        14,
+        3,
+        93,
+        92
+      ],
+      "segmentIds": [
+        "odysseus-leg-35",
+        "odysseus-leg-36",
+        "odysseus-leg-37",
+        "odysseus-leg-38",
+        "odysseus-leg-39",
+        "odysseus-leg-40",
+        "odysseus-leg-41",
+        "odysseus-leg-42",
+        "odysseus-leg-43",
+        "telemachus-leg-7",
+        "telemachus-leg-8",
+        "telemachus-leg-9",
+        "telemachus-leg-10"
+      ],
+      "cameraBounds": [
+        [
+          33.345,
+          -5.664
+        ],
+        [
+          39.022,
+          26.094
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p6-step-1",
+          "character": "Odysseus",
+          "narrativeBook": 5,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-35",
+          "locationIds": [
+            1,
+            47
+          ],
+          "label": "Ogygia → Scherian Coast (Book 5)",
+          "summary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+          "citationKeys": [
+            "5.30-35"
+          ]
+        },
+        {
+          "eventId": "p6-step-2",
+          "character": "Odysseus",
+          "narrativeBook": 5,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-36",
+          "locationIds": [
+            47,
+            48
+          ],
+          "label": "Scherian Coast → Scherian River Mouth (Book 5)",
+          "summary": "Swimming along the Scherian cliffs to the sheltered Scherian River Mouth.",
+          "citationKeys": [
+            "5.441-493"
+          ]
+        },
+        {
+          "eventId": "p6-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 6,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-37",
+          "locationIds": [
+            48,
+            50
+          ],
+          "label": "Scherian River Mouth → Athena Grove (Book 6)",
+          "summary": "Following Nausicaa\u0027s wagon to the roadside poplar Athena Grove.",
+          "citationKeys": [
+            "6.291-331"
+          ]
+        },
+        {
+          "eventId": "p6-step-4",
+          "character": "Odysseus",
+          "narrativeBook": 7,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-38",
+          "locationIds": [
+            50,
+            46
+          ],
+          "label": "Athena Grove → Phaeacian City (Book 7)",
+          "summary": "Entering the walled Phaeacian City wrapped in Athena\u0027s protective mist.",
+          "citationKeys": [
+            "7.14-45"
+          ]
+        },
+        {
+          "eventId": "p6-step-5",
+          "character": "Odysseus",
+          "narrativeBook": 7,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-39",
+          "locationIds": [
+            46,
+            51
+          ],
+          "label": "Phaeacian City → Palace of Alcinous (Book 7)",
+          "summary": "Crossing the bronze threshold into the Palace of Alcinous.",
+          "citationKeys": [
+            "7.81-135"
+          ]
+        },
+        {
+          "eventId": "p6-step-6",
+          "character": "Odysseus",
+          "narrativeBook": 8,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-40",
+          "locationIds": [
+            51,
+            45
+          ],
+          "label": "Palace of Alcinous → Scheria (Book 8)",
+          "summary": "Assembly and games on the island of Scheria.",
+          "citationKeys": [
+            "8.50-56"
+          ]
+        },
+        {
+          "eventId": "p6-step-7",
+          "character": "Odysseus",
+          "narrativeBook": 8,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-41",
+          "locationIds": [
+            45,
+            52
+          ],
+          "label": "Scheria → Land of the Phaeacians (Book 8)",
+          "summary": "Hospitality of the nobles across the Land of the Phaeacians.",
+          "citationKeys": [
+            "5.35-40"
+          ]
+        },
+        {
+          "eventId": "p6-step-8",
+          "character": "Odysseus",
+          "narrativeBook": 13,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-42",
+          "locationIds": [
+            52,
+            49
+          ],
+          "label": "Land of the Phaeacians → Phaeacian Harbor (Book 13)",
+          "summary": "Embarking at dusk from the Phaeacian Harbor after completing the flashback tale.",
+          "citationKeys": [
+            "13.1-80"
+          ]
+        },
+        {
+          "eventId": "p6-step-9",
+          "character": "Odysseus",
+          "narrativeBook": 13,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-43",
+          "locationIds": [
+            49,
+            84
+          ],
+          "label": "Phaeacian Harbor → Phorcys Harbor (Book 13)",
+          "summary": "Supernatural overnight voyage aboard the Phaeacian convoy ship to Phorcys Harbor on Ithaca.",
+          "citationKeys": [
+            "13.80-125"
+          ]
+        },
+        {
+          "eventId": "p6-step-10",
+          "character": "Telemachus",
+          "narrativeBook": 15,
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-7",
+          "locationIds": [
+            15,
+            14
+          ],
+          "label": "Lacedaemon → Pherae (Book 15)",
+          "summary": "Departing Lacedaemon by chariot and halting again overnight at Pherae.",
+          "citationKeys": [
+            "15.185-193"
+          ]
+        },
+        {
+          "eventId": "p6-step-11",
+          "character": "Telemachus",
+          "narrativeBook": 15,
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-8",
+          "locationIds": [
+            14,
+            3
+          ],
+          "label": "Pherae → Pylos (Book 15)",
+          "summary": "Returning to his ship at Pylos and boarding Theoclymenus.",
+          "citationKeys": [
+            "15.194-222"
+          ]
+        },
+        {
+          "eventId": "p6-step-12",
+          "character": "Telemachus",
+          "narrativeBook": 15,
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-9",
+          "locationIds": [
+            3,
+            93
+          ],
+          "label": "Pylos → Elis (Book 15)",
+          "summary": "Sailing north past sandy Phea and divine Elis, evading the suitors\u0027 ambush.",
+          "citationKeys": [
+            "15.295-300"
+          ]
+        },
+        {
+          "eventId": "p6-step-13",
+          "character": "Telemachus",
+          "narrativeBook": 15,
+          "routeGroup": "Return",
+          "segmentId": "telemachus-leg-10",
+          "locationIds": [
+            93,
+            92
+          ],
+          "label": "Elis → Coast of Ithaca (Book 15)",
+          "summary": "Making landfall on the southern Coast of Ithaca at dawn.",
+          "citationKeys": [
+            "15.495-500"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "title": "Reunion, Reckoning in the Palace, Psychopomp \u0026 Peace (Year 10)",
+      "correspondingBooks": [
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "activeCharacters": [
+        "Odysseus",
+        "Telemachus",
+        "Suitors"
+      ],
+      "summary": "Father and son reunite at Eumaeus\u0027 farmstead, enter the palace to triumph in the bow contest, Hermes leads the suitors\u0027 shades past Oceanus and the Cosmic Gates to Asphodel, and peace is restored at Laertes\u0027 farm.",
+      "locationIds": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        91,
+        98,
+        94,
+        97,
+        99,
+        96,
+        100,
+        106,
+        2,
+        90,
+        95,
+        92,
+        89,
+        40,
+        103,
+        104,
+        105,
+        102
+      ],
+      "segmentIds": [
+        "odysseus-leg-44",
+        "odysseus-leg-45",
+        "odysseus-leg-46",
+        "odysseus-leg-47",
+        "odysseus-leg-48",
+        "odysseus-leg-49",
+        "odysseus-leg-50",
+        "odysseus-leg-51",
+        "odysseus-leg-52",
+        "odysseus-leg-53",
+        "odysseus-leg-54",
+        "odysseus-leg-55",
+        "odysseus-leg-56",
+        "odysseus-leg-57",
+        "odysseus-leg-58",
+        "telemachus-leg-11",
+        "telemachus-leg-12",
+        "telemachus-leg-13",
+        "telemachus-leg-14",
+        "psychopomp-leg-1",
+        "psychopomp-leg-2",
+        "psychopomp-leg-3",
+        "psychopomp-leg-4",
+        "psychopomp-leg-5"
+      ],
+      "cameraBounds": [
+        [
+          -5.765,
+          -32.7
+        ],
+        [
+          44.197,
+          42.7
+        ]
+      ],
+      "events": [
+        {
+          "eventId": "p7-step-1",
+          "character": "Odysseus",
+          "narrativeBook": 13,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-44",
+          "locationIds": [
+            84,
+            85
+          ],
+          "label": "Phorcys Harbor → Cave of the Naiads (Book 13)",
+          "summary": "Stowing the Phaeacian gifts inside the sacred Cave of the Naiads.",
+          "citationKeys": [
+            "13.102-112"
+          ]
+        },
+        {
+          "eventId": "p7-step-2",
+          "character": "Odysseus",
+          "narrativeBook": 13,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-45",
+          "locationIds": [
+            85,
+            86
+          ],
+          "label": "Cave of the Naiads → Olive Tree of Athena (Book 13)",
+          "summary": "Sitting with Athena beneath the sacred Olive Tree of Athena to plan the suitors\u0027 downfall.",
+          "citationKeys": [
+            "13.116-125"
+          ]
+        },
+        {
+          "eventId": "p7-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 13,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-46",
+          "locationIds": [
+            86,
+            87
+          ],
+          "label": "Olive Tree of Athena → Raven\u0027s Crag (Book 13)",
+          "summary": "Climbing the rugged upland path toward Raven\u0027s Crag.",
+          "citationKeys": [
+            "13.344-351"
+          ]
+        },
+        {
+          "eventId": "p7-step-4",
+          "character": "Odysseus",
+          "narrativeBook": 13,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-47",
+          "locationIds": [
+            87,
+            88
+          ],
+          "label": "Raven\u0027s Crag → Spring of Arethusa (Book 13)",
+          "summary": "Passing the dark waters of the Spring of Arethusa.",
+          "citationKeys": [
+            "13.407-408"
+          ]
+        },
+        {
+          "eventId": "p7-step-5",
+          "character": "Odysseus",
+          "narrativeBook": 14,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-48",
+          "locationIds": [
+            88,
+            91
+          ],
+          "label": "Spring of Arethusa → Eumaeus\u0027 Farmstead (Book 14)",
+          "summary": "Arriving in beggar\u0027s disguise at Eumaeus\u0027 Farmstead.",
+          "citationKeys": [
+            "14.1-45"
+          ]
+        },
+        {
+          "eventId": "p7-step-6",
+          "character": "Odysseus",
+          "narrativeBook": 17,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-49",
+          "locationIds": [
+            91,
+            98
+          ],
+          "label": "Eumaeus\u0027 Farmstead → Assembly Road to Town (Book 17)",
+          "summary": "Walking down the rugged Assembly Road to Town with Eumaeus.",
+          "citationKeys": [
+            "17.1-40"
+          ]
+        },
+        {
+          "eventId": "p7-step-7",
+          "character": "Odysseus",
+          "narrativeBook": 17,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-50",
+          "locationIds": [
+            98,
+            94
+          ],
+          "label": "Assembly Road to Town → Fountain of Ithaca (Book 17)",
+          "summary": "Pausing at the stone Fountain of Ithaca outside the town.",
+          "citationKeys": [
+            "17.204-211"
+          ]
+        },
+        {
+          "eventId": "p7-step-8",
+          "character": "Odysseus",
+          "narrativeBook": 17,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-51",
+          "locationIds": [
+            94,
+            97
+          ],
+          "label": "Fountain of Ithaca → Goatherd\u0027s Route (Book 17)",
+          "summary": "Encountering Melanthius along the Goatherd\u0027s Route.",
+          "citationKeys": [
+            "17.212-260"
+          ]
+        },
+        {
+          "eventId": "p7-step-9",
+          "character": "Odysseus",
+          "narrativeBook": 17,
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-52",
+          "locationIds": [
+            97,
+            99
+          ],
+          "label": "Goatherd\u0027s Route → Outer Court of Odysseus\u0027 House (Book 17)",
+          "summary": "Entering the Outer Court of Odysseus\u0027 House where old Argos recognizes his master.",
+          "citationKeys": [
+            "17.260-330"
+          ]
+        },
+        {
+          "eventId": "p7-step-10",
+          "character": "Odysseus",
+          "narrativeBook": 17,
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-53",
+          "locationIds": [
+            99,
+            96
+          ],
+          "label": "Outer Court of Odysseus\u0027 House → Stone Threshold of Odysseus\u0027 Hall (Book 17)",
+          "summary": "Taking his seat as a beggar upon the ash-wood Stone Threshold of Odysseus\u0027 Hall.",
+          "citationKeys": [
+            "17.336-360"
+          ]
+        },
+        {
+          "eventId": "p7-step-11",
+          "character": "Odysseus",
+          "narrativeBook": 20,
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-54",
+          "locationIds": [
+            96,
+            100
+          ],
+          "label": "Stone Threshold of Odysseus\u0027 Hall → Cloister Court (Book 20)",
+          "summary": "Moving through the Cloister Court on the eve of the bow contest.",
+          "citationKeys": [
+            "20.1-392"
+          ]
+        },
+        {
+          "eventId": "p7-step-12",
+          "character": "Odysseus",
+          "narrativeBook": 21,
+          "routeGroup": "Palace",
+          "segmentId": "odysseus-leg-55",
+          "locationIds": [
+            100,
+            106
+          ],
+          "label": "Cloister Court → Store Room of Odysseus\u0027 House (Book 21)",
+          "summary": "Penelope retrieves Odysseus\u0027 bow from the inner Store Room; the reckoning begins.",
+          "citationKeys": [
+            "21.1-40"
+          ]
+        },
+        {
+          "eventId": "p7-step-13",
+          "character": "Odysseus",
+          "narrativeBook": 23,
+          "routeGroup": "Homecoming",
+          "segmentId": "odysseus-leg-56",
+          "locationIds": [
+            106,
+            2
+          ],
+          "label": "Store Room of Odysseus\u0027 House → Ithaca (Book 23)",
+          "summary": "Reclaiming rule over his house and homeland on Ithaca.",
+          "citationKeys": [
+            "23.205-246"
+          ]
+        },
+        {
+          "eventId": "p7-step-14",
+          "character": "Odysseus",
+          "narrativeBook": 24,
+          "routeGroup": "Restoration",
+          "segmentId": "odysseus-leg-57",
+          "locationIds": [
+            2,
+            90
+          ],
+          "label": "Ithaca → Ithacan Countryside (Book 24)",
+          "summary": "Setting out at dawn across the Ithacan Countryside with Telemachus.",
+          "citationKeys": [
+            "24.205-340"
+          ]
+        },
+        {
+          "eventId": "p7-step-15",
+          "character": "Odysseus",
+          "narrativeBook": 24,
+          "routeGroup": "Restoration",
+          "segmentId": "odysseus-leg-58",
+          "locationIds": [
+            90,
+            95
+          ],
+          "label": "Ithacan Countryside → Farm of Laertes (Book 24)",
+          "summary": "Reuniting with aged Laertes in the orchard at the Farm of Laertes.",
+          "citationKeys": [
+            "24.205-340"
+          ]
+        },
+        {
+          "eventId": "p7-step-16",
+          "character": "Telemachus",
+          "narrativeBook": 16,
+          "routeGroup": "Homecoming",
+          "segmentId": "telemachus-leg-11",
+          "locationIds": [
+            92,
+            91
+          ],
+          "label": "Coast of Ithaca → Eumaeus\u0027 Farmstead (Book 16)",
+          "summary": "Walking inland to Eumaeus\u0027 Farmstead where he reunites with Odysseus.",
+          "citationKeys": [
+            "16.1-220"
+          ]
+        },
+        {
+          "eventId": "p7-step-17",
+          "character": "Telemachus",
+          "narrativeBook": 16,
+          "routeGroup": "Homecoming",
+          "segmentId": "telemachus-leg-12",
+          "locationIds": [
+            91,
+            89
+          ],
+          "label": "Eumaeus\u0027 Farmstead → Hill of Hermes (Book 16)",
+          "summary": "Returning toward the city past the Hill of Hermes overlooking Ithaca Harbor.",
+          "citationKeys": [
+            "16.470-474"
+          ]
+        },
+        {
+          "eventId": "p7-step-18",
+          "character": "Telemachus",
+          "narrativeBook": 17,
+          "routeGroup": "Palace",
+          "segmentId": "telemachus-leg-13",
+          "locationIds": [
+            89,
+            99
+          ],
+          "label": "Hill of Hermes → Outer Court of Odysseus\u0027 House (Book 17)",
+          "summary": "Entering the Outer Court and palace hall ahead of the disguised Odysseus.",
+          "citationKeys": [
+            "17.328-355"
+          ]
+        },
+        {
+          "eventId": "p7-step-19",
+          "character": "Telemachus",
+          "narrativeBook": 24,
+          "routeGroup": "Restoration",
+          "segmentId": "telemachus-leg-14",
+          "locationIds": [
+            99,
+            95
+          ],
+          "label": "Outer Court of Odysseus\u0027 House → Farm of Laertes (Book 24)",
+          "summary": "Accompanying Odysseus across the countryside to the Farm of Laertes.",
+          "citationKeys": [
+            "24.205-340"
+          ]
+        },
+        {
+          "eventId": "p7-step-20",
+          "character": "Suitors",
+          "narrativeBook": 24,
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-1",
+          "locationIds": [
+            2,
+            40
+          ],
+          "label": "Ithaca → Oceanus (Book 24)",
+          "summary": "Hermes leads the gibbering shades of the slain suitors from Ithaca along the dank ways to the stream of Oceanus.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "p7-step-21",
+          "character": "Suitors",
+          "narrativeBook": 24,
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-2",
+          "locationIds": [
+            40,
+            103
+          ],
+          "label": "Oceanus → Rock of Leucas (Book 24)",
+          "summary": "Passing beyond Oceanus to the gleaming White Rock of Leucas at the threshold of the dead.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "p7-step-22",
+          "character": "Suitors",
+          "narrativeBook": 24,
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-3",
+          "locationIds": [
+            103,
+            104
+          ],
+          "label": "Rock of Leucas → Gates of the Sun (Book 24)",
+          "summary": "Passing the cosmic Gates of the Sun along the outer rim.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "p7-step-23",
+          "character": "Suitors",
+          "narrativeBook": 24,
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-4",
+          "locationIds": [
+            104,
+            105
+          ],
+          "label": "Gates of the Sun → Gates of Dreams (Book 24)",
+          "summary": "Passing the land and twin Gates of Dreams.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        },
+        {
+          "eventId": "p7-step-24",
+          "character": "Suitors",
+          "narrativeBook": 24,
+          "routeGroup": "Psychopomp",
+          "segmentId": "psychopomp-leg-5",
+          "locationIds": [
+            105,
+            102
+          ],
+          "label": "Gates of Dreams → Meadow of Asphodel (Book 24)",
+          "summary": "Arriving swiftly at the Meadow of Asphodel where the phantoms of the dead dwell.",
+          "citationKeys": [
+            "24.1-14"
+          ]
+        }
+      ]
+    }
+  ]
+}

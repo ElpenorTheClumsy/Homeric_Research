@@ -1,0 +1,91 @@
+// Empty fields marked with '-'
+// Direction, WindDirection, Duration are *from* the previous place.
+// Kind: realms, cities, islands, coastlines, harbors, sea-passages, misc_landmarks
+// Units for Direction, WindDirction: ??
+// Units for Duration: ??
+
+//TRAVEL FOR ODYSSEUS
+
+ID	Kind	Label	World	Navigation	Citation	Direction	WindDirection
+1	islands	Ogygia	Myth	Sea-girt island where Calypso detains Odysseus	1.44-63	-	-
+2	cities	Ithaca	Real	Native land and desired destination	1.55-60	-	-
+5	harbors	Rheithron Harbor	Real	Harbor associated with Ithaca	1.185	-	-
+6	misc_landmarks	Mount Neion	Real	Landmark overlooking Rheithron Harbor	1.185	-	-
+7	islands	Dulichium	Real	Island whose nobles court Penelope	1.245	-	-
+8	islands	Same	Real	Island whose nobles court Penelope	1.245	-	-
+9	islands	Zacynthus	Real	Island whose nobles court Penelope	1.245	-	-
+10	cities	Ephyra	Real	Visited seeking poison for arrows	1.255-260	-	-
+16	cities	Troy	Real	Point of departure after Trojan War	1.60	-	-
+44	misc_landmarks	Atlas Pillars	Cosmic	Cosmic pillars associated with Atlas and Ocean depths	1.44-63	-	-
+1	islands	Ogygia	Myth	Point of departure after release by Calypso	5.10-30	-	-
+55	sea-passages	Ogygia-to-Scheria Route	Myth	Voyage by raft toward Scheria	5.30-35	eastward	-
+45	islands	Scheria	Myth	Destination decreed by Zeus	5.30-40	eastward	-
+52	cities	Land of the Phaeacians	Myth	People who will escort Odysseus home	5.35-40	-	-
+56	sea-passages	Phaeacian Convoy Route	Myth	Planned escort route to Ithaca	5.35-40	toward Ithaca	-
+2	cities	Ithaca	Real	Final destination of return	5.40	-	-
+53	islands	Ethiopia	Real	Poseidon absent here during divine council	world's end	5.20-25	-
+47	coastlines	Scherian Coast	Myth	Odysseus reaches shore after storm and wreck	Book 5	-	storm winds
+48	coastlines	Scherian River Mouth	Myth	Landing place after shipwreck	Book 5	-	-
+50	misc_landmarks	Athena Grove	Myth	Landmark near arrival area	Book 6	-	-
+46	cities	Phaeacian City	Myth	Nausicaa directs Odysseus here	Books 6-7	-	-
+51	misc_landmarks	Palace of Alcinous	Myth	Destination inside city	Books 7-8	-	-
+49	harbors	Phaeacian Harbor	Myth	Maritime center of Scheria	Books 6-8	-	-
+57	sea-passages	Scherian Sea Lanes	Myth	Phaeacian ships travel without pilots	8.548-566	any direction	-
+16	cities	Troy	Real	Referenced origin point of wanderings	Books 7-8	westward	-
+54	misc_landmarks	Olympus	Cosmic	Source of divine intervention	Book 5	-	-
+16	cities	Troy	Real	Point of departure after sack of Troy	9.39-40	-	-
+58	cities	Ismarus	Real	First landing after Troy; city of the Cicones	9.39-61	-	-
+59	cities	Land of the Lotus-Eaters	Myth	Driven here after storm	9.82-104	southward	north wind
+60	cities	Land of the Cyclopes	Myth	Exploration voyage	9.105-115	-	-
+61	islands	Goat Island	Myth	Island opposite Cyclops country	9.116-141	off Cyclops coast	-
+62	harbors	Goat Island Harbor	Myth	Safe natural harbor	9.136-141	-	-
+63	misc_landmarks	Cyclops Cave	Myth	Home of Polyphemus	9.181-245	-	-
+64	islands	Aeolia	Myth	Arrival at island of Aeolus	10.1-14	-	-
+65	cities	Home of Aeolus	Myth	Aeolus gives winds and hospitality	10.1-79	-	-
+2	cities	Ithaca	Real	Sighted before crew opens wind bag	10.26-31	toward Ithaca	favorable winds
+66	cities	Telepylus	Myth	Arrival after wandering from Aeolia	10.80-132	-	-
+67	harbors	Laestrygonian Harbor	Myth	Harbor where fleet trapped	10.87-94	-	-
+68	cities	Land of the Laestrygonians	Myth	Giants destroy fleet	10.106-132	-	-
+69	islands	Aeaea	Myth	Island of Circe	10.135-198	-	-
+70	misc_landmarks	House of Circe	Myth	Destination of scouting party	10.210-243	-	-
+71	realms	Cimmeria	Cosmic	Land of perpetual mist near Oceanus	11.13-19	-	fair wind
+72	coastlines	Shore of Oceanus	Cosmic	Beaching point before katabasis	11.13-22	-	fair wind
+40	realms	Oceanus	Cosmic	Voyage beyond ordinary world	11.13-22	-	fair wind
+73	realms	Hades	Cosmic	Realm of the dead visited by Odysseus	11.150+	-	-
+74	realms	Erebus	Cosmic	Region from which shades emerge	11.34-43	-	-
+75	misc_landmarks	Underworld Trench	Cosmic	Ritual site for summoning dead	11.23-36	-	-
+76	misc_landmarks	House of Hades	Cosmic	Destination specified by Circe	10.561-566	-	-
+69	islands	Aeaea	Myth	Return voyage after Underworld visit	12.1-35	-	fair wind
+77	misc_landmarks	Island of the Sirens	Myth	Sailed past safely	12.39-54	-	-
+78	sea-passages	Passage of Scylla and Charybdis	Myth	Narrow strait navigated under warning	12.73-110	-	-
+79	misc_landmarks	Scylla	Myth	Sea monster on route	12.85-100	-	-
+80	misc_landmarks	Charybdis	Myth	Whirlpool opposite Scylla	12.101-110	-	-
+81	islands	Thrinacia	Myth	Island of Helios' cattle	12.127-141	-	-
+82	harbors	Thrinacian Harbor	Myth	Harbor used during enforced stay	12.305-315	-	-
+83	misc_landmarks	Helios Pastures	Myth	Grazing grounds of sacred cattle	12.127-141	-	-
+81	islands	Thrinacia	Myth	Men stranded one month	12.325-330	-	south wind
+45	islands	Scheria	Myth	Point of departure aboard Phaeacian ship	13.1-80	toward Ithaca	-
+56	sea-passages	Phaeacian Convoy Route	Myth	Final escort voyage to Ithaca	13.1-80	toward Ithaca	-
+2	cities	Ithaca	Real	Odysseus finally reaches homeland	13.80-125	-	-
+84	harbors	Phorcys Harbor	Real	Landing place on Ithaca	13.96-125	-	-
+85	misc_landmarks	Cave of the Naiads	Myth	Cave used to conceal treasures	13.102-112	-	-
+86	misc_landmarks	Olive Tree of Athena	Myth	Landmark beside harbor and cave	13.116-125	-	-
+87	misc_landmarks	Raven's Crag	Real	Landmark identified by Athena	13.344-351	-	-
+88	misc_landmarks	Spring of Arethusa	Real	Landmark near swineherd's route	13.407-408	-	-
+91	misc_landmarks	Eumaeus' Farmstead	Real	Destination while disguised as beggar	14.1-45	-	-
+90	coastlines	Ithacan Countryside	Real	Travel over Ithacan interior	13.340-430	-	-
+95	misc_landmarks	Farm of Laertes	Real	Referenced location of Odysseus' father	15.350-365	-	-
+91	misc_landmarks	Eumaeus' Farmstead	Real	Point of departure toward town while disguised	17.1-25	-	-
+98	misc_landmarks	Assembly Road to Town	Real	Route from farmstead toward Ithaca	17.1-40	toward Ithaca	-
+94	misc_landmarks	Fountain of Ithaca	Real	Meeting place on approach to city	17.204-211	-	-
+2	cities	Ithaca	Real	Odysseus re-enters home territory in disguise	17.211-360	-	-
+97	misc_landmarks	Goatherd's Route	Real	Route used by Melanthius approaching city	17.212-260	-	-
+99	misc_landmarks	Outer Court of Odysseus' House	Real	Beggar enters estate precincts	17.260-330	-	-
+96	misc_landmarks	Stone Threshold of Odysseus' Hall	Real	Odysseus sits and begs here	17.336-360	-	-
+100	misc_landmarks	Cloister Court	Real	Center of suitor activity and later conflict	20.1-392	-	-
+106	misc_landmarks	Store Room of Odysseus' House	Real	Location where Penelope retrieves the bow	21.1-40	-	-
+15	cities	Lacedaemon	Real	Referenced during account of meeting Iphitus	21.10-15	-	-
+101	cities	Messene	Real	Odysseus traveled here on embassy concerning stolen livestock	21.15-20	-	-
+2	cities	Ithaca	Real	Center of final recognition and restoration	21-24	-	-
+95	misc_landmarks	Farm of Laertes	Real	Odysseus journeys here after slaying the suitors	24.205-340	-	-
+90	coastlines	Ithacan Countryside	Real	Route from palace to Laertes' lands	24.205-340	-	-

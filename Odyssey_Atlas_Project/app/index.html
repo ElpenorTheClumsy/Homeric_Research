@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Odyssey Interactive Atlas — The Human, Mythological, and Cosmological Worlds of Homer</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/map.css" />
+  <link rel="stylesheet" href="css/panels.css" />
+</head>
+<body>
+  <div id="atlas-app" class="atlas-app">
+    <!-- TOP HEADER & QUICK-NAVIGATION BAR -->
+    <header id="top-header" class="top-header" role="banner">
+      <div class="header-brand">
+        <button id="btn-toggle-sidebar" class="icon-btn sidebar-toggle-btn" title="Toggle Layers &amp; Filters Panel" aria-label="Toggle Layers and Filters">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+        <div class="brand-compass" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26">
+            <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.7" />
+            <polygon points="16,2 19,13 30,16 19,19 16,30 13,19 2,16 13,13" fill="currentColor" opacity="0.85" />
+            <circle cx="16" cy="16" r="2.5" fill="#1e1610" />
+          </svg>
+        </div>
+        <div class="brand-titles">
+          <h1 class="atlas-title">The Odyssey Interactive Atlas</h1>
+          <p class="atlas-subtitle">The Human, Mythological, and Cosmological Worlds of Homer</p>
+        </div>
+      </div>
+
+      <nav class="camera-jumps" aria-label="Camera Region Bookmarks">
+        <span class="jumps-label">Regions:</span>
+        <button type="button" class="jump-btn active" data-jump="all" title="Frame All Three Worlds">All Worlds</button>
+        <button type="button" class="jump-btn" data-jump="human" title="Frame the Human / Aegean World">Human / Aegean</button>
+        <button type="button" class="jump-btn" data-jump="ithaca" title="Zoom to Ithaca &amp; Local Landmarks">Ithaca Detail</button>
+        <button type="button" class="jump-btn" data-jump="wonder" title="Frame the Mythological World">Mythological World</button>
+        <button type="button" class="jump-btn" data-jump="cosmic" title="Frame the Cosmic &amp; Underworld Katabasis">Cosmic Underworld</button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-omnibox-wrap" id="search-omnibox-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="8.5" cy="8.5" r="5.5" />
+            <path d="M13 13l4.5 4.5" />
+          </svg>
+          <input
+            type="search"
+            id="location-search-input"
+            class="location-search-input"
+            placeholder="Search 110 places, aliases, modern names... (/)"
+            autocomplete="off"
+            aria-label="Search locations"
+          />
+          <div id="search-results-dropdown" class="search-results-dropdown hidden" role="listbox"></div>
+        </div>
+
+        <button type="button" id="btn-share-view" class="action-pill-btn" title="Copy deep link to current atlas view">
+          <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M8 12l4-4M6.5 9.5l-2 2a2.8 2.8 0 004 4l2-2M13.5 10.5l2-2a2.8 2.8 0 00-4-4l-2 2" />
+          </svg>
+          <span>Share View</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN WORKSPACE: MAP CANVAS + FLOATING SIDE PANELS -->
+    <main class="atlas-workspace">
+      <!-- LEFT CONTROL PANEL: WORLDS, OVERLAYS, TRAVELERS -->
+      <aside id="left-control-panel" class="left-control-panel" aria-label="Map Layers and Filters">
+        <div class="panel-header">
+          <div class="panel-tabs" role="tablist" aria-label="Sidebar View">
+            <button type="button" class="panel-tab-btn active" data-panel-tab="layers" role="tab" aria-selected="true">Layers</button>
+            <button type="button" class="panel-tab-btn" data-panel-tab="directory" role="tab" aria-selected="false">Islands &amp; Places</button>
+          </div>
+          <div class="panel-quick-actions">
+            <button type="button" id="btn-reset-layers" class="mini-text-btn" title="Enable all worlds and reset filters">Reset</button>
+          </div>
+        </div>
+
+        <div id="panel-tab-layers" class="panel-scroll-body">
+          <!-- Section A: World & Continent Layer Toggles -->
+          <section class="control-section">
+            <div class="section-header-row">
+              <h3 class="section-heading">Worlds &amp; Continents</h3>
+              <span id="visible-location-count" class="count-pill">107 pins</span>
+            </div>
+            <div class="checkbox-list">
+              <label class="layer-toggle-row" title="Historically identifiable kingdoms, islands, harbors, and coastlines">
+                <input type="checkbox" data-world-toggle="Real" checked />
+                <span class="world-swatch swatch-real"></span>
+                <span class="toggle-label">Real / Human World</span>
+                <span class="toggle-meta">55</span>
+              </label>
+              <label class="layer-toggle-row" title="Supernatural islands, monsters, divine shores, and folk-geography">
+                <input type="checkbox" data-world-toggle="Mythological" checked />
+                <span class="world-swatch swatch-myth"></span>
+                <span class="toggle-label">Mythological World</span>
+                <span class="toggle-meta">39</span>
+              </label>
+              <label class="layer-toggle-row" title="Oceanus, Cimmeria, Erebus, Asphodel, Hades, Elysium, and Cosmic Gates">
+                <input type="checkbox" data-world-toggle="Cosmic" checked />
+                <span class="world-swatch swatch-cosmic"></span>
+                <span class="toggle-label">Cosmic / Underworld</span>
+                <span class="toggle-meta">16</span>
+              </label>
+              <label class="layer-toggle-row threshold-row" title="Highlight Cape Malea, Scheria, Aeaea Crossroads, and the River Oceanus boundary">
+                <input type="checkbox" id="toggle-thresholds" checked />
+                <span class="world-swatch swatch-threshold"></span>
+                <span class="toggle-label">Thresholds &amp; Liminal Zones</span>
+                <span class="toggle-meta">Halo</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Section B: Location Detail & Progressive Zoom -->
+          <section class="control-section">
+            <div class="section-header-row">
+              <h3 class="section-heading">Location Detail</h3>
+              <div class="mini-seg-switch" role="group" aria-label="Detail Zoom Mode">
+                <button type="button" class="mini-seg-btn active" data-detail-mode="auto" title="Google-Maps style: reveal Level 2 &amp; 3 progressively as you zoom in">Auto</button>
+                <button type="button" class="mini-seg-btn" data-detail-mode="manual" title="Show all checked levels at every zoom">Manual</button>
+              </div>
+            </div>
+            <div class="checkbox-list">
+              <label class="layer-toggle-row" title="Headline realms, kingdoms, and primary stops (always shown at overview)">
+                <input type="checkbox" data-display-level="1" checked />
+                <span class="toggle-label">Major Anchors</span>
+                <span class="toggle-meta">Lvl 1</span>
+              </label>
+              <label class="layer-toggle-row" title="Aegean &amp; Ionian sidepath islands, regional cities, and cosmic stops (auto-reveals at medium zoom)">
+                <input type="checkbox" data-display-level="2" checked />
+                <span class="toggle-label">Regional &amp; Sidepath Stops</span>
+                <span class="toggle-meta">Lvl 2</span>
+              </label>
+              <label class="layer-toggle-row" title="Ithaca interior landmarks, Asteris, caves, harbors, and springs (auto-reveals at close zoom)">
+                <input type="checkbox" data-display-level="3" checked />
+                <span class="toggle-label">Local Landmarks &amp; Micro-Sites</span>
+                <span class="toggle-meta">Lvl 3</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Section C: Cartographic Overlays -->
+          <section class="control-section">
+            <h3 class="section-heading">Cartographic Overlays</h3>
+            <div class="checkbox-list">
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-overlay-toggle="basemap" checked />
+                <span class="toggle-label">Fantasy Basemap &amp; Realms</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-overlay-toggle="routes" checked />
+                <span class="toggle-label">Character Routes &amp; Sea Lanes</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-overlay-toggle="timelineEvents" checked />
+                <span class="toggle-label">Timeline Event Highlighting</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-overlay-toggle="labels" checked />
+                <span class="toggle-label">Location Labels</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-overlay-toggle="uncertaintyHalos" />
+                <span class="toggle-label">Epistemic Confidence Halos</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-overlay-toggle="modernGhost" />
+                <span class="toggle-label">Modern Coastline Ghost (15%)</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Section C: Traveler Paths & Subplots -->
+          <section class="control-section">
+            <div class="section-header-row">
+              <h3 class="section-heading">Traveler Paths &amp; Subplots</h3>
+              <span class="count-pill" title="Toggling paths hides route lines only; islands remain visible">Paths Only</span>
+            </div>
+            <div class="checkbox-list">
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-character-toggle="Odysseus" checked />
+                <span class="route-line-swatch route-swatch-odysseus"></span>
+                <span class="toggle-label">Odysseus (Wanderings &amp; Return)</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-character-toggle="Telemachus" checked />
+                <span class="route-line-swatch route-swatch-telemachus"></span>
+                <span class="toggle-label">Telemachus (Pylos &amp; Sparta)</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-character-toggle="Menelaus" checked />
+                <span class="route-line-swatch route-swatch-menelaus"></span>
+                <span class="toggle-label">Menelaus (Aegean &amp; Pharos)</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" data-character-toggle="Suitors" checked />
+                <span class="route-line-swatch route-swatch-suitors"></span>
+                <span class="toggle-label">Subplots (Asteris &amp; Psychopomp)</span>
+              </label>
+              <label class="layer-toggle-row">
+                <input type="checkbox" id="toggle-referenced-past" />
+                <span class="route-line-swatch route-swatch-past"></span>
+                <span class="toggle-label">Referenced Past (Ephyra/Messene)</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Section D: Expanded Map Symbols & Cartography Legend -->
+          <section class="control-section legend-section">
+            <div class="section-header-row">
+              <h3 class="section-heading">Map Symbols &amp; Legend</h3>
+              <span id="zoom-level-indicator" class="count-pill">Zoom 3.2 • Level 1</span>
+            </div>
+            <div class="legend-grid">
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <path d="M-4.2,3.5 L4.2,3.5 M-3.5,3.5 L-3.5,-1.2 L0,-3.8 L3.5,-1.2 L3.5,3.5 M-1.2,3.5 L-1.2,0.4 L1.2,0.4 L1.2,3.5" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>City / Kingdom / Town</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <path d="M-4.2,1.6 L-0.5,-3.6 L2.8,1.6 M-4.5,3.3 Q-2.2,2.1 0,3.3 T4.5,3.3" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>Island / Archipelago</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <path d="M0,-3.5 L0,3.2 M-2.2,-1.5 L2.2,-1.5 M-3.4,1.0 Q0,4.5 3.4,1.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>Harbor / Sheltered Cove</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <path d="M-4,-3 L-1,-3 L0.5,1 L4,1 M-4,3.2 Q-1.5,1.8 1,3.2 T4,3.2" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>Coastline / Landing Shore</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <path d="M-4,-1.2 Q-2,-2.8 0,-1.2 T4,-1.2 M-4,1.8 Q-2,0.2 0,1.8 T4,1.8" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>Sea-Passage / Strait</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <polygon points="0,-4.4 1.3,-1.3 4.4,0 1.3,1.3 0,4.4 -1.3,1.3 -4.4,0 -1.3,-1.3" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span>Cosmic Realm / Domain</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-6 -6 12 12" width="15" height="15">
+                    <path d="M-3.2,3.2 L-3.2,-0.5 A3.2,3.2 0 0,1 3.2,-0.5 L3.2,3.2 M0,-1.2 L0,3.2" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>Landmark (Cave / Palace / Spring)</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-5 -5 10 10" width="15" height="15">
+                    <circle cx="-1.6" cy="0.5" r="1.7" fill="rgba(45,106,79,0.35)" stroke="#2d6a4f" stroke-width="1"/>
+                    <circle cx="1.6" cy="0.6" r="1.6" fill="rgba(45,106,79,0.35)" stroke="#2d6a4f" stroke-width="1"/>
+                    <circle cx="0" cy="-1.2" r="1.9" fill="rgba(45,106,79,0.35)" stroke="#2d6a4f" stroke-width="1"/>
+                  </svg>
+                </span>
+                <span>Sacred Forest / Woodland</span>
+              </div>
+              <div class="legend-item">
+                <span class="symbol-icon-box">
+                  <svg viewBox="-5 -5 10 10" width="15" height="15">
+                    <path d="M-4,0 L4,0" stroke="#38bdf8" stroke-width="2" stroke-dasharray="2.5 2" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>River Oceanus Stream</span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- TAB 2: ISLANDS & PLACES DIRECTORY -->
+        <div id="panel-tab-directory" class="panel-scroll-body directory-panel hidden">
+          <div class="directory-controls">
+            <input
+              type="search"
+              id="directory-filter-input"
+              class="directory-filter-input"
+              placeholder="Filter islands &amp; places..."
+              autocomplete="off"
+              aria-label="Filter islands and places list"
+            />
+            <div class="directory-filter-pills" id="directory-filter-pills">
+              <button type="button" class="dir-pill active" data-dir-filter="islands">Islands</button>
+              <button type="button" class="dir-pill" data-dir-filter="all">All Places</button>
+              <button type="button" class="dir-pill" data-dir-filter="Real">Real</button>
+              <button type="button" class="dir-pill" data-dir-filter="Mythological">Myth</button>
+              <button type="button" class="dir-pill" data-dir-filter="Cosmic">Cosmic</button>
+            </div>
+            <div class="directory-meta-row">
+              <span id="directory-count-label">Showing islands</span>
+              <span class="directory-hint">Click to fly &amp; inspect</span>
+            </div>
+          </div>
+          <div id="directory-list" class="directory-list" role="list"></div>
+        </div>
+      </aside>
+
+      <!-- INTERACTIVE FANTASY MAP CANVAS -->
+      <div id="map-container" class="map-container" role="region" aria-label="Interactive Odyssey Fantasy Atlas Map">
+        <div id="map-canvas" class="map-canvas"></div>
+
+        <!-- Floating Map Controls (Zoom In/Out, Reset View, Unspiderfy) -->
+        <div class="map-floating-controls">
+          <button type="button" id="btn-zoom-in" class="map-ctrl-btn" title="Zoom In (+)" aria-label="Zoom In">+</button>
+          <button type="button" id="btn-zoom-out" class="map-ctrl-btn" title="Zoom Out (-)" aria-label="Zoom Out">&minus;</button>
+          <button type="button" id="btn-zoom-reset" class="map-ctrl-btn" title="Reset Full Atlas View" aria-label="Reset View">&#8962;</button>
+        </div>
+
+        <!-- Floating Coordinate & Active Hover Readout -->
+        <div id="map-status-pill" class="map-status-pill">
+          <span id="cursor-coords-readout">35.00°N, 17.00°E</span>
+          <span class="status-sep">&bull;</span>
+          <span id="display-level-readout">Showing Major Anchors (Level 1)</span>
+        </div>
+
+        <!-- Toast Notification Banner -->
+        <div id="atlas-toast" class="atlas-toast hidden" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- RIGHT LOCATION & PASSAGE INSPECTION DRAWER (Populated by detail-drawer.js) -->
+      <aside id="detail-drawer" class="detail-drawer hidden" aria-label="Location Details and Text Citations">
+        <div id="detail-drawer-content" class="detail-drawer-content"></div>
+      </aside>
+    </main>
+
+    <!-- BOTTOM DUAL-MODE STORYTELLING & TIMELINE BAR (Populated by timeline-bar.js) -->
+    <footer id="timeline-bar" class="timeline-bar" role="contentinfo" aria-label="Story Timeline and Route Playback"></footer>
+  </div>
+
+  <!-- Zero-CORS pre-compiled data fallback bundle (works over file:// and http://) -->
+  <script src="data/atlas-bundle.js"></script>
+
+  <!-- Self-contained EPSG:4326 Fantasy Map Engine -->
+  <script src="vendor/leaflet/atlas-map-engine.js"></script>
+
+  <!-- Application Runtime Scripts -->
+  <script src="js/state.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/map/basemap-layer.js"></script>
+  <script src="js/map/location-layers.js"></script>
+  <script src="js/map/route-layers.js"></script>
+  <script src="js/map/map-view.js"></script>
+  <script src="js/ui/layer-controls.js"></script>
+  <script src="js/ui/timeline-bar.js"></script>
+  <script src="js/ui/detail-drawer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

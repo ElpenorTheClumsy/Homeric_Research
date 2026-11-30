@@ -1,0 +1,38 @@
+// Empty fields marked with '-'
+// Direction, WindDirection, Duration are *from* the previous place.
+// Kind: realms, cities, islands, coastlines, harbors, sea-passages, misc_landmarks
+// Units for Direction, WindDirction: ??
+// Units for Duration: ??
+
+//TRAVEL FOR TELEMACHUS
+
+ID	Kind	Label	World	Navigation	Citation	Direction	WindDirection
+2	cities	Ithaca	Real	Point of departure for journey	2.413-434	-	-
+3	cities	Pylos	Real	First destination seeking news of Odysseus	1.280-285	southward	-
+4	cities	Sparta	Real	Second destination seeking news of Odysseus	1.285	eastward	-
+11	harbors	Ithaca Harbor	Real	Harbor from which voyage begins	2.382-434	-	-
+12	coastlines	Ithacan Shore	Real	Prayer and embarkation point	2.260-265	-	-
+13	coastlines	Pylian Shore	Real	Landing point at Pylos	3.1-12	south	west wind
+14	cities	Pherae	Real	Overnight stop between Pylos and Sparta	3.477-497	-	-
+15	cities	Lacedaemon	Real	City reached while visiting Menelaus	4.1-20	-	-
+41	islands	Asteris	Real	Suitors choose island as ambush point	4.842-847	between Ithaca and Samos	-
+42	harbors	Asteris Harbors	Real	Harbors used by ambushing suitors	4.842-847	-	-
+43	sea-passages	Strait of Ithaca and Samos	Real	Return route monitored by suitors	4.663-673	-	-
+3	cities	Pylos	Real	Referenced as previous destination	5.15-20	-	-
+15	cities	Lacedaemon	Real	Referenced as previous destination	5.15-20	-	-
+2	cities	Ithaca	Real	Homeward destination while suitors plot against him	5.20-25	homeward	-
+15	cities	Lacedaemon	Real	Point of departure from Menelaus	15.1-43	westward	-
+14	cities	Pherae	Real	Stop during return journey	15.185-193	-	-
+3	cities	Pylos	Real	Destination reached from Sparta	15.194-222	westward	-
+92	coastlines	Coast of Ithaca	Real	Return voyage approaches homeland	15.495-500	homeward	fair wind
+2	cities	Ithaca	Real	Homecoming completed	15.495-500	homeward	fair wind
+89	misc_landmarks	Hill of Hermes	Real	Route landmark overlooking harbor	16.470-474	-	-
+11	harbors	Ithaca Harbor	Real	Observed incoming ship of suitors	16.470-474	-	-
+91	misc_landmarks	Eumaeus' Farmstead	Real	Location of reunion with Odysseus	16.1-220	-	-
+2	cities	Ithaca	Real	Operating from homeland after return	17.1-20	-	-
+99	misc_landmarks	Outer Court of Odysseus' House	Real	Receives Odysseus in disguise	17.328-355	-	-
+100	misc_landmarks	Cloister Court	Real	Confronts suitors and protects disguised Odysseus	17.392-422	-	-
+96	misc_landmarks	Stone Threshold of Odysseus' Hall	Real	Location of interactions with disguised Odysseus	17.336-420	-	-
+2	cities	Ithaca	Real	Remains in Ithaca during final conflict and restoration	21-24	-	-
+95	misc_landmarks	Farm of Laertes	Real	Travels with Odysseus to visit Laertes	24.205-340	-	-
+90	coastlines	Ithacan Countryside	Real	Route accompanying Odysseus	24.205-340	-	-

@@ -1,0 +1,117 @@
+// Empty fields marked with '-'
+// Direction, WindDirection, Duration are *from* the previous place.
+// Kind: realms, cities, islands, coastlines, harbors, sea-passages, misc_landmarks
+// Units for Direction, WindDirction: ??
+// Units for Duration: ??
+//Confidence: High, Medium, Low, Mythological, Cosmic
+//Map Layer: Historical, Mythological, Cosmic
+
+//MASTER TRAVEL GAZETTEER
+
+ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer
+1	islands	Ogygia	Myth	6	-18	Mythological	-	Mythological
+2	cities	Ithaca	Real	38.367	20.717	High	Ithaki	Historical
+3	cities	Pylos	Real	36.913	21.696	High	Pylos	Historical
+4	cities	Sparta	Real	37.075	22.430	High	Sparta	Historical
+5	harbors	Rheithron Harbor	Real	38.360	20.710	Medium	Rheithron Harbor (approx.)	Historical
+6	misc_landmarks	Mount Neion	Real	38.380	20.730	Medium	Mount Neion	Historical
+7	islands	Dulichium	Real	38.300	20.900	Medium	Dulichium (traditional)	Historical
+8	islands	Same	Real	38.250	20.750	Medium	Kefalonia (traditional Same)	Historical
+9	islands	Zacynthus	Real	37.800	20.750	High	Zakynthos	Historical
+10	cities	Ephyra	Real	39.167	22.467	Low	Ephyra (traditional)	Historical
+11	harbors	Ithaca Harbor	Real	38.367	20.717	High	Ithaki Harbor	Historical
+12	coastlines	Ithacan Shore	Real	38.367	20.717	High	Ithaki Coast	Historical
+13	coastlines	Pylian Shore	Real	36.913	21.696	High	Pylian Coast	Historical
+14	cities	Pherae	Real	39.489	22.762	Medium	Velestino (ancient Pherae)	Historical
+15	cities	Lacedaemon	Real	37.075	22.430	High	Sparta	Historical
+16	cities	Troy	Real	39.957	26.238	High	Hisarlik	Historical
+17	cities	Tenedos	Real	39.817	26.117	High	Bozcaada	Historical
+18	islands	Lesbos	Real	39.200	26.300	High	Lesbos	Historical
+19	islands	Chios	Real	38.367	26.135	High	Chios	Historical
+20	misc_landmarks	Psyra	Real	38.550	25.550	Medium	Psara	Historical
+21	misc_landmarks	Mimas Headland	Real	38.330	26.750	Medium	Karaburun Peninsula	Historical
+22	islands	Euboea	Real	38.463	23.602	High	Evia	Historical
+23	cities	Geraistos	Real	38.000	24.533	Medium	Kafireas/Geraistos	Historical
+24	cities	Argos	Real	37.633	22.733	High	Argos	Historical
+25	cities	Cyprus	Real	35.126	33.430	High	Cyprus	Historical
+26	cities	Phoenicia	Real	33.854	35.862	High	Lebanese Coast	Historical
+27	cities	Egypt	Real	30.044	31.236	High	Nile Delta	Historical
+28	cities	Libya	Real	26.335	17.228	High	Libya	Historical
+29	islands	Pharos	Real	31.213	29.885	Medium	Pharos Island	Historical
+30	harbors	Pharos Harbor	Real	31.213	29.885	Medium	Alexandria Harbor	Historical
+31	sea-passages	Pharos Waters	Real	31.213	29.885	Medium	Waters off Pharos	Historical
+32	realms	Sea of Proteus	Myth			Mythological	-	Mythological
+33	misc_landmarks	Proteus Cave	Myth			Mythological	-	Mythological
+34	misc_landmarks	Cape Malea	Real	36.456	23.200	High	Cape Malea	Historical
+35	cities	Crete	Real	35.240	24.809	High	Crete	Historical
+36	misc_landmarks	River Iardanos	Real	35.250	24.800	Low	Iardanos (traditional)	Historical
+37	cities	Gortyn	Real	35.052	24.945	High	Gortyn	Historical
+38	cities	Phaistos	Real	35.051	24.814	High	Phaistos	Historical
+39	realms	Elysium	Cosmic			Cosmic	-	Cosmic
+40	realms	Oceanus	Cosmic			Cosmic	-	Cosmic
+41	islands	Asteris	Real	38.454	20.700	Low	Daskalio/Asteris candidate	Historical
+42	harbors	Asteris Harbors	Real	38.454	20.700	Low	Asteris candidate harbor	Historical
+43	sea-passages	Strait of Ithaca and Samos	Real	38.450	20.850	Medium	Ithaca-Same Strait	Historical
+44	misc_landmarks	Atlas Pillars	Cosmic	36.000	-5.600	Cosmic	Strait of Gibraltar	Cosmic
+45	islands	Scheria	Myth	35	17	Mythological	-	Mythological
+46	cities	Phaeacian City	Myth	35.2	17	Mythological	-	Mythological
+47	coastlines	Scherian Coast	Myth	35	16.7	Mythological	-	Mythological
+48	coastlines	Scherian River Mouth	Myth	35	16.8	Mythological	-	Mythological
+49	harbors	Phaeacian Harbor	Myth	35.2	17.2	Mythological	-	Mythological
+50	misc_landmarks	Athena Grove	Myth	35.3	17	Mythological	-	Mythological
+51	misc_landmarks	Palace of Alcinous	Myth	35.4	17	Mythological	-	Mythological
+52	cities	Land of the Phaeacians	Myth	35	17	Mythological	-	Mythological
+53	islands	Ethiopia	Real	15.500	39.500	Low	Homeric Ethiopia	Historical
+54	misc_landmarks	Olympus	Cosmic			Cosmic	-	Cosmic
+55	sea-passages	Ogygia-to-Scheria Route	Myth			Mythological	-	Mythological
+56	sea-passages	Phaeacian Convoy Route	Myth			Mythological	-	Mythological
+57	sea-passages	Scherian Sea Lanes	Myth			Mythological	-	Mythological
+58	cities	Ismarus	Real	40.887	25.516	Medium	Maroneia Region	Historical
+59	cities	Land of the Lotus-Eaters	Myth	41	4	Mythological	-	Mythological
+60	cities	Land of the Cyclopes	Myth	38	-2	Mythological	-	Mythological
+61	islands	Goat Island	Myth	38.5	-1.5	Mythological	-	Mythological
+62	harbors	Goat Island Harbor	Myth	38.6	-1.5	Mythological	-	Mythological
+63	misc_landmarks	Cyclops Cave	Myth	38.2	-1.8	Mythological	-	Mythological
+64	islands	Aeolia	Myth	38.5	14.9	Mythological	Aeolian Islands	Mythological
+65	cities	Home of Aeolus	Myth	38.5	14.9	Mythological	Aeolian Islands	Mythological
+66	cities	Telepylus	Myth	37	3	Mythological	-	Mythological
+67	harbors	Laestrygonian Harbor	Myth	37.2	3	Mythological	-	Mythological
+68	cities	Land of the Laestrygonians	Myth	37.4	3	Mythological	-	Mythological
+69	islands	Aeaea	Myth	32	2	Mythological	-	Mythological
+70	misc_landmarks	House of Circe	Myth	32	2	Mythological	-	Mythological
+71	realms	Cimmeria	Cosmic			Cosmic	-	Cosmic
+72	coastlines	Shore of Oceanus	Cosmic			Cosmic	-	Cosmic
+73	realms	Hades	Cosmic			Cosmic	-	Cosmic
+74	realms	Erebus	Cosmic			Cosmic	-	Cosmic
+75	misc_landmarks	Underworld Trench	Cosmic			Cosmic	-	Cosmic
+76	misc_landmarks	House of Hades	Cosmic			Cosmic	-	Cosmic
+77	misc_landmarks	Island of the Sirens	Myth	30	6	Mythological	-	Mythological
+78	sea-passages	Passage of Scylla and Charybdis	Myth	29	8	Mythological	Strait of Messina	Mythological
+79	misc_landmarks	Scylla	Myth	29.2	8	Mythological	Scilla (Strait of Messina)	Mythological
+80	misc_landmarks	Charybdis	Myth	28.8	8.2	Mythological	Capo Peloro (Strait of Messina)	Mythological
+81	islands	Thrinacia	Myth	29	13	Mythological	-	Mythological
+82	harbors	Thrinacian Harbor	Myth	29.2	13	Mythological	-	Mythological
+83	misc_landmarks	Helios Pastures	Myth	29.4	13	Mythological	-	Mythological
+84	harbors	Phorcys Harbor	Real	38.367	20.717	Medium	Phorcys Harbor (traditional)	Historical
+85	misc_landmarks	Cave of the Naiads	Myth			Mythological	-	Mythological
+86	misc_landmarks	Olive Tree of Athena	Myth			Mythological	-	Mythological
+87	misc_landmarks	Raven's Crag	Real	38.370	20.730	Low	Traditional Identification	Historical
+88	misc_landmarks	Spring of Arethusa	Real	38.365	20.725	Low	Traditional Identification	Historical
+89	misc_landmarks	Hill of Hermes	Real	38.367	20.717	Low	Traditional Identification	Historical
+90	coastlines	Ithacan Countryside	Real	38.350	20.700	Medium	Ithaki Interior	Historical
+91	misc_landmarks	Eumaeus' Farmstead	Real	38.335	20.690	Low	Traditional Identification	Historical
+92	coastlines	Coast of Ithaca	Real	38.367	20.717	High	Ithaki Coast	Historical
+93	cities	Elis	Real	37.650	21.430	High	Elis	Historical
+94	misc_landmarks	Fountain of Ithaca	Real	38.367	20.717	Low	Traditional Identification	Historical
+95	misc_landmarks	Farm of Laertes	Real	38.340	20.690	Low	Traditional Identification	Historical
+96	misc_landmarks	Stone Threshold of Odysseus' Hall	Real	38.367	20.717	Low	Symbolic Ithaca Location	Historical
+97	misc_landmarks	Goatherd's Route	Real	38.350	20.710	Low	Traditional Identification	Historical
+98	misc_landmarks	Assembly Road to Town	Real	38.360	20.715	Low	Traditional Identification	Historical
+99	misc_landmarks	Outer Court of Odysseus' House	Real	38.367	20.717	Low	Symbolic Ithaca Location	Historical
+100	misc_landmarks	Cloister Court	Real	38.367	20.717	Low	Symbolic Ithaca Location	Historical
+101	cities	Messene	Real	37.177	21.929	High	Ancient Messene	Historical
+102	misc_landmarks	Meadow of Asphodel	Cosmic			Cosmic	-	Cosmic
+103	misc_landmarks	Rock of Leucas	Cosmic			Cosmic	-	Cosmic
+104	misc_landmarks	Gates of the Sun	Cosmic			Cosmic	-	Cosmic
+105	misc_landmarks	Gates of Dreams	Cosmic			Cosmic	-	Cosmic
+106	misc_landmarks	Store Room of Odysseus' House	Real	38.367	20.717	Low	Symbolic Ithaca Location	Historical

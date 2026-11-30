@@ -1,0 +1,83 @@
+Book	Character	RouteGroup	Summary
+1	Odysseus	Calypso	Ogygia; gods discuss Odysseus' fate
+1	Athena	Ithaca	Athena visits Telemachus
+
+2	Telemachus	Journey	Ithacan Shore; Ithaca Harbor; departure
+
+3	Telemachus	Journey	Pylian Shore; Pylos; Pherae
+3	Nestor	Backstory	References to Greek returns from Troy
+
+4	Telemachus	Journey	Lacedaemon
+4	Menelaus	FrameStory	Lacedaemon
+4	Menelaus	HomecomingBackstory	Troy; Tenedos; Lesbos; Chios; Psyra; Mimas; Euboea; Geraistos; Argos
+4	Menelaus	Wanderings	Cape Malea; Crete; Cyprus; Phoenicia; Egypt; Libya
+4	Menelaus	ProteusEpisode	Pharos; Pharos Harbor; Pharos Waters; Sea of Proteus; Proteus Cave
+4	Menelaus	ProteusProphecy	Oceanus; Elysium
+4	Suitors	AmbushSubplot	Asteris; Asteris Harbors; Strait of Ithaca and Samos
+
+5	Odysseus	ReturnHome	Ogygia; Ogygia-to-Scheria Route
+5	Odysseus	ReturnHome	Scherian Coast; Scherian River Mouth
+5	Gods	Olympus	Divine intervention
+
+6	Odysseus	ReturnHome	Athena Grove; Phaeacian City
+
+7	Odysseus	ReturnHome	Palace of Alcinous
+
+8	Odysseus	ReturnHome	Phaeacian Harbor; Scherian Sea Lanes
+8	Odysseus	FlashbackBegins	Troy
+
+9	Odysseus	Wanderings	Troy; Ismarus; Lotus-Eaters
+9	Odysseus	Wanderings	Land of the Cyclopes; Goat Island; Harbor; Cyclops Cave
+
+10	Odysseus	Wanderings	Aeolia; Home of Aeolus
+10	Odysseus	NearHome	Coast of Ithaca
+10	Odysseus	Wanderings	Aeolia (Second Visit)
+10	Odysseus	Wanderings	Telepylus; Laestrygonian Harbor; Land of the Laestrygonians
+10	Odysseus	Circe	Aeaea; House of Circe
+
+11	Odysseus	Underworld	Shore of Oceanus
+11	Odysseus	Underworld	Cimmeria
+11	Odysseus	Underworld	Oceanus
+11	Odysseus	Underworld	Underworld Trench
+11	Odysseus	Underworld	Erebus
+11	Odysseus	Underworld	Hades
+11	Odysseus	Underworld	House of Hades
+11	Odysseus	Underworld	Meadow of Asphodel
+
+12	Odysseus	Circe	Aeaea (Return)
+12	Odysseus	ReturnVoyage	Island of the Sirens
+12	Odysseus	ReturnVoyage	Scylla and Charybdis
+12	Odysseus	ReturnVoyage	Thrinacia; Harbor; Helios Pastures
+12	Odysseus	Calypso	Ogygia
+
+13	Odysseus	ReturnHome	Scheria
+13	Odysseus	ReturnHome	Phaeacian Convoy Route
+13	Odysseus	Homecoming	Ithaca; Phorcys Harbor; Cave of the Naiads; Olive Tree
+13	Odysseus	Homecoming	Raven's Crag; Spring of Arethusa
+
+14	Odysseus	Homecoming	Eumaeus' Farmstead
+
+15	Telemachus	Return	Pherae; Pylos; Coast of Ithaca; Ithaca
+
+16	Telemachus	Homecoming	Hill of Hermes; Eumaeus' Farmstead
+16	Odysseus	Homecoming	Eumaeus' Farmstead
+
+17	Odysseus	Homecoming	Assembly Road; Fountain; Goatherd's Route
+17	Odysseus	Palace	Outer Court; Stone Threshold
+17	Telemachus	Palace	Outer Court
+
+18	Odysseus	Palace	Palace conflict continues
+
+19	Odysseus	Palace	Recognition scenes
+
+20	Odysseus	Palace	Cloister Court
+
+21	Odysseus	Palace	Store Room; Bow Contest
+
+22	Odysseus	Palace	Slaughter of the Suitors
+
+23	Odysseus	Homecoming	Recognition by Penelope
+
+24	Odysseus	Restoration	Farm of Laertes; Ithacan Countryside
+24	Telemachus	Restoration	Farm of Laertes
+24	Menelaus	ProteusProphecy	Elysium referenced again

@@ -1,0 +1,65 @@
+//This is the order the audience experiences the story
+
+Order	ID	Label	Kind	RouteGroup
+1	1	Ogygia	islands	Book1
+2	45	Scheria	islands	Books5to8
+3	47	Scherian Coast	coastlines	Books5to8
+4	48	Scherian River Mouth	coastlines	Books5to8
+5	50	Athena Grove	misc_landmarks	Books6to8
+6	46	Phaeacian City	cities	Books6to8
+7	51	Palace of Alcinous	misc_landmarks	Books7to8
+
+8	16	Troy	cities	Flashback
+9	58	Ismarus	cities	Flashback
+10	59	Land of the Lotus-Eaters	cities	Flashback
+11	60	Land of the Cyclopes	cities	Flashback
+12	61	Goat Island	islands	Flashback
+13	62	Goat Island Harbor	harbors	Flashback
+14	63	Cyclops Cave	misc_landmarks	Flashback
+15	64	Aeolia	islands	Flashback
+16	65	Home of Aeolus	cities	Flashback
+17	92	Coast of Ithaca	coastlines	Flashback
+18	107	Aeolia (Second Visit)	islands	Flashback
+19	108	Home of Aeolus (Second Visit)	cities	Flashback
+20	66	Telepylus	cities	Flashback
+21	67	Laestrygonian Harbor	harbors	Flashback
+22	68	Land of the Laestrygonians	cities	Flashback
+23	69	Aeaea	islands	Flashback
+24	70	House of Circe	misc_landmarks	Flashback
+25	72	Shore of Oceanus	coastlines	Flashback
+26	71	Cimmeria	realms	Flashback
+27	40	Oceanus	realms	Flashback
+28	75	Underworld Trench	misc_landmarks	Flashback
+29	74	Erebus	realms	Flashback
+30	73	Hades	realms	Flashback
+31	76	House of Hades	misc_landmarks	Flashback
+32	102	Meadow of Asphodel	misc_landmarks	Flashback
+33	109	Aeaea (Return)	islands	Flashback
+34	77	Island of the Sirens	misc_landmarks	Flashback
+35	78	Passage of Scylla and Charybdis	sea-passages	Flashback
+36	79	Scylla	misc_landmarks	Flashback
+37	80	Charybdis	misc_landmarks	Flashback
+38	81	Thrinacia	islands	Flashback
+39	82	Thrinacian Harbor	harbors	Flashback
+40	83	Helios Pastures	misc_landmarks	Flashback
+41	1	Ogygia	islands	FlashbackEnd
+
+42	45	Scheria	islands	Books8to13
+43	49	Phaeacian Harbor	harbors	Books8to13
+44	56	Phaeacian Convoy Route	sea-passages	Books8to13
+
+45	2	Ithaca	cities	Homecoming
+46	84	Phorcys Harbor	harbors	Homecoming
+47	85	Cave of the Naiads	misc_landmarks	Homecoming
+48	86	Olive Tree of Athena	misc_landmarks	Homecoming
+49	87	Raven's Crag	misc_landmarks	Homecoming
+50	88	Spring of Arethusa	misc_landmarks	Homecoming
+51	91	Eumaeus' Farmstead	misc_landmarks	Homecoming
+52	98	Assembly Road to Town	misc_landmarks	Homecoming
+53	94	Fountain of Ithaca	misc_landmarks	Homecoming
+54	97	Goatherd's Route	misc_landmarks	Homecoming
+55	99	Outer Court of Odysseus' House	misc_landmarks	Homecoming
+56	96	Stone Threshold of Odysseus' Hall	misc_landmarks	Homecoming
+57	100	Cloister Court	misc_landmarks	Homecoming
+58	106	Store Room of Odysseus' House	misc_landmarks	Homecoming
+59	95	Farm of Laertes	misc_landmarks	Restoration
