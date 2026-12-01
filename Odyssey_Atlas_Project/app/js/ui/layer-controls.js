@@ -29,8 +29,8 @@
       if (self._syncDirectorySelection) {
         self._syncDirectorySelection(st.selectedLocationId);
       }
-      // Responsive < 1024px panel mutual exclusion: close left panel when drawer opens
-      if (window.innerWidth < 1024 && changedKeys.indexOf("selectedLocationId") >= 0 && st.selectedLocationId !== null) {
+      // Responsive <= 1024px panel mutual exclusion: close left panel when drawer opens
+      if (window.innerWidth <= 1024 && changedKeys.indexOf("selectedLocationId") >= 0 && st.selectedLocationId !== null) {
         var leftPanel = document.getElementById("left-control-panel");
         if (leftPanel) leftPanel.classList.add("collapsed");
       }
@@ -123,8 +123,8 @@
       btnSidebar.addEventListener("click", function () {
         var willOpen = leftPanel.classList.contains("collapsed");
         leftPanel.classList.toggle("collapsed");
-        // Mutual exclusion on < 1024px
-        if (willOpen && window.innerWidth < 1024) {
+        // Mutual exclusion on <= 1024px
+        if (willOpen && window.innerWidth <= 1024) {
           self.state.selectLocation(null);
         }
         setTimeout(function () {
@@ -133,14 +133,94 @@
       });
     }
 
-    // Camera Quick-Jump Buttons
+    // Camera Quick-Jump Buttons + Mobile Region Dropdown
     var jumpBtns = document.querySelectorAll("[data-jump]");
+    var mobileRegionSel = document.getElementById("mobile-region-jump");
     for (var i = 0; i < jumpBtns.length; i++) {
       jumpBtns[i].addEventListener("click", function (e) {
         for (var j = 0; j < jumpBtns.length; j++) jumpBtns[j].classList.remove("active");
         e.currentTarget.classList.add("active");
         var key = e.currentTarget.getAttribute("data-jump");
+        if (mobileRegionSel) mobileRegionSel.value = key;
         self.mapView.jumpToRegion(key);
+      });
+    }
+    if (mobileRegionSel) {
+      mobileRegionSel.addEventListener("change", function (e) {
+        var key = e.target.value;
+        for (var j = 0; j < jumpBtns.length; j++) {
+          jumpBtns[j].classList.toggle("active", jumpBtns[j].getAttribute("data-jump") === key);
+        }
+        self.mapView.jumpToRegion(key);
+      });
+    }
+
+    // Help & Quick-Start Guide Modal
+    var btnHelp = document.getElementById("btn-atlas-help");
+    var helpModal = document.getElementById("atlas-help-modal");
+    var helpBackdrop = document.getElementById("help-modal-backdrop");
+    var helpClose = document.getElementById("help-modal-close");
+
+    function setHelpOpen(open) {
+      if (!helpModal) return;
+      helpModal.classList.toggle("hidden", !open);
+    }
+    if (btnHelp) btnHelp.addEventListener("click", function () { setHelpOpen(true); });
+    if (helpBackdrop) helpBackdrop.addEventListener("click", function () { setHelpOpen(false); });
+    if (helpClose) helpClose.addEventListener("click", function () { setHelpOpen(false); });
+
+    document.addEventListener("keydown", function (e) {
+      var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+      if (e.key === "Escape" && helpModal && !helpModal.classList.contains("hidden")) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        setHelpOpen(false);
+        return;
+      }
+      if (e.key === "?" && tag !== "input" && tag !== "textarea" && tag !== "select") {
+        e.preventDefault();
+        setHelpOpen(helpModal ? helpModal.classList.contains("hidden") : true);
+      }
+    });
+
+    var presetBtns = document.querySelectorAll("[data-guide-preset]");
+    for (var pb = 0; pb < presetBtns.length; pb++) {
+      presetBtns[pb].addEventListener("click", function (e) {
+        var preset = e.currentTarget.getAttribute("data-guide-preset");
+        setHelpOpen(false);
+        if (preset === "odysseus-chrono") {
+          self.state.update({
+            activeCharacters: ["Odysseus"],
+            timelineMode: "chronological",
+            filterScope: "cumulative",
+            activeChronoPhase: 1,
+            activeStep: 0,
+            isPlaying: true
+          });
+        } else if (preset === "menelaus-solo") {
+          self.state.update({
+            activeCharacters: ["Menelaus"],
+            timelineMode: "chronological",
+            filterScope: "cumulative",
+            activeChronoPhase: 1,
+            activeStep: 2,
+            isPlaying: true
+          });
+        } else if (preset === "underworld") {
+          self.state.update({
+            activeWorlds: ["Real", "Mythological", "Cosmic"],
+            activeCharacters: ["Odysseus"],
+            timelineMode: "narrative",
+            filterScope: "active",
+            activeBook: 11,
+            activeStep: 0,
+            isPlaying: false
+          });
+        } else if (preset === "ithaca-detail") {
+          self.state.update({ filterScope: "all", isPlaying: false });
+          self.mapView.jumpToRegion("ithaca");
+          self.state.selectLocation(2, { pushHistory: true });
+        }
       });
     }
 
@@ -359,11 +439,15 @@
         var isSel = (p.id === selectedId);
         var mod = (p.epistemic && p.epistemic.modernEquivalent) ? p.epistemic.modernEquivalent : p.kind;
         var swatchCls = p.world === "Mythological" ? "swatch-myth" : (p.world === "Cosmic" ? "swatch-cosmic" : "swatch-real");
+        var hasArt = window.OdysseyAtlas.ArtCatalog && window.OdysseyAtlas.ArtCatalog.hasArtForLocation(p);
+        var artBadge = hasArt
+          ? '<span class="directory-art-badge" title="Includes curated artwork" aria-label="Has artwork">&#9635;</span>'
+          : '';
         return [
           '<button type="button" class="directory-item' + (isSel ? " selected" : "") + '" data-dir-loc-id="' + p.id + '" role="listitem">',
           '  <span class="world-swatch ' + swatchCls + '"></span>',
           '  <span class="directory-item-text">',
-          '    <span class="directory-item-title">' + p.label + '</span>',
+          '    <span class="directory-item-title">' + p.label + artBadge + '</span>',
           '    <span class="directory-item-sub">' + mod + '</span>',
           '  </span>',
           '  <span class="directory-item-world">' + (p.world === "Mythological" ? "Myth" : p.world) + '</span>',

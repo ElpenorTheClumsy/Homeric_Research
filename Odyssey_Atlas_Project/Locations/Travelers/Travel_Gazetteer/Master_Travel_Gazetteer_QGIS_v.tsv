@@ -1,7 +1,7 @@
 ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer	DisplayLevel
 1	islands	Ogygia	Myth	34.000	-2.000	Mythological	-	Mythological    	1
 2	cities	Ithaca	Real	38.432	20.654	High	Ithaki	Historical  	1
-3	cities	Pylos	Real	36.913	21.696	High	Pylos	Historical  	1
+3	cities	Pylos	Real	36.913	21.708	High	Pylos	Historical  	1
 4	cities	Sparta	Real	37.075	22.430	High	Sparta	Historical  	1
 5	harbors	Rheithron Harbor	Real	38.448	20.628	Medium	Rheithron Harbor (approx.)	Historical  	2
 6	misc_landmarks	Mount Neion	Real	38.458	20.652	Medium	Mount Neion	Historical  	2
@@ -11,25 +11,25 @@ ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer	Disp
 10	cities	Ephyra	Real	39.167	22.467	Low	Ephyra (traditional)	Historical  	2
 11	harbors	Ithaca Harbor	Real	38.367	20.717	High	Ithaki Harbor	Historical  	2
 12	coastlines	Ithacan Shore	Real	38.367	20.717	High	Ithaki Coast	Historical  	2
-13	coastlines	Pylian Shore	Real	36.913	21.696	High	Pylian Coast	Historical  	2
+13	coastlines	Pylian Shore	Real	36.905	21.703	High	Pylian Coast	Historical  	2
 14	cities	Pherae	Real	37.15	22.05	Medium	Messenian Pherae	Historical	2
 15	cities	Lacedaemon	Real	37.075	22.430	High	Sparta	Historical  	1
 16	cities	Troy	Real	39.957	26.238	High	Hisarlik	Historical  	1
 17	cities	Tenedos	Real	39.817	26.117	High	Bozcaada	Historical  	2
 18	islands	Lesbos	Real	39.200	26.300	High	Lesbos	Historical  	2
 19	islands	Chios	Real	38.367	26.135	High	Chios	Historical  	2
-20	misc_landmarks	Psyra	Real	38.550	25.550	Medium	Psara	Historical  	3
+20	misc_landmarks	Psyra	Real	38.546	25.568	Medium	Psara	Historical  	3
 21	misc_landmarks	Mimas Headland	Real	38.330	26.750	Medium	Karaburun Peninsula	Historical  	3
-22	islands	Euboea	Real	38.463	23.602	High	Evia	Historical  	2
+22	islands	Euboea	Real	38.468	23.596	High	Evia	Historical  	2
 23	cities	Geraistos	Real	38.000	24.533	Medium	Kafireas/Geraistos	Historical  	2
 24	cities	Argos	Real	37.633	22.733	High	Argos	Historical  	1
 25	cities	Cyprus	Real	35.126	33.430	High	Cyprus	Historical  	1
 26	cities	Phoenicia	Real	33.854	35.862	High	Lebanese Coast	Historical  	1
 27	cities	Egypt	Real	30.044	31.236	High	Nile Delta	Historical  	1
-28	cities	Libya	Real	26.335	17.228	High	Libya	Historical  	1
+28	cities	Libya	Real	32.850	21.850	High	Libya (Cyrenaica)	Historical  	1
 29	islands	Pharos	Real	31.213	29.885	Medium	Pharos Island	Historical  	2
 30	harbors	Pharos Harbor	Real	31.213	29.885	Medium	Alexandria Harbor	Historical  	3
-31	sea-passages	Pharos Waters	Real	31.213	29.885	Medium	Waters off Pharos	Historical	3
+31	sea-passages	Pharos Waters	Real	31.235	29.875	Medium	Waters off Pharos	Historical	3
 32	realms	Sea of Proteus	Myth	31.100	29.700	Mythological	-	Mythological	2
 33	misc_landmarks	Proteus Cave	Myth	31.250	29.800	Mythological	-	Mythological	3
 34	misc_landmarks	Cape Malea	Real	36.456	23.200	High	Cape Malea	Historical	1
@@ -41,16 +41,16 @@ ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer	Disp
 40	realms	Oceanus	Cosmic	13	-4	Cosmic	-	Cosmic	1
 41	islands	Asteris	Real	38.372	20.608	Low	Daskalio/Asteris candidate	Historical	3
 42	harbors	Asteris Harbors	Real	38.374	20.611	Low	Asteris candidate harbor	Historical	3
-43	sea-passages	Strait of Ithaca and Samos	Real	38.368	20.618	Medium	Ithaca-Same Strait	Historical	3
+43	sea-passages	Strait of Ithaca and Samos	Real	38.372	20.625	Medium	Ithaca-Same Strait	Historical	3
 44	misc_landmarks	Atlas Pillars	Cosmic	36.450	-5.660	Cosmic	Strait of Gibraltar	Cosmic	2
 45	islands	Scheria	Myth	35.170	17.020	Mythological	-	Mythological	1
-46	cities	Phaeacian City	Myth	35.2	17	Mythological	-	Mythological	2
-47	coastlines	Scherian Coast	Myth	35	16.7	Mythological	-	Mythological	3
-48	coastlines	Scherian River Mouth	Myth	35	16.8	Mythological	-	Mythological	3
-49	harbors	Phaeacian Harbor	Myth	35.2	17.2	Mythological	-	Mythological	3
-50	misc_landmarks	Athena Grove	Myth	35.3	17	Mythological	-	Mythological	3
-51	misc_landmarks	Palace of Alcinous	Myth	35.4	17	Mythological	-	Mythological	3
-52	cities	Land of the Phaeacians	Myth	35	17	Mythological	-	Mythological	2
+46	cities	Phaeacian City	Myth	35.220	17.020	Mythological	-	Mythological	2
+47	coastlines	Scherian Coast	Myth	35.390	16.670	Mythological	-	Mythological	3
+48	coastlines	Scherian River Mouth	Myth	35.250	16.770	Mythological	-	Mythological	3
+49	harbors	Phaeacian Harbor	Myth	35.180	17.160	Mythological	-	Mythological	3
+50	misc_landmarks	Athena Grove	Myth	35.350	16.950	Mythological	-	Mythological	3
+51	misc_landmarks	Palace of Alcinous	Myth	35.420	17.050	Mythological	-	Mythological	3
+52	cities	Land of the Phaeacians	Myth	34.980	17.060	Mythological	-	Mythological	2
 53	realms	Ethiopia	Real	27.800	32.200	Low	Homeric Ethiopia (Upper Nile / Africa)	Historical	2
 54	misc_landmarks	Olympus	Real	40.085	22.358	Cosmic	-	Cosmic	1
 55	sea-passages	Ogygia-to-Scheria Route	Myth			Mythological	-	Mythological	3
@@ -59,16 +59,16 @@ ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer	Disp
 58	cities	Ismarus	Real	40.887	25.516	Medium	Maroneia Region	Historical	1
 59	cities	Land of the Lotus-Eaters	Myth	41.200	3.860	Mythological	-	Mythological	1
 60	cities	Land of the Cyclopes	Myth	38.180	-2.530	Mythological	-	Mythological	1
-61	islands	Goat Island	Myth	38.5	-1.5	Mythological	-	Mythological	2
-62	harbors	Goat Island Harbor	Myth	38.6	-1.5	Mythological	-	Mythological	3
-63	misc_landmarks	Cyclops Cave	Myth	38.2	-1.8	Mythological	-	Mythological	3
-64	islands	Aeolia	Myth	38.5	14.9	Mythological	Aeolian Islands	Mythological	1
-65	cities	Home of Aeolus	Myth	38.5	14.9	Mythological	Aeolian Islands	Mythological	2
-66	cities	Telepylus	Myth	36.210	0.050	Mythological	-	Mythological	1
-67	harbors	Laestrygonian Harbor	Myth	36.2	0.1	Mythological	-	Mythological	3
-68	cities	Land of the Laestrygonians	Myth	36.4	0.2	Mythological	-	Mythological	2
-69	islands	Aeaea	Myth	32	10	Mythological	-	Mythological	1
-70	misc_landmarks	House of Circe	Myth	32	10	Mythological	-	Mythological	2
+61	islands	Goat Island	Myth	38.560	-1.490	Mythological	-	Mythological	2
+62	harbors	Goat Island Harbor	Myth	38.500	-1.530	Mythological	-	Mythological	3
+63	misc_landmarks	Cyclops Cave	Myth	38.080	-2.340	Mythological	-	Mythological	3
+64	islands	Aeolia	Myth	38.495	14.910	Mythological	Aeolian Islands	Mythological	1
+65	cities	Home of Aeolus	Myth	38.495	14.910	Mythological	Aeolian Islands	Mythological	2
+66	cities	Telepylus	Myth	36.200	0.060	Mythological	-	Mythological	1
+67	harbors	Laestrygonian Harbor	Myth	35.940	0.180	Mythological	-	Mythological	3
+68	cities	Land of the Laestrygonians	Myth	36.380	0.120	Mythological	-	Mythological	2
+69	islands	Aeaea	Myth	32.160	10.020	Mythological	-	Mythological	1
+70	misc_landmarks	House of Circe	Myth	32.220	9.960	Mythological	-	Mythological	2
 71	realms	Cimmeria	Cosmic	9.080	-1.120	Cosmic	-	Cosmic	1
 72	coastlines	Shore of Oceanus	Cosmic	12	-2	Cosmic	-	Cosmic	2
 73	realms	Hades	Cosmic	-2.470	44.100	Cosmic	-	Cosmic	1
@@ -76,12 +76,12 @@ ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer	Disp
 75	misc_landmarks	Underworld Trench	Cosmic	10	0	Cosmic	-	Cosmic	2
 76	misc_landmarks	House of Hades	Cosmic	-4	48	Cosmic	-	Cosmic	1
 77	misc_landmarks	Island of the Sirens	Myth	30	6	Mythological	-	Mythological	1
-78	sea-passages	Passage of Scylla and Charybdis	Myth	29	8	Mythological	Strait of Messina	Mythological	2
-79	misc_landmarks	Scylla	Myth	29.2	8	Mythological	Scilla (Strait of Messina)	Mythological	1
-80	misc_landmarks	Charybdis	Myth	28.8	8.2	Mythological	Capo Peloro (Strait of Messina)	Mythological	1
+78	sea-passages	Passage of Scylla and Charybdis	Myth	29.160	7.920	Mythological	Strait of Messina	Mythological	2
+79	misc_landmarks	Scylla	Myth	29.320	7.980	Mythological	Scilla (Strait of Messina)	Mythological	1
+80	misc_landmarks	Charybdis	Myth	28.880	8.120	Mythological	Capo Peloro (Strait of Messina)	Mythological	1
 81	islands	Thrinacia	Myth	29.100	13.090	Mythological	-	Mythological	1
-82	harbors	Thrinacian Harbor	Myth	29.2	13	Mythological	-	Mythological	3
-83	misc_landmarks	Helios Pastures	Myth	29.4	13	Mythological	-	Mythological	2
+82	harbors	Thrinacian Harbor	Myth	29.270	12.630	Mythological	-	Mythological	3
+83	misc_landmarks	Helios Pastures	Myth	29.220	13.180	Mythological	-	Mythological	2
 84	harbors	Phorcys Harbor	Real	38.367	20.717	Medium	Phorcys Harbor (traditional)	Historical	3
 85	misc_landmarks	Cave of the Naiads	Real	38.367	20.718	Low	Traditional Identification	Historical	3
 86	misc_landmarks	Olive Tree of Athena	Real	38.368	20.719	Low	Traditional Identification	Historical	3
@@ -105,7 +105,7 @@ ID	Kind	Label	World	Latitude	Longitude	Confidence	ModernEquivalent	MapLayer	Disp
 104	misc_landmarks	Gates of the Sun	Cosmic	20	34	Cosmic	-	Cosmic	2
 105	misc_landmarks	Gates of Dreams	Cosmic	17	32	Cosmic	-	Cosmic	2
 106	misc_landmarks	Store Room of Odysseus' House	Real	38.367	20.717	Low	Symbolic Ithaca Location	Historical	3
-107	islands	Aeolia (Second Visit)	Myth	38.5	14.9	Mythological	Aeolian Islands	Mythological	2
-108	cities	Home of Aeolus (Second Visit)	Myth	38.5	14.9	Mythological	Aeolian Islands	Mythological	2
-109	islands	Aeaea (Return)	Myth	32	10	Mythological	-	Mythological	2
+107	islands	Aeolia (Second Visit)	Myth	38.495	14.910	Mythological	Aeolian Islands	Mythological	2
+108	cities	Home of Aeolus (Second Visit)	Myth	38.495	14.910	Mythological	Aeolian Islands	Mythological	2
+109	islands	Aeaea (Return)	Myth	32.160	10.020	Mythological	-	Mythological	2
 110	misc_landmarks	Mount Atlas	Cosmic	33.130	-6.390	Cosmic	-	Cosmic	2

@@ -106,7 +106,8 @@
             }
           }
           var activeEv = evs[st.activeStep] || evs[0];
-          if (activeEv && activeEv.locationIds) {
+          var activeEvMatchesChar = activeEv && (!activeEv.character || st.activeCharacters.indexOf(activeEv.character) >= 0);
+          if (activeEv && activeEvMatchesChar && activeEv.locationIds) {
             for (j = 0; j < activeEv.locationIds.length; j++) {
               beaconIds[activeEv.locationIds[j]] = true;
               activeSet[activeEv.locationIds[j]] = true;
@@ -133,7 +134,8 @@
             }
           }
           var pActiveEv = pEvs[st.activeStep] || pEvs[0];
-          if (pActiveEv && pActiveEv.locationIds) {
+          var pEvMatchesChar = pActiveEv && (!pActiveEv.character || st.activeCharacters.indexOf(pActiveEv.character) >= 0);
+          if (pActiveEv && pEvMatchesChar && pActiveEv.locationIds) {
             for (j = 0; j < pActiveEv.locationIds.length; j++) {
               beaconIds[pActiveEv.locationIds[j]] = true;
               activeSet[pActiveEv.locationIds[j]] = true;
@@ -305,8 +307,14 @@
       return pb.displayLevel - pa.displayLevel;
     });
 
+    this._labelQueue = [];
+    this._markerCircles = [];
     for (i = 0; i < visibleFeatures.length; i++) {
       this._renderSingleMarker(visibleFeatures[i], screenPositions[visibleFeatures[i].properties.id], st, tSets);
+    }
+
+    if (st.layerVisibility.labels && this._labelQueue.length > 0) {
+      this._renderLabelsWithoutOverlap(this._labelQueue, this._markerCircles);
     }
   };
 
@@ -339,14 +347,9 @@
     var baseRadius = props.displayLevel === 1 ? 9.5 : (props.displayLevel === 2 ? 7.4 : 6.6);
     if (props.narrativeRole === "hub") baseRadius = 11.2;
 
-    // Native hover tooltip for every pin (includes modern equivalent & primary Odyssey citation)
-    var titleEl = document.createElementNS(SVG_NS, "title");
+    // Accessible label on pin (visual hover preview handled by #map-hover-card so native tooltip doesn't overlap)
     var modSuffix = (props.epistemic && props.epistemic.modernEquivalent) ? (" (" + props.epistemic.modernEquivalent + ")") : "";
-    var firstCite = (props.visits && props.visits.length > 0 && props.visits[0].citationKeys && props.visits[0].citationKeys[0])
-      ? (" • Od. " + props.visits[0].citationKeys[0])
-      : "";
-    titleEl.textContent = props.label + modSuffix + " — " + props.world + " World" + firstCite;
-    g.appendChild(titleEl);
+    g.setAttribute("aria-label", props.label + modSuffix + " — " + props.world + " World");
 
     // 1. Narrator Frame Anchor Pulse Ring (Scheria in Books 9-12, Sparta in Book 4)
     if (isNarratorFrame && st.layerVisibility.timelineEvents) {
@@ -391,7 +394,7 @@
       outerRing.setAttribute("fill", "none");
       var secColor = props.secondaryWorld === "Cosmic" ? "#a855f7"
                    : props.narrativeRole === "liminal" ? "#2563eb"
-                   : props.narrativeRole === "boundary" ? "#dc2626"
+                   : props.narrativeRole === "boundary" ? "#2dd4bf"
                    : "#f59e0b";
       outerRing.setAttribute("stroke", secColor);
       outerRing.setAttribute("stroke-width", "2");
@@ -465,10 +468,47 @@
       g.appendChild(badgeG);
     }
 
-    // Click Handler: Select Location & Toggle Spiderfy if Cluster Head
+    // Hover Preview Card + Click Handler: Select Location & Toggle Spiderfy if Cluster Head
     var self = this;
+    function escAttr(s) {
+      if (!s) return "";
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    g.addEventListener("mouseenter", function (e) {
+      if (!window.OdysseyAtlas.showMapHoverCard) return;
+      var artList = (window.OdysseyAtlas.ArtCatalog && window.OdysseyAtlas.ArtCatalog.getArtForLocation)
+        ? window.OdysseyAtlas.ArtCatalog.getArtForLocation(props)
+        : [];
+      var thumbHtml = "";
+      if (artList.length > 0) {
+        var artPos = artList[0].position || "50% 50%";
+        thumbHtml = '<div class="hover-pin-thumb"><img src="' + escAttr(artList[0].src) + '" alt="" style="object-position:' + escAttr(artPos) + ';" /></div>';
+      }
+      var books = (props.booksAppearing || []).slice(0, 6);
+      var booksStr = books.length ? ("Books " + books.join(", ") + (props.booksAppearing.length > 6 ? "…" : "")) : "";
+      var summary = props.summary || "";
+      var html = [
+        '<div class="hover-card-pin' + (thumbHtml ? ' has-thumb' : '') + '">',
+        thumbHtml,
+        '  <div class="hover-pin-body">',
+        '    <div class="hover-card-top">',
+        '      <span class="world-pill pill-' + escAttr(props.world) + '">' + escAttr(props.world) + '</span>',
+        booksStr ? ('      <span class="hover-card-meta">' + escAttr(booksStr) + '</span>') : '',
+        '    </div>',
+        '    <div class="hover-card-title">' + escAttr(props.label) + '</div>',
+        summary ? ('    <div class="hover-card-desc">' + escAttr(summary) + '</div>') : '',
+        '    <div class="hover-card-hint">Click to inspect' + (subIds.length > 0 ? (' • +' + subIds.length + ' landmarks') : '') + '</div>',
+        '  </div>',
+        '</div>'
+      ].join("");
+      window.OdysseyAtlas.showMapHoverCard(html, e.clientX, e.clientY);
+    });
+    g.addEventListener("mouseleave", function () {
+      if (window.OdysseyAtlas.hideMapHoverCard) window.OdysseyAtlas.hideMapHoverCard();
+    });
     g.addEventListener("click", function (e) {
       e.stopPropagation();
+      if (window.OdysseyAtlas.hideMapHoverCard) window.OdysseyAtlas.hideMapHoverCard();
       if (self.map._dragMoved) return;
       var nextSpider = st.spiderfiedClusterId;
       if (subIds.length > 0 && st.zoom < 8.5) {
@@ -483,19 +523,146 @@
     });
 
     this.markerPane.appendChild(g);
+    if (!isDimmed) {
+      this._markerCircles.push({ x: pos.x, y: pos.y, r: baseRadius + 2, id: id });
+    }
 
-    // 8. Clean Single-Line Location Label in labelPane (citations moved to hover tooltip & Detail Drawer)
+    // 8. Queue Location Label for priority-ordered collision-free placement
     if (st.layerVisibility.labels && !isDimmed) {
+      this._labelQueue.push({
+        id: id,
+        label: props.label,
+        world: props.world,
+        displayLevel: props.displayLevel,
+        isSelected: isSelected,
+        isSpiderSpoke: !!pos.isSpiderSpoke,
+        x: pos.x,
+        y: pos.y,
+        r: baseRadius
+      });
+    }
+  };
+
+  function boxesOverlap(a, b) {
+    return !(a.x2 <= b.x1 || a.x1 >= b.x2 || a.y2 <= b.y1 || a.y1 >= b.y2);
+  }
+
+  LocationLayers.prototype._renderLabelsWithoutOverlap = function (queue, markerCircles) {
+    // Priority order: Selected -> Real World (Level 1..3) -> Myth/Cosmic (Level 1..3)
+    queue.sort(function (a, b) {
+      if (a.isSelected !== b.isSelected) return a.isSelected ? -1 : 1;
+      var aReal = (a.world === "Real") ? 0 : 1;
+      var bReal = (b.world === "Real") ? 0 : 1;
+      if (aReal !== bReal) return aReal - bReal;
+      if (a.displayLevel !== b.displayLevel) return a.displayLevel - b.displayLevel;
+      return a.y - b.y;
+    });
+
+    var placedBoxes = [];
+
+    for (var i = 0; i < queue.length; i++) {
+      var item = queue[i];
+      var isReal = (item.world === "Real");
+      var charW = isReal ? 6.9 : (item.displayLevel === 1 ? 6.9 : 6.1);
+      var w = Math.max(26, item.label.length * charW + 8);
+      var h = 14;
+      var r = item.r;
+
+      // 8 clean cardinal/diagonal anchor candidates around the pin, plus nudged fallbacks
+      var candidates = [
+        { dx:  r + 5, dy:  4,      anchor: "start"  },
+        { dx:  r + 4, dy: -r - 3,  anchor: "start"  },
+        { dx:  r + 4, dy:  r + 11, anchor: "start"  },
+        { dx: -r - 5, dy:  4,      anchor: "end"    },
+        { dx:  0,     dy: -r - 5,  anchor: "middle" },
+        { dx:  0,     dy:  r + 13, anchor: "middle" },
+        { dx: -r - 4, dy: -r - 3,  anchor: "end"    },
+        { dx: -r - 4, dy:  r + 11, anchor: "end"    }
+      ];
+      if (isReal || item.isSelected || item.isSpiderSpoke) {
+        candidates.push(
+          { dx:  r + 10, dy: -r - 12, anchor: "start"  },
+          { dx:  r + 10, dy:  r + 21, anchor: "start"  },
+          { dx: -r - 10, dy: -r - 12, anchor: "end"    },
+          { dx: -r - 10, dy:  r + 21, anchor: "end"    },
+          { dx:  0,      dy: -r - 18, anchor: "middle" },
+          { dx:  0,      dy:  r + 25, anchor: "middle" }
+        );
+      }
+
+      var chosen = null;
+      var chosenBox = null;
+
+      for (var c = 0; c < candidates.length; c++) {
+        var cand = candidates[c];
+        var tx = item.x + cand.dx;
+        var ty = item.y + cand.dy;
+        var x1 = cand.anchor === "start" ? tx : (cand.anchor === "end" ? tx - w : tx - w * 0.5);
+        var box = { x1: x1 - 2, y1: ty - h + 1, x2: x1 + w + 2, y2: ty + 3 };
+
+        var hitsLabel = false;
+        for (var p = 0; p < placedBoxes.length; p++) {
+          if (boxesOverlap(box, placedBoxes[p])) {
+            hitsLabel = true;
+            break;
+          }
+        }
+        if (hitsLabel) continue;
+
+        // Avoid sitting directly on top of another marker's pin circle
+        var hitsOtherPin = false;
+        for (var m = 0; m < markerCircles.length; m++) {
+          var mc = markerCircles[m];
+          if (mc.id === item.id) continue;
+          var pinBox = { x1: mc.x - mc.r, y1: mc.y - mc.r, x2: mc.x + mc.r, y2: mc.y + mc.r };
+          if (boxesOverlap(box, pinBox)) {
+            hitsOtherPin = true;
+            break;
+          }
+        }
+        if (!hitsOtherPin) {
+          chosen = cand;
+          chosenBox = box;
+          break;
+        }
+      }
+
+      // Second pass for Real / Selected / Spiderfied spoke labels: accept any candidate that avoids other labels
+      if (!chosen && (isReal || item.isSelected || item.isSpiderSpoke)) {
+        for (var c2 = 0; c2 < candidates.length; c2++) {
+          var cand2 = candidates[c2];
+          var tx2 = item.x + cand2.dx;
+          var ty2 = item.y + cand2.dy;
+          var x12 = cand2.anchor === "start" ? tx2 : (cand2.anchor === "end" ? tx2 - w : tx2 - w * 0.5);
+          var box2 = { x1: x12 - 2, y1: ty2 - h + 1, x2: x12 + w + 2, y2: ty2 + 3 };
+          var hits2 = false;
+          for (var p2 = 0; p2 < placedBoxes.length; p2++) {
+            if (boxesOverlap(box2, placedBoxes[p2])) { hits2 = true; break; }
+          }
+          if (!hits2) {
+            chosen = cand2;
+            chosenBox = box2;
+            break;
+          }
+        }
+      }
+
+      if (!chosen) continue;
+
+      placedBoxes.push(chosenBox);
+
       var lblGroup = document.createElementNS(SVG_NS, "g");
-      lblGroup.setAttribute("transform", "translate(" + pos.x.toFixed(1) + "," + pos.y.toFixed(1) + ")");
+      lblGroup.setAttribute("transform", "translate(" + item.x.toFixed(1) + "," + item.y.toFixed(1) + ")");
 
       var txt = document.createElementNS(SVG_NS, "text");
-      txt.setAttribute("x", String(baseRadius + 5));
-      txt.setAttribute("y", "3.5");
-      var lblCls = "marker-label label-level-" + props.displayLevel;
-      if (props.world === "Cosmic") lblCls += " label-cosmic";
+      txt.setAttribute("x", String(chosen.dx));
+      txt.setAttribute("y", String(chosen.dy));
+      txt.setAttribute("text-anchor", chosen.anchor);
+      var lblCls = "marker-label label-level-" + item.displayLevel;
+      if (isReal) lblCls += " label-real";
+      if (item.world === "Cosmic") lblCls += " label-cosmic";
       txt.setAttribute("class", lblCls);
-      txt.textContent = props.label;
+      txt.textContent = item.label;
       lblGroup.appendChild(txt);
 
       this.labelPane.appendChild(lblGroup);

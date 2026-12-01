@@ -59,36 +59,63 @@
     this._ghostEls = [];
     this._macroTextEls = [];
 
-    // Exact 3:2 Atlas Frame Bounds matching scripts/generate_relief_basemap.ps1
-    // Lon -28..53 -> x = -280..530 (w = 810), Lat -9..45 -> y = -450..90 (h = 540)
-    var FX = -280, FY = -450, FW = 810, FH = 540;
+    // Expanded Real & Mythological Atlas Frame Bounds (Lon -4.5..37.5, Lat 16.5..43.5)
+    // Gives Real World ~45%+ of the frame width, keeps Myth World cohesive on the left,
+    // and frames Cosmic World generously in the bottom-right corner
+    var FX = -45, FY = -435, FW = 420, FH = 270;
+    var inset = window.OdysseyAtlas.COSMIC_INSET || {
+      dstLonMin: 14.0, dstLonMax: 37.0, dstLatMin: 16.75, dstLatMax: 26.75
+    };
+    var IX = inset.dstLonMin * 10.0;
+    var IY = -inset.dstLatMax * 10.0;
+    var IW = (inset.dstLonMax - inset.dstLonMin) * 10.0;
+    var IH = (inset.dstLatMax - inset.dstLatMin) * 10.0;
 
-    // Local clipPath so all basemap art is cleanly bounded inside the defined atlas frame
+    var mythIslands = window.OdysseyAtlas.MYTH_ISLANDS || [];
+
+    var mythClipDefs = mythIslands.map(function (isl) {
+      var cx = (isl.x0 * 10.0).toFixed(2);
+      var cy = (-isl.y1 * 10.0).toFixed(2);
+      var cw = ((isl.x1 - isl.x0) * 10.0).toFixed(2);
+      var ch = ((isl.y1 - isl.y0) * 10.0).toFixed(2);
+      return '<clipPath id="mythClip-' + isl.id + '"><rect x="' + cx + '" y="' + cy + '" width="' + cw + '" height="' + ch + '" /></clipPath>';
+    }).join("");
+
+    // Local clipPaths & Cosmic inset Aegean-teal ocean gradient (harmonized with main atlas sea)
     var localDefs = document.createElementNS(SVG_NS, "defs");
-    localDefs.innerHTML = '<clipPath id="atlasFrameClip"><rect x="' + FX + '" y="' + FY + '" width="' + FW + '" height="' + FH + '" /></clipPath>';
+    localDefs.innerHTML = [
+      '<clipPath id="atlasFrameClip"><rect x="' + FX + '" y="' + FY + '" width="' + FW + '" height="' + FH + '" /></clipPath>',
+      '<clipPath id="cosmicInsetClip"><rect x="' + IX.toFixed(2) + '" y="' + IY.toFixed(2) + '" width="' + IW.toFixed(2) + '" height="' + IH.toFixed(2) + '" /></clipPath>',
+      mythClipDefs,
+      '<linearGradient id="cosmicInsetAbyssGrad" x1="0%" y1="0%" x2="0%" y2="100%">',
+      '  <stop offset="0%" stop-color="#113744" />',
+      '  <stop offset="52%" stop-color="#0d2b37" />',
+      '  <stop offset="100%" stop-color="#091e28" />',
+      '</linearGradient>'
+    ].join("");
     this.basemapPane.appendChild(localDefs);
 
     var clippedRoot = document.createElementNS(SVG_NS, "g");
     clippedRoot.setAttribute("clip-path", "url(#atlasFrameClip)");
     this.basemapPane.appendChild(clippedRoot);
 
-    // 1. High-Resolution Painted Deep-Teal Ocean & Twilight Abyss Backdrop
+    // 1. High-Resolution Painted Deep-Teal Ocean Backdrop (placed at full plate coords, clipped to expanded Real+Myth frame)
     var oceanImg = document.createElementNS(SVG_NS, "image");
     oceanImg.setAttribute("href", "assets/basemap/ocean-backdrop.png");
-    oceanImg.setAttribute("x", String(FX));
-    oceanImg.setAttribute("y", String(FY));
-    oceanImg.setAttribute("width", String(FW));
-    oceanImg.setAttribute("height", String(FH));
+    oceanImg.setAttribute("x", "-280");
+    oceanImg.setAttribute("y", "-450");
+    oceanImg.setAttribute("width", "810");
+    oceanImg.setAttribute("height", "540");
     oceanImg.setAttribute("preserveAspectRatio", "none");
     oceanImg.setAttribute("class", "basemap-relief-image");
     clippedRoot.appendChild(oceanImg);
 
-    // 2. Subtle Antique Graticule Grid Lines
+    // 2. Subtle Antique Graticule Grid Lines (Main Real + Mythological Frame)
     var gratGroup = document.createElementNS(SVG_NS, "g");
     var lon, lat, p1, p2, line;
-    for (lon = -20; lon <= 50; lon += 10) {
-      p1 = this.map.lonLatToSvg(lon, -9);
-      p2 = this.map.lonLatToSvg(lon, 45);
+    for (lon = 0; lon <= 35; lon += 5) {
+      p1 = this.map.lonLatToSvg(lon, 16.5);
+      p2 = this.map.lonLatToSvg(lon, 43.5);
       line = document.createElementNS(SVG_NS, "line");
       line.setAttribute("x1", p1.x);
       line.setAttribute("y1", p1.y);
@@ -97,9 +124,9 @@
       line.setAttribute("class", "graticule-line");
       gratGroup.appendChild(line);
     }
-    for (lat = 0; lat <= 40; lat += 10) {
-      p1 = this.map.lonLatToSvg(-28, lat);
-      p2 = this.map.lonLatToSvg(53, lat);
+    for (lat = 20; lat <= 40; lat += 5) {
+      p1 = this.map.lonLatToSvg(-4.5, lat);
+      p2 = this.map.lonLatToSvg(37.5, lat);
       line = document.createElementNS(SVG_NS, "line");
       line.setAttribute("x1", p1.x);
       line.setAttribute("y1", p1.y);
@@ -110,20 +137,12 @@
     }
     clippedRoot.appendChild(gratGroup);
 
-    // 3. River Oceanus Layer + Tightly-Framed Ultra-High-Res Shaded-Relief Plates
-    // Each plate is positioned at its exact geographic lon*10 / -lat*10 SVG bounding box
-    var oceanusGroup = document.createElementNS(SVG_NS, "g");
-    clippedRoot.appendChild(oceanusGroup);
-
+    // 3. Tightly-Framed Ultra-High-Res Shaded-Relief Plates for Real World
     var reliefPlates = [
-      // Real World Eastern Med -> All the way to Right Border 53E (Lon 18..53, Lat 24..45 — 140 px/deg REAL z=8 SRTM DEM!)
-      { href: "assets/basemap/relief-real.png",     world: "Real",         x: 180,  y: -450, w: 350, h: 210 },
-      // Ultra-High-Res Ithaca & Ionian Detail Inset (Lon 20.0..21.4, Lat 37.7..39.1 — 1142 px/deg REAL z=10 SRTM!)
-      { href: "assets/basemap/relief-ithaca.png",   world: "Real",         x: 200,  y: -391, w: 14,  h: 14  },
-      // Mythological World Ultra-High-Res (Lon -12..20, Lat 23..43 — 140 px/deg)
-      { href: "assets/basemap/relief-myth.png",     world: "Mythological", x: -120, y: -430, w: 320, h: 200 },
-      // Cosmic World Ultra-High-Res (Lon -28..53, Lat -9..22 — 60 px/deg)
-      { href: "assets/basemap/relief-cosmic.png",   world: "Cosmic",       x: -280, y: -220, w: 810, h: 310 }
+      // Real World Eastern Med (Lon 18..53, Lat 24..45 — 140 px/deg REAL z=8 SRTM DEM!)
+      { href: "assets/basemap/relief-real.png",   world: "Real", x: 180, y: -450, w: 350, h: 210 },
+      // Ultra-High-Res Ithaca & Ionian Detail Inset (Lon 20.0..21.4, Lat 37.7..39.1 — 1142 px/deg REAL z=12 SRTM!)
+      { href: "assets/basemap/relief-ithaca.png", world: "Real", x: 200, y: -391, w: 14,  h: 14  }
     ];
     for (var rp = 0; rp < reliefPlates.length; rp++) {
       var plate = reliefPlates[rp];
@@ -139,7 +158,112 @@
       this._featureEls.push({ el: img, props: { world: plate.world, featureType: "relief-plate" } });
     }
 
-    // 4. Crisp High-Zoom Vector Shoreline Accents (keeps Ithaca & coasts razor-sharp at zoom 12..20)
+    // 3a. Mythological World Relief Plate with per-island spread & balanced scaling
+    var mythReliefGroup = document.createElementNS(SVG_NS, "g");
+    mythReliefGroup.setAttribute("class", "basemap-relief-image");
+    for (var mi = 0; mi < mythIslands.length; mi++) {
+      var isl = mythIslands[mi];
+      var pivX = isl.px * 10.0;
+      var pivY = -isl.py * 10.0;
+      var dstX = isl.destLon * 10.0;
+      var dstY = -isl.destLat * 10.0;
+      var islG = document.createElementNS(SVG_NS, "g");
+      islG.setAttribute(
+        "transform",
+        "translate(" + dstX.toFixed(2) + "," + dstY.toFixed(2) + ") scale(" + isl.s + ") translate(" + (-pivX).toFixed(2) + "," + (-pivY).toFixed(2) + ")"
+      );
+      var islImg = document.createElementNS(SVG_NS, "image");
+      islImg.setAttribute("href", "assets/basemap/relief-myth.png");
+      islImg.setAttribute("x", "-120");
+      islImg.setAttribute("y", "-430");
+      islImg.setAttribute("width", "320");
+      islImg.setAttribute("height", "200");
+      islImg.setAttribute("preserveAspectRatio", "none");
+      islImg.setAttribute("clip-path", "url(#mythClip-" + isl.id + ")");
+      islG.appendChild(islImg);
+      mythReliefGroup.appendChild(islG);
+    }
+    clippedRoot.appendChild(mythReliefGroup);
+    this._featureEls.push({ el: mythReliefGroup, props: { world: "Mythological", featureType: "relief-plate" } });
+
+    // 3b. Dynamic High-Zoom HD DEM Relief Tile Container (visibility owned exclusively by HighZoomReliefLayer)
+    this.hdReliefGroup = document.createElementNS(SVG_NS, "g");
+    this.hdReliefGroup.setAttribute("class", "pane-hd-relief");
+    this.hdReliefGroup.style.display = "none";
+    clippedRoot.appendChild(this.hdReliefGroup);
+
+    // 3c. Framed Cosmic World & Underworld Inset Box (Bottom-Right Corner beneath Egypt/Libya)
+    var cosmicInsetGroup = document.createElementNS(SVG_NS, "g");
+    cosmicInsetGroup.setAttribute("class", "cosmic-inset-container");
+    clippedRoot.appendChild(cosmicInsetGroup);
+    this._featureEls.push({ el: cosmicInsetGroup, props: { world: "Cosmic", featureType: "cosmic-inset-box" } });
+
+    // Drop shadow backing behind inset box
+    var insetShadow = document.createElementNS(SVG_NS, "rect");
+    insetShadow.setAttribute("x", (IX - 2.0).toFixed(2));
+    insetShadow.setAttribute("y", (IY - 2.0).toFixed(2));
+    insetShadow.setAttribute("width", (IW + 5.5).toFixed(2));
+    insetShadow.setAttribute("height", (IH + 5.5).toFixed(2));
+    insetShadow.setAttribute("rx", "2");
+    insetShadow.setAttribute("class", "cosmic-inset-shadow");
+    cosmicInsetGroup.appendChild(insetShadow);
+
+    // Clipped interior of the Cosmic Inset Box
+    var cosmicInsetInterior = document.createElementNS(SVG_NS, "g");
+    cosmicInsetInterior.setAttribute("clip-path", "url(#cosmicInsetClip)");
+    cosmicInsetGroup.appendChild(cosmicInsetInterior);
+
+    var insetBg = document.createElementNS(SVG_NS, "rect");
+    insetBg.setAttribute("x", IX.toFixed(2));
+    insetBg.setAttribute("y", IY.toFixed(2));
+    insetBg.setAttribute("width", IW.toFixed(2));
+    insetBg.setAttribute("height", IH.toFixed(2));
+    insetBg.setAttribute("fill", "url(#cosmicInsetAbyssGrad)");
+    cosmicInsetInterior.appendChild(insetBg);
+
+    // Cosmic Relief Plate scaled cleanly inside the inset box (styled to harmonize with Real & Myth relief)
+    var cosmicImg = document.createElementNS(SVG_NS, "image");
+    cosmicImg.setAttribute("href", "assets/basemap/relief-cosmic.png");
+    cosmicImg.setAttribute("x", IX.toFixed(2));
+    cosmicImg.setAttribute("y", IY.toFixed(2));
+    cosmicImg.setAttribute("width", IW.toFixed(2));
+    cosmicImg.setAttribute("height", IH.toFixed(2));
+    cosmicImg.setAttribute("preserveAspectRatio", "none");
+    cosmicImg.setAttribute("class", "basemap-relief-image cosmic-relief-harmonized");
+    cosmicInsetInterior.appendChild(cosmicImg);
+
+    // River Oceanus container sits inside the Cosmic Inset clip
+    var oceanusGroup = document.createElementNS(SVG_NS, "g");
+    cosmicInsetInterior.appendChild(oceanusGroup);
+
+    // Antique Double-Ruled Cosmic Inset Border Frame + Corner Accents + Cartouche Title
+    var insetOuterFrame = document.createElementNS(SVG_NS, "rect");
+    insetOuterFrame.setAttribute("x", (IX - 1.8).toFixed(2));
+    insetOuterFrame.setAttribute("y", (IY - 1.8).toFixed(2));
+    insetOuterFrame.setAttribute("width", (IW + 3.6).toFixed(2));
+    insetOuterFrame.setAttribute("height", (IH + 3.6).toFixed(2));
+    insetOuterFrame.setAttribute("class", "cosmic-inset-frame-outer");
+    cosmicInsetGroup.appendChild(insetOuterFrame);
+
+    var insetInnerFrame = document.createElementNS(SVG_NS, "rect");
+    insetInnerFrame.setAttribute("x", IX.toFixed(2));
+    insetInnerFrame.setAttribute("y", IY.toFixed(2));
+    insetInnerFrame.setAttribute("width", IW.toFixed(2));
+    insetInnerFrame.setAttribute("height", IH.toFixed(2));
+    insetInnerFrame.setAttribute("class", "cosmic-inset-frame-inner");
+    cosmicInsetGroup.appendChild(insetInnerFrame);
+
+    // Realm Watermark Title inside Cosmic Inset — placed in pin-free lower-left open sea (clear of Oceanus!)
+    var insetTitle = document.createElementNS(SVG_NS, "text");
+    insetTitle.setAttribute("x", (IX + IW * 0.31).toFixed(2));
+    insetTitle.setAttribute("y", (IY + IH - 16.0).toFixed(2));
+    insetTitle.setAttribute("font-size", "9.2");
+    insetTitle.setAttribute("class", "realm-watermark watermark-cosmic");
+    insetTitle.textContent = "COSMIC WORLD";
+    cosmicInsetGroup.appendChild(insetTitle);
+    this._macroTextEls.push({ el: insetTitle, baseSize: 9.2, maxZoom: 9.5 });
+
+    // 4. Vector Accents & Terrain Flourishes
     var realFadedGroup = document.createElementNS(SVG_NS, "g");
     realFadedGroup.setAttribute("mask", "url(#realWorldFadeMask)");
     var islandStrokeGroup = document.createElementNS(SVG_NS, "g");
@@ -182,7 +306,9 @@
 
       var dStr = ringToPathD(geom.coordinates[0], this.map);
       var isFadedRealContinent = (props.featureType === "real-coastline" && (props.id || "").indexOf("ne10m-real-") === 0);
-      var targetGroup = isFadedRealContinent ? realFadedGroup : islandStrokeGroup;
+      var targetGroup = (props.featureType === "cosmic-island")
+        ? cosmicInsetInterior
+        : (isFadedRealContinent ? realFadedGroup : islandStrokeGroup);
 
       var path = document.createElementNS(SVG_NS, "path");
       path.setAttribute("d", dStr);
@@ -212,11 +338,10 @@
     this._renderTerrainFlourishes(terrainGroup);
     this._renderCompassRose(clippedRoot);
 
-    // 6. Realm Watermark Titles — positioned in open, pin-free sea zones (clear of compass rose & markers)
+    // 6. Realm Watermark Titles — positioned in open, pin-free sea zones with generous border margins
     var watermarks = [
-      { text: "HUMAN WORLD",        lon: 29.8,  lat: 33.4, cls: "watermark-human",  world: "Real",         size: 13.5 },
-      { text: "MYTHOLOGICAL WORLD", lon: -8.5,  lat: 23.8, cls: "watermark-wonder", world: "Mythological", size: 13.5 },
-      { text: "COSMOLOGICAL WORLD", lon: -8.5,  lat: 4.5,  cls: "watermark-cosmic", world: "Cosmic",       size: 14.0 }
+      { text: "REAL WORLD",         lon: 28.8,  lat: 33.4, cls: "watermark-human",  world: "Real",         size: 10.0 },
+      { text: "MYTHOLOGICAL WORLD", lon: 9.5,   lat: 41.2, cls: "watermark-wonder", world: "Mythological", size: 9.6 }
     ];
     for (var w = 0; w < watermarks.length; w++) {
       var wm = watermarks[w];
@@ -229,7 +354,7 @@
       txt.textContent = wm.text;
       clippedRoot.appendChild(txt);
       this._featureEls.push({ el: txt, props: { world: wm.world, featureType: "watermark" } });
-      this._macroTextEls.push({ el: txt, baseSize: wm.size, maxZoom: 6.5 });
+      this._macroTextEls.push({ el: txt, baseSize: wm.size, maxZoom: 7.2 });
     }
 
     // 7. Sleek Defined Antique Atlas Frame Border (World-Edge Boundary You Zoom Inside Of)
@@ -237,9 +362,10 @@
   };
 
   BasemapLayer.prototype._renderCompassRose = function (parent) {
-    var pt = this.map.lonLatToSvg(-23.0, 40.0);
+    // Centered cleanly in the bottom-left open sea with balanced margins on all sides
+    var pt = this.map.lonLatToSvg(0.4, 21.4);
     var g = document.createElementNS(SVG_NS, "g");
-    g.setAttribute("transform", "translate(" + pt.x.toFixed(1) + "," + pt.y.toFixed(1) + ") scale(0.84)");
+    g.setAttribute("transform", "translate(" + pt.x.toFixed(1) + "," + pt.y.toFixed(1) + ") scale(0.80)");
     g.setAttribute("class", "atlas-compass-rose");
     g.innerHTML = [
       '<circle cx="0" cy="0" r="24" class="compass-ring-outer" />',
@@ -371,34 +497,21 @@
   };
 
   BasemapLayer.prototype._renderTerrainFlourishes = function (terrainGroup) {
-    var i, pt;
-
-    // A. Charybdis Whirlpool Spiral Flourish at (28.8N, 8.2E)
-    var chPt = this.map.lonLatToSvg(8.18, 28.92);
+    // Charybdis Whirlpool Vortex (smooth dual-arm logarithmic spiral centered in the strait channel)
+    var chRaw = window.OdysseyAtlas.transformMythPoint
+      ? (window.OdysseyAtlas.transformMythPoint(8.16, 28.84) || [8.16, 28.84])
+      : [8.16, 28.84];
+    var chPt = this.map.lonLatToSvg(chRaw[0], chRaw[1]);
     var whirlG = document.createElementNS(SVG_NS, "g");
     whirlG.setAttribute("transform", "translate(" + chPt.x.toFixed(2) + "," + chPt.y.toFixed(2) + ")");
-    whirlG.innerHTML = '<path d="M0,0 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a1.4,1.4 0 1,0 -2.8,0 a0.7,0.7 0 1,0 1.4,0" class="terrain-whirlpool-spiral"/>';
+    whirlG.innerHTML = [
+      '<circle cx="0" cy="0" r="3.4" fill="rgba(6, 24, 38, 0.42)" />',
+      '<path d="M 3.2,0 C 3.2,1.9 1.6,3.1 -0.2,2.9 C -1.9,2.7 -2.8,1.2 -2.4,-0.5 C -2.0,-1.8 -0.6,-2.3 0.6,-1.8 C 1.5,-1.4 1.8,-0.3 1.2,0.5 C 0.7,1.1 -0.2,1.1 -0.6,0.5 C -0.9,0.0 -0.5,-0.6 0.1,-0.5" class="terrain-whirlpool-spiral"/>',
+      '<path d="M -3.2,0 C -3.2,-1.9 -1.6,-3.1 0.2,-2.9 C 1.9,-2.7 2.8,-1.2 2.4,0.5 C 2.0,1.8 0.6,2.3 -0.6,1.8 C -1.5,1.4 -1.8,0.3 -1.2,-0.5" class="terrain-whirlpool-spiral" opacity="0.68"/>',
+      '<circle cx="0" cy="0" r="0.6" fill="#061420" />'
+    ].join("");
     terrainGroup.appendChild(whirlG);
     this._featureEls.push({ el: whirlG, props: { world: "Mythological", featureType: "terrain" } });
-
-    // D. Decorative Sea-Wave Scrolls across Open Seas
-    var waves = [
-      { lon: 3.5,  lat: 33.5, world: "Mythological" },
-      { lon: 6.5,  lat: 37.5, world: "Mythological" },
-      { lon: 13.0, lat: 34.0, world: "Mythological" },
-      { lon: 18.8, lat: 36.2, world: "Real" },
-      { lon: 28.5, lat: 33.5, world: "Real" }
-    ];
-    for (i = 0; i < waves.length; i++) {
-      var wv = waves[i];
-      pt = this.map.lonLatToSvg(wv.lon, wv.lat);
-      var wPath = document.createElementNS(SVG_NS, "path");
-      wPath.setAttribute("transform", "translate(" + pt.x.toFixed(2) + "," + pt.y.toFixed(2) + ")");
-      wPath.setAttribute("d", "M-6,0 Q-3,-1.8 0,0 T6,0 M-4,1.8 Q-1,0.4 2,1.8 T7,1.8");
-      wPath.setAttribute("class", "terrain-sea-wave");
-      terrainGroup.appendChild(wPath);
-      this._featureEls.push({ el: wPath, props: { world: wv.world, featureType: "terrain" } });
-    }
   };
 
   BasemapLayer.prototype._renderThresholds = function () {
@@ -413,16 +526,19 @@
     maleaArc.setAttribute("class", "threshold-malea-arc");
     this.thresholdPane.appendChild(maleaArc);
 
-    var maleaLblPt = this.map.lonLatToSvg(22.3, 35.6);
+    var maleaLblPt = this.map.lonLatToSvg(21.55, 34.95);
     var maleaLbl = document.createElementNS(SVG_NS, "text");
     maleaLbl.setAttribute("x", maleaLblPt.x);
     maleaLbl.setAttribute("y", maleaLblPt.y);
     maleaLbl.setAttribute("class", "threshold-label");
-    maleaLbl.textContent = "THRESHOLD OF MALEA";
+    maleaLbl.textContent = "MALEA THRESHOLD";
     this.thresholdPane.appendChild(maleaLbl);
 
-    // 2. Scheria Liminal Bridge Halo (35.1N, 17.0E)
-    var schPt = this.map.lonLatToSvg(17.0, 35.15);
+    // 2. Scheria Liminal Bridge Halo (follows Scheria transform)
+    var schRaw = window.OdysseyAtlas.transformMythPoint
+      ? (window.OdysseyAtlas.transformMythPoint(17.0, 35.15) || [17.0, 35.15])
+      : [17.0, 35.15];
+    var schPt = this.map.lonLatToSvg(schRaw[0], schRaw[1]);
     var schHalo = document.createElementNS(SVG_NS, "circle");
     schHalo.setAttribute("cx", schPt.x);
     schHalo.setAttribute("cy", schPt.y);
@@ -433,13 +549,16 @@
 
     var schLbl = document.createElementNS(SVG_NS, "text");
     schLbl.setAttribute("x", schPt.x);
-    schLbl.setAttribute("y", schPt.y + 17);
+    schLbl.setAttribute("y", schPt.y + 15.5);
     schLbl.setAttribute("class", "threshold-label");
-    schLbl.textContent = "LIMINAL BRIDGE (SCHERIA)";
+    schLbl.textContent = "LIMINAL BRIDGE";
     this.thresholdPane.appendChild(schLbl);
 
-    // 3. Aeaea Crossroads Compass Rose Halo (32.0N, 10.0E)
-    var aeaPt = this.map.lonLatToSvg(10.0, 32.0);
+    // 3. Aeaea Crossroads Compass Rose Halo (follows Aeaea transform)
+    var aeaRaw = window.OdysseyAtlas.transformMythPoint
+      ? (window.OdysseyAtlas.transformMythPoint(10.0, 32.0) || [10.0, 32.0])
+      : [10.0, 32.0];
+    var aeaPt = this.map.lonLatToSvg(aeaRaw[0], aeaRaw[1]);
     var aeaHalo = document.createElementNS(SVG_NS, "circle");
     aeaHalo.setAttribute("cx", aeaPt.x);
     aeaHalo.setAttribute("cy", aeaPt.y);
@@ -448,27 +567,32 @@
     aeaHalo.setAttribute("class", "threshold-aeaea-rose");
     this.thresholdPane.appendChild(aeaHalo);
 
+    // Relocated cleanly into open water north of Aeaea
+    var aeaLblPt = this.map.lonLatToSvg(aeaRaw[0], aeaRaw[1] + 2.35);
     var aeaLbl = document.createElementNS(SVG_NS, "text");
-    aeaLbl.setAttribute("x", aeaPt.x);
-    aeaLbl.setAttribute("y", aeaPt.y + 21);
+    aeaLbl.setAttribute("x", aeaLblPt.x);
+    aeaLbl.setAttribute("y", aeaLblPt.y);
     aeaLbl.setAttribute("class", "threshold-label");
-    aeaLbl.textContent = "CROSSROADS OF THE MYTHOLOGICAL WORLD";
+    aeaLbl.textContent = "MYTHIC CROSSROADS";
     this.thresholdPane.appendChild(aeaLbl);
 
-    // 4. River Oceanus Cosmic Boundary Inscription
-    var ocPt = this.map.lonLatToSvg(12.0, 12.6);
+    // 4. River Oceanus Cosmic Boundary Inscription (compact label inside the Cosmic Inset Box)
+    var ocRaw = window.OdysseyAtlas.projectToCosmicInset
+      ? window.OdysseyAtlas.projectToCosmicInset(14.0, 12.6)
+      : [14.0, 12.6];
+    var ocPt = this.map.lonLatToSvg(ocRaw[0], ocRaw[1]);
     var ocLbl = document.createElementNS(SVG_NS, "text");
     ocLbl.setAttribute("x", ocPt.x);
     ocLbl.setAttribute("y", ocPt.y);
     ocLbl.setAttribute("class", "threshold-label threshold-label-light");
-    ocLbl.textContent = "RIVER OCEANUS — OUTER BOUNDARY OF MORTAL REALITY";
+    ocLbl.textContent = "RIVER OCEANUS";
     this.thresholdPane.appendChild(ocLbl);
 
     this._macroTextEls.push(
-      { el: maleaLbl, baseSize: 6.0, maxZoom: 6.2 },
-      { el: schLbl, baseSize: 6.0, maxZoom: 5.8 },
-      { el: aeaLbl, baseSize: 6.0, maxZoom: 5.8 },
-      { el: ocLbl, baseSize: 6.4, maxZoom: 6.2 }
+      { el: maleaLbl, baseSize: 2.9, maxZoom: 6.5 },
+      { el: schLbl,   baseSize: 2.9, maxZoom: 6.2 },
+      { el: aeaLbl,   baseSize: 2.9, maxZoom: 6.2 },
+      { el: ocLbl,    baseSize: 2.1, maxZoom: 10.5 }
     );
   };
 
@@ -477,8 +601,10 @@
     var scale = this.map.getPixelsPerDegree(z) / 10.0;
     for (var i = 0; i < this._macroTextEls.length; i++) {
       var item = this._macroTextEls[i];
-      var invFont = (item.baseSize * 1.45) / Math.max(1.2, Math.pow(scale, 0.72));
-      item.el.setAttribute("font-size", invFont.toFixed(2));
+      if (!item.isGroup) {
+        var invFont = (item.baseSize * 1.45) / Math.max(1.2, Math.pow(scale, 0.72));
+        item.el.setAttribute("font-size", invFont.toFixed(2));
+      }
       item.el.style.display = (z > item.maxZoom) ? "none" : "";
     }
   };

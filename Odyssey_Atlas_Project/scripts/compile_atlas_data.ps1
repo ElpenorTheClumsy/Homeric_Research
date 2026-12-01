@@ -1,5 +1,6 @@
 ﻿param(
-    [switch]$Check
+    [switch]$Check,
+    [switch]$SkipBasemap
 )
 
 $ErrorActionPreference = "Stop"
@@ -10,8 +11,10 @@ if (-not (Test-Path $OutDir)) {
     New-Item -ItemType Directory -Path $OutDir -Force | Out-Null
 }
 
-# 1. Generate basemap.geojson first
-& (Join-Path $PSScriptRoot "generate_basemap.ps1") -OutPath (Join-Path $OutDir "basemap.geojson")
+# 1. Generate basemap.geojson first (unless -SkipBasemap is passed)
+if (-not $SkipBasemap) {
+    & (Join-Path $PSScriptRoot "generate_basemap.ps1") -OutPath (Join-Path $OutDir "basemap.geojson")
+}
 
 # 2. Compile locations, routes, timeline, and passages using inline C# for speed and strict typing
 $csharpSource = @'
@@ -516,7 +519,6 @@ namespace OdysseyAtlas {
                     disp[kv.Key] = new double[] { kv.Value.Lon.Value, kv.Value.Lat.Value };
                 }
             }
-            disp[28] = new double[] { 20.100, 32.100 };
 
             // Distribute Ithaca's 22 local landmarks squarely ON LAND inside true z=10 SRTM Ithaca
             // (Northern lobe Lon 20.62..20.69, Lat 38.41..38.49; Isthmus ~20.68, 38.39; Southern lobe Lon 20.69..20.75, Lat 38.31..38.37)
@@ -545,11 +547,8 @@ namespace OdysseyAtlas {
 
             disp[15] = new double[] { 22.434, 37.078 };
             disp[30] = new double[] { 29.890, 31.216 };
-            disp[31] = new double[] { 29.880, 31.210 };
             disp[42] = new double[] { 20.611, 38.374 };
-            disp[52] = new double[] { 17.040, 35.190 };
             disp[65] = new double[] { 14.915, 38.510 };
-            disp[70] = new double[] { 10.025, 32.020 };
             disp[108]= new double[] { 14.915, 38.510 };
 
             return disp;
@@ -653,10 +652,10 @@ namespace OdysseyAtlas {
                 new object[] { 65, 92, 0, 2, 10, 1, "NearHome",     0.18, "Nine days sailing with Zephyrus within sight of the Coast of Ithaca's watchfires.", "10.26-31" },
                 new object[] { 92, 107,0, 2, 10, 1, "Wanderings",   0.22, "Crew opens the bag of winds; tempest blasts the ships back to Aeolia.", "10.54-76" },
                 new object[] { 107,108,0, 2, 10, 1, "Wanderings",   0.10, "Aeolus expels Odysseus from the Home of Aeolus on his second visit.", "10.54-76" },
-                new object[] { 108,66, 0, 2, 10, 1, "Wanderings",   0.16, "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.", "10.80-132" },
-                new object[] { 66, 67, 0, 2, 10, 1, "Wanderings",   0.10, "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.", "10.87-94" },
-                new object[] { 67, 68, 0, 2, 10, 1, "Wanderings",   0.10, "Scouts encounter King Antiphates in the Land of the Laestrygonians.", "10.106-132" },
-                new object[] { 68, 69, 0, 2, 10, 1, "Circe",       -0.16, "Odysseus' lone surviving ship cuts its cable and escapes to Circe's island of Aeaea.", "10.135-198" },
+                new object[] { 108,68, 0, 2, 10, 1, "Wanderings",   0.16, "Six days of rowing after expulsion from Aeolia to the Land of the Laestrygonians.", "10.80-132" },
+                new object[] { 68, 67, 0, 2, 10, 1, "Wanderings",   0.10, "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.", "10.87-94" },
+                new object[] { 67, 66, 0, 2, 10, 1, "Wanderings",   0.10, "Scouts climb to Telepylus and encounter giant King Antiphates before the fleet is crushed.", "10.106-132" },
+                new object[] { 66, 69, 0, 2, 10, 1, "Circe",       -0.16, "Odysseus' lone surviving ship cuts its cable and escapes to Circe's island of Aeaea.", "10.135-198" },
                 new object[] { 69, 70, 0, 2, 10, 1, "Circe",        0.10, "Marching inland through the sacred woods to the stone House of Circe.", "10.210-243" },
 
                 // Phase 3: Book 11 Monotonic West-to-East Katabasis
@@ -681,13 +680,13 @@ namespace OdysseyAtlas {
                 new object[] { 83, 1,  0, 4, 12, 1, "Calypso",     -0.24, "Shipwrecked by Zeus' thunderbolt; Odysseus drifts nine days on the keel to Ogygia.", "12.426-447" },
 
                 // Phase 6: Books 5-8 & 13 Liminal Return via Scheria to Ithaca (Present Frame)
-                new object[] { 1,  47, 55,6, 5,  0, "ReturnHome",   0.18, "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.", "5.30-35" },
+                new object[] { 1,  45, 55,6, 5,  0, "ReturnHome",   0.18, "Eighteen-day raft voyage eastward from Ogygia to sight the shadowy mountains of Scheria.", "5.30-35" },
+                new object[] { 45, 47, 0, 6, 5,  0, "ReturnHome",   0.10, "Storm-tossed Odysseus struggles toward the rocky Scherian Coast.", "5.30-35" },
                 new object[] { 47, 48, 0, 6, 5,  0, "ReturnHome",   0.12, "Swimming along the Scherian cliffs to the sheltered Scherian River Mouth.", "5.441-493" },
                 new object[] { 48, 50, 0, 6, 6,  0, "ReturnHome",   0.12, "Following Nausicaa's wagon to the roadside poplar Athena Grove.", "6.291-331" },
                 new object[] { 50, 46, 0, 6, 7,  0, "ReturnHome",   0.12, "Entering the walled Phaeacian City wrapped in Athena's protective mist.", "7.14-45" },
                 new object[] { 46, 51, 0, 6, 7,  0, "ReturnHome",   0.12, "Crossing the bronze threshold into the Palace of Alcinous.", "7.81-135" },
-                new object[] { 51, 45, 0, 6, 8,  0, "ReturnHome",   0.10, "Assembly and games on the island of Scheria.", "8.50-56" },
-                new object[] { 45, 52, 0, 6, 8,  0, "ReturnHome",   0.10, "Hospitality of the nobles across the Land of the Phaeacians.", "5.35-40" },
+                new object[] { 51, 52, 0, 6, 8,  0, "ReturnHome",   0.10, "Assembly, athletic games, and hospitality across the Land of the Phaeacians.", "8.50-56" },
                 new object[] { 52, 49, 0, 6, 13, 0, "ReturnHome",   0.12, "Embarking at dusk from the Phaeacian Harbor after completing the flashback tale.", "13.1-80" },
                 new object[] { 49, 84, 56,6, 13, 0, "ReturnHome",   0.16, "Supernatural overnight voyage aboard the Phaeacian convoy ship to Phorcys Harbor on Ithaca.", "13.80-125" },
 
@@ -787,14 +786,13 @@ namespace OdysseyAtlas {
                 new object[] { 37, 38, 2, 4, "Wanderings",           0.10, "Surviving crews cast ashore near the smooth rock of Phaistos.", "4.276-308" },
                 new object[] { 38, 25, 2, 4, "Wanderings",           0.16, "Wandering eastward across the sea to Cyprus.", "4.76-112" },
                 new object[] { 25, 26, 2, 4, "Wanderings",           0.14, "Sailing to the maritime ports of Phoenicia.", "4.76-112" },
-                new object[] { 26, 27, 2, 4, "Wanderings",           0.16, "Entering the Nile Delta of Egypt and gathering wealth.", "4.76-112" },
-                new object[] { 27, 28, 2, 4, "Wanderings",           0.18, "Voyaging along the Cyrenaican coast of Libya where lambs are born horned.", "4.76-112" },
-                new object[] { 28, 29, 4, 4, "ProteusEpisode",      -0.18, "Returning off Egypt to Pharos Island.", "4.351-381" },
+                new object[] { 26, 27, 2, 4, "Wanderings",          -0.24, "Entering the Nile Delta of Egypt and gathering wealth.", "4.76-112" },
+                new object[] { 27, 28, 2, 4, "Wanderings",          -0.22, "Voyaging along the Cyrenaican coast of Libya where lambs are born horned.", "4.76-112" },
+                new object[] { 28, 29, 4, 4, "ProteusEpisode",       0.16, "Returning off Egypt to Pharos Island.", "4.351-381" },
                 new object[] { 29, 30, 4, 4, "ProteusEpisode",       0.10, "Drawing fresh water and launching ships from Pharos Harbor.", "4.351-381" },
                 new object[] { 30, 31, 4, 4, "ProteusEpisode",       0.10, "Detained twenty days without a breeze in Pharos Waters.", "4.351-381" },
                 new object[] { 31, 32, 4, 4, "ProteusEpisode",       0.12, "Entering the Sea of Proteus with Eidothea's guidance.", "4.382-570" },
-                new object[] { 32, 33, 4, 4, "ProteusEpisode",       0.12, "Ambushing the Old Man of the Sea at Proteus Cave to learn the way home.", "4.398-424" },
-                new object[] { 33, 15, 4, 4, "ReturnHome",           0.20, "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.", "4.351-381" }
+                new object[] { 32, 33, 4, 4, "ProteusEpisode",       0.12, "Ambushing the Old Man of the Sea at Proteus Cave to learn the way home.", "4.398-424" }
             };
 
             for (int i = 0; i < menSteps.Length; i++) {
@@ -810,20 +808,29 @@ namespace OdysseyAtlas {
                 ));
             }
 
-            // 4. MENELAUS PROTEUS PROPHECY VECTOR (Book 4 & 24)
+            // 4. MENELAUS PROTEUS PROPHECY VECTOR (Told at Proteus Cave before sailing home)
             features.Add(CreateRouteFeature(
                 "menelaus-prophecy-1", "prophetic-leg", "Menelaus", "proteus-prophecy",
-                33, 40, null, 24, 4, 24, 4, 15, true, true, "ProteusProphecy",
+                33, 40, null, 23, 4, 23, 4, 15, true, true, "ProteusProphecy",
                 0.20, "to the ends of the earth", "ever-blowing West Wind",
-                "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+                "Prophecy at Proteus Cave: Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
                 new List<string> { "4.554-566" }, gaz, disp
             ));
             features.Add(CreateRouteFeature(
                 "menelaus-prophecy-2", "prophetic-leg", "Menelaus", "proteus-prophecy",
-                40, 39, null, 25, 4, 25, 4, 15, true, true, "ProteusProphecy",
+                40, 39, null, 24, 4, 24, 4, 15, true, true, "ProteusProphecy",
                 0.16, "at world's end", "cooling Zephyrus from Oceanus",
-                "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+                "Prophecy at Proteus Cave: Destined afterlife of Menelaus and Helen in the Elysian Plain at world's end.",
                 new List<string> { "4.554-566", "24.80-95" }, gaz, disp
+            ));
+
+            // Final Homecoming Leg: Proteus Cave -> Sparta (ends Menelaus's journey home in Sparta/Lacedaemon)
+            features.Add(CreateRouteFeature(
+                "menelaus-leg-23", "travel-leg", "Menelaus", "main",
+                33, 4, null, 25, 4, 25, 4, 15, true, false, "ReturnHome",
+                0.20, "northwest with a fair wind", "favorable fair wind",
+                "After offering hecatombs on the Nile, Menelaus sails home with a fair wind to Sparta (Lacedaemon).",
+                new List<string> { "4.351-381" }, gaz, disp
             ));
 
             // 5. SUITORS AMBUSH SUBPLOT (Books 4-15, complete with IDs 41, 42, 43)
@@ -1248,7 +1255,7 @@ namespace OdysseyAtlas {
             foreach (int id in locIds) {
                 if (gaz.ContainsKey(id) && gaz[id].Lat.HasValue && gaz[id].Lon.HasValue) {
                     double lat = gaz[id].Lat.Value;
-                    double lon = (id == 28) ? 20.1 : gaz[id].Lon.Value;
+                    double lon = gaz[id].Lon.Value;
                     if (lat < minLat) minLat = lat;
                     if (lat > maxLat) maxLat = lat;
                     if (lon < minLon) minLon = lon;

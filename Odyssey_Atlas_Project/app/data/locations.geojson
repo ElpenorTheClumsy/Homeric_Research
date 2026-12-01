@@ -98,6 +98,7 @@
         ],
         "relatedLocationIds": [
           83,
+          45,
           47
         ]
       }
@@ -396,7 +397,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.696,
+          21.708,
           36.913
         ]
       },
@@ -426,14 +427,17 @@
           13
         ],
         "displayCoordinates": [
-          21.696,
+          21.708,
           36.913
         ],
         "epistemic": {
           "confidence": "High",
           "modernEquivalent": "Pylos",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Pylos (Confidence: High)."
+          "legacyCoordinates": [
+            21.696,
+            36.913
+          ],
+          "identificationNote": "Historical/geographic identification: Pylos (Confidence: High). Earlier draft table placed this record at (36.913°N, 21.696°E)."
         },
         "booksAppearing": [
           1,
@@ -650,9 +654,9 @@
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 5,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced as Menelaus\u0027 residence visited by Telemachus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -665,9 +669,9 @@
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 15,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Telemachus departs from Menelaus\u0027 court",
             "directionFromPrev": "westward",
             "windDirection": null,
@@ -680,9 +684,9 @@
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 21,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced in account of Iphitus and Odysseus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -1356,8 +1360,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.696,
-          36.913
+          21.703,
+          36.905
         ]
       },
       "properties": {
@@ -1386,8 +1390,8 @@
           
         ],
         "displayCoordinates": [
-          21.696,
-          36.913
+          21.703,
+          36.905
         ],
         "epistemic": {
           "confidence": "High",
@@ -1672,9 +1676,9 @@
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 5,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced as Menelaus\u0027 residence visited by Telemachus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -1687,9 +1691,9 @@
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 15,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Telemachus departs from Menelaus\u0027 court",
             "directionFromPrev": "westward",
             "windDirection": null,
@@ -1702,9 +1706,9 @@
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 21,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced in account of Iphitus and Odysseus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -2077,8 +2081,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.55,
-          38.55
+          25.568,
+          38.546
         ]
       },
       "properties": {
@@ -2107,14 +2111,17 @@
           
         ],
         "displayCoordinates": [
-          25.55,
-          38.55
+          25.568,
+          38.546
         ],
         "epistemic": {
           "confidence": "Medium",
           "modernEquivalent": "Psara",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Psara (Confidence: Medium)."
+          "legacyCoordinates": [
+            25.55,
+            38.55
+          ],
+          "identificationNote": "Historical/geographic identification: Psara (Confidence: Medium). Earlier draft table placed this record at (38.55°N, 25.55°E)."
         },
         "booksAppearing": [
           3
@@ -2233,8 +2240,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.602,
-          38.463
+          23.596,
+          38.468
         ]
       },
       "properties": {
@@ -2263,8 +2270,8 @@
           
         ],
         "displayCoordinates": [
-          23.602,
-          38.463
+          23.596,
+          38.468
         ],
         "epistemic": {
           "confidence": "High",
@@ -2703,15 +2710,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.228,
-          26.335
+          21.85,
+          32.85
         ]
       },
       "properties": {
         "id": 28,
         "label": "Libya",
         "aliases": [
-          "Libya"
+          "Libya (Cyrenaica)"
         ],
         "revisitIds": [
           
@@ -2733,14 +2740,17 @@
           
         ],
         "displayCoordinates": [
-          20.1,
-          32.1
+          21.85,
+          32.85
         ],
         "epistemic": {
           "confidence": "High",
-          "modernEquivalent": "Libya",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Libya (Confidence: High)."
+          "modernEquivalent": "Libya (Cyrenaica)",
+          "legacyCoordinates": [
+            17.228,
+            26.335
+          ],
+          "identificationNote": "Historical/geographic identification: Libya (Cyrenaica) (Confidence: High). Earlier draft table placed this record at (26.335°N, 17.228°E)."
         },
         "booksAppearing": [
           4
@@ -2944,8 +2954,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.885,
-          31.213
+          29.875,
+          31.235
         ]
       },
       "properties": {
@@ -2974,14 +2984,17 @@
           
         ],
         "displayCoordinates": [
-          29.88,
-          31.21
+          29.875,
+          31.235
         ],
         "epistemic": {
           "confidence": "Medium",
           "modernEquivalent": "Waters off Pharos",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Waters off Pharos (Confidence: Medium)."
+          "legacyCoordinates": [
+            29.885,
+            31.213
+          ],
+          "identificationNote": "Historical/geographic identification: Waters off Pharos (Confidence: Medium). Earlier draft table placed this record at (31.213°N, 29.885°E)."
         },
         "booksAppearing": [
           4
@@ -3149,8 +3162,8 @@
         ],
         "routeGroups": [
           "ProteusEpisode",
-          "ReturnHome",
-          "ProteusProphecy"
+          "ProteusProphecy",
+          "ReturnHome"
         ],
         "summary": "Cave associated with Proteus",
         "visits": [
@@ -3172,8 +3185,8 @@
         ],
         "relatedLocationIds": [
           32,
-          15,
           40,
+          4,
           29
         ]
       }
@@ -3641,8 +3654,8 @@
             "locationId": 39,
             "character": "Menelaus",
             "narrativeBook": 4,
-            "chronologicalStep": 25,
-            "narrativeStep": 25,
+            "chronologicalStep": 24,
+            "narrativeStep": 24,
             "routeGroup": "ProteusProphecy",
             "navigationNote": "Promised destination after death",
             "directionFromPrev": "at world\u0027s end",
@@ -3656,8 +3669,8 @@
             "locationId": 39,
             "character": "Menelaus",
             "narrativeBook": 24,
-            "chronologicalStep": 25,
-            "narrativeStep": 25,
+            "chronologicalStep": 24,
+            "narrativeStep": 24,
             "routeGroup": "ProteusProphecy",
             "navigationNote": "Referenced as Menelaus\u0027 destined resting place",
             "directionFromPrev": null,
@@ -3754,8 +3767,8 @@
             "locationId": 40,
             "character": "Menelaus",
             "narrativeBook": 4,
-            "chronologicalStep": 24,
-            "narrativeStep": 24,
+            "chronologicalStep": 23,
+            "narrativeStep": 23,
             "routeGroup": "ProteusProphecy",
             "navigationNote": "Cosmic boundary associated with Elysium",
             "directionFromPrev": null,
@@ -3949,8 +3962,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.618,
-          38.368
+          20.625,
+          38.372
         ]
       },
       "properties": {
@@ -3979,8 +3992,8 @@
           
         ],
         "displayCoordinates": [
-          20.618,
-          38.368
+          20.625,
+          38.372
         ],
         "epistemic": {
           "confidence": "Medium",
@@ -4181,8 +4194,8 @@
             "locationId": 45,
             "character": "Odysseus",
             "narrativeBook": 5,
-            "chronologicalStep": 41,
-            "narrativeStep": 7,
+            "chronologicalStep": 35,
+            "narrativeStep": 1,
             "routeGroup": "ReturnHome",
             "navigationNote": "Destination decreed by Zeus",
             "directionFromPrev": "eastward",
@@ -4208,13 +4221,14 @@
           }
         ],
         "relatedLocationIds": [
-          51,
-          52,
+          1,
+          47,
           49,
           46,
-          47,
           48,
-          50
+          50,
+          51,
+          52
         ]
       }
     },
@@ -4224,8 +4238,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35.2
+          17.02,
+          35.22
         ]
       },
       "properties": {
@@ -4254,14 +4268,17 @@
           
         ],
         "displayCoordinates": [
-          17,
-          35.2
+          17.02,
+          35.22
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.2°N, 17°E)."
         },
         "booksAppearing": [
           6,
@@ -4281,8 +4298,8 @@
             "locationId": 46,
             "character": "Odysseus",
             "narrativeBook": 6,
-            "chronologicalStep": 39,
-            "narrativeStep": 5,
+            "chronologicalStep": 40,
+            "narrativeStep": 6,
             "routeGroup": "ReturnHome",
             "navigationNote": "Nausicaa directs Odysseus here",
             "directionFromPrev": null,
@@ -4306,8 +4323,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.7,
-          35
+          16.67,
+          35.39
         ]
       },
       "properties": {
@@ -4336,14 +4353,17 @@
           
         ],
         "displayCoordinates": [
-          16.7,
-          35
+          16.67,
+          35.39
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            16.7,
+            35
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35°N, 16.7°E)."
         },
         "booksAppearing": [
           5,
@@ -4362,8 +4382,8 @@
             "locationId": 47,
             "character": "Odysseus",
             "narrativeBook": 5,
-            "chronologicalStep": 35,
-            "narrativeStep": 1,
+            "chronologicalStep": 36,
+            "narrativeStep": 2,
             "routeGroup": "ReturnHome",
             "navigationNote": "Odysseus reaches shore after storm and wreck",
             "directionFromPrev": null,
@@ -4374,9 +4394,9 @@
           }
         ],
         "relatedLocationIds": [
-          1,
+          45,
           48,
-          45
+          1
         ]
       }
     },
@@ -4386,8 +4406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8,
-          35
+          16.77,
+          35.25
         ]
       },
       "properties": {
@@ -4416,14 +4436,17 @@
           
         ],
         "displayCoordinates": [
-          16.8,
-          35
+          16.77,
+          35.25
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            16.8,
+            35
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35°N, 16.8°E)."
         },
         "booksAppearing": [
           5,
@@ -4442,8 +4465,8 @@
             "locationId": 48,
             "character": "Odysseus",
             "narrativeBook": 5,
-            "chronologicalStep": 36,
-            "narrativeStep": 2,
+            "chronologicalStep": 37,
+            "narrativeStep": 3,
             "routeGroup": "ReturnHome",
             "navigationNote": "Landing place after shipwreck",
             "directionFromPrev": null,
@@ -4466,8 +4489,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2,
-          35.2
+          17.16,
+          35.18
         ]
       },
       "properties": {
@@ -4496,14 +4519,17 @@
           
         ],
         "displayCoordinates": [
-          17.2,
-          35.2
+          17.16,
+          35.18
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17.2,
+            35.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.2°N, 17.2°E)."
         },
         "booksAppearing": [
           6,
@@ -4549,8 +4575,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35.3
+          16.95,
+          35.35
         ]
       },
       "properties": {
@@ -4579,14 +4605,17 @@
           
         ],
         "displayCoordinates": [
-          17,
-          35.3
+          16.95,
+          35.35
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35.3
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.3°N, 17°E)."
         },
         "booksAppearing": [
           6,
@@ -4605,8 +4634,8 @@
             "locationId": 50,
             "character": "Odysseus",
             "narrativeBook": 6,
-            "chronologicalStep": 37,
-            "narrativeStep": 3,
+            "chronologicalStep": 38,
+            "narrativeStep": 4,
             "routeGroup": "ReturnHome",
             "navigationNote": "Landmark near arrival area",
             "directionFromPrev": null,
@@ -4629,8 +4658,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35.4
+          17.05,
+          35.42
         ]
       },
       "properties": {
@@ -4659,14 +4688,17 @@
           
         ],
         "displayCoordinates": [
-          17,
-          35.4
+          17.05,
+          35.42
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35.4
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.4°N, 17°E)."
         },
         "booksAppearing": [
           7,
@@ -4689,8 +4721,8 @@
             "locationId": 51,
             "character": "Odysseus",
             "narrativeBook": 7,
-            "chronologicalStep": 39,
-            "narrativeStep": 5,
+            "chronologicalStep": 40,
+            "narrativeStep": 6,
             "routeGroup": "ReturnHome",
             "navigationNote": "Destination inside city",
             "directionFromPrev": null,
@@ -4702,6 +4734,7 @@
         ],
         "relatedLocationIds": [
           46,
+          52,
           45
         ]
       }
@@ -4712,8 +4745,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35
+          17.06,
+          34.98
         ]
       },
       "properties": {
@@ -4742,14 +4775,17 @@
           
         ],
         "displayCoordinates": [
-          17.04,
-          35.19
+          17.06,
+          34.98
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35°N, 17°E)."
         },
         "booksAppearing": [
           5,
@@ -4783,8 +4819,9 @@
           }
         ],
         "relatedLocationIds": [
-          45,
-          49
+          51,
+          49,
+          45
         ]
       }
     },
@@ -5015,6 +5052,7 @@
         ],
         "relatedLocationIds": [
           1,
+          45,
           47
         ]
       }
@@ -5423,8 +5461,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5,
-          38.5
+          -1.49,
+          38.56
         ]
       },
       "properties": {
@@ -5453,14 +5491,17 @@
           
         ],
         "displayCoordinates": [
-          -1.5,
-          38.5
+          -1.49,
+          38.56
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            -1.5,
+            38.5
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (38.5°N, -1.5°E)."
         },
         "booksAppearing": [
           9
@@ -5501,8 +5542,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5,
-          38.6
+          -1.53,
+          38.5
         ]
       },
       "properties": {
@@ -5531,14 +5572,17 @@
           
         ],
         "displayCoordinates": [
-          -1.5,
-          38.6
+          -1.53,
+          38.5
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            -1.5,
+            38.6
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (38.6°N, -1.5°E)."
         },
         "booksAppearing": [
           9
@@ -5580,8 +5624,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.8,
-          38.2
+          -2.34,
+          38.08
         ]
       },
       "properties": {
@@ -5610,14 +5654,17 @@
           
         ],
         "displayCoordinates": [
-          -1.8,
-          38.2
+          -2.34,
+          38.08
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            -1.8,
+            38.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (38.2°N, -1.8°E)."
         },
         "booksAppearing": [
           9,
@@ -5660,8 +5707,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -5692,8 +5739,8 @@
           65
         ],
         "displayCoordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -5757,8 +5804,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -5844,7 +5891,7 @@
           64,
           92,
           107,
-          66
+          68
         ]
       }
     },
@@ -5854,8 +5901,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.05,
-          36.21
+          0.06,
+          36.2
         ]
       },
       "properties": {
@@ -5885,8 +5932,8 @@
           68
         ],
         "displayCoordinates": [
-          0.05,
-          36.21
+          0.06,
+          36.2
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -5904,7 +5951,8 @@
           "Odysseus"
         ],
         "routeGroups": [
-          "Wanderings"
+          "Wanderings",
+          "Circe"
         ],
         "summary": "Arrival after wandering from Aeolia",
         "visits": [
@@ -5913,8 +5961,8 @@
             "locationId": 66,
             "character": "Odysseus",
             "narrativeBook": 10,
-            "chronologicalStep": 13,
-            "narrativeStep": 20,
+            "chronologicalStep": 15,
+            "narrativeStep": 22,
             "routeGroup": "Wanderings",
             "navigationNote": "Arrival after wandering from Aeolia",
             "directionFromPrev": null,
@@ -5925,8 +5973,8 @@
           }
         ],
         "relatedLocationIds": [
-          108,
           67,
+          69,
           68
         ]
       }
@@ -5937,8 +5985,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.1,
-          36.2
+          0.18,
+          35.94
         ]
       },
       "properties": {
@@ -5967,8 +6015,8 @@
           
         ],
         "displayCoordinates": [
-          0.1,
-          36.2
+          0.18,
+          35.94
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6007,8 +6055,8 @@
           }
         ],
         "relatedLocationIds": [
-          66,
-          68
+          68,
+          66
         ]
       }
     },
@@ -6018,8 +6066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.2,
-          36.4
+          0.12,
+          36.38
         ]
       },
       "properties": {
@@ -6048,8 +6096,8 @@
           
         ],
         "displayCoordinates": [
-          0.2,
-          36.4
+          0.12,
+          36.38
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6067,8 +6115,7 @@
           "Odysseus"
         ],
         "routeGroups": [
-          "Wanderings",
-          "Circe"
+          "Wanderings"
         ],
         "summary": "Giants destroy fleet",
         "visits": [
@@ -6077,8 +6124,8 @@
             "locationId": 68,
             "character": "Odysseus",
             "narrativeBook": 10,
-            "chronologicalStep": 15,
-            "narrativeStep": 22,
+            "chronologicalStep": 13,
+            "narrativeStep": 20,
             "routeGroup": "Wanderings",
             "navigationNote": "Giants destroy fleet",
             "directionFromPrev": null,
@@ -6089,8 +6136,8 @@
           }
         ],
         "relatedLocationIds": [
+          108,
           67,
-          69,
           66
         ]
       }
@@ -6101,8 +6148,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ]
       },
       "properties": {
@@ -6132,8 +6179,8 @@
           70
         ],
         "displayCoordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6190,7 +6237,7 @@
           }
         ],
         "relatedLocationIds": [
-          68,
+          66,
           70,
           75,
           77
@@ -6203,8 +6250,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10,
-          32
+          9.96,
+          32.22
         ]
       },
       "properties": {
@@ -6233,8 +6280,8 @@
           
         ],
         "displayCoordinates": [
-          10.025,
-          32.02
+          9.96,
+          32.22
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6835,8 +6882,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8,
-          29
+          7.92,
+          29.16
         ]
       },
       "properties": {
@@ -6865,14 +6912,17 @@
           
         ],
         "displayCoordinates": [
-          8,
-          29
+          7.92,
+          29.16
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": "Strait of Messina",
-          "legacyCoordinates": null,
-          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Strait of Messina."
+          "legacyCoordinates": [
+            8,
+            29
+          ],
+          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Strait of Messina. Earlier draft table placed this record at (29°N, 8°E)."
         },
         "booksAppearing": [
           12
@@ -6913,8 +6963,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8,
-          29.2
+          7.98,
+          29.32
         ]
       },
       "properties": {
@@ -6944,14 +6994,17 @@
           78
         ],
         "displayCoordinates": [
-          8,
-          29.2
+          7.98,
+          29.32
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": "Scilla (Strait of Messina)",
-          "legacyCoordinates": null,
-          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Scilla (Strait of Messina)."
+          "legacyCoordinates": [
+            8,
+            29.2
+          ],
+          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Scilla (Strait of Messina). Earlier draft table placed this record at (29.2°N, 8°E)."
         },
         "booksAppearing": [
           12
@@ -6992,8 +7045,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.2,
-          28.8
+          8.12,
+          28.88
         ]
       },
       "properties": {
@@ -7022,14 +7075,17 @@
           
         ],
         "displayCoordinates": [
-          8.2,
-          28.8
+          8.12,
+          28.88
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": "Capo Peloro (Strait of Messina)",
-          "legacyCoordinates": null,
-          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Capo Peloro (Strait of Messina)."
+          "legacyCoordinates": [
+            8.2,
+            28.8
+          ],
+          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Capo Peloro (Strait of Messina). Earlier draft table placed this record at (28.8°N, 8.2°E)."
         },
         "booksAppearing": [
           12
@@ -7168,8 +7224,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13,
-          29.2
+          12.63,
+          29.27
         ]
       },
       "properties": {
@@ -7198,14 +7254,17 @@
           
         ],
         "displayCoordinates": [
-          13,
-          29.2
+          12.63,
+          29.27
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            13,
+            29.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (29.2°N, 13°E)."
         },
         "booksAppearing": [
           12
@@ -7246,8 +7305,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13,
-          29.4
+          13.18,
+          29.22
         ]
       },
       "properties": {
@@ -7276,14 +7335,17 @@
           
         ],
         "displayCoordinates": [
-          13,
-          29.4
+          13.18,
+          29.22
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            13,
+            29.4
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (29.4°N, 13°E)."
         },
         "booksAppearing": [
           12
@@ -9335,8 +9397,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -9365,8 +9427,8 @@
           
         ],
         "displayCoordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -9413,8 +9475,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -9481,7 +9543,7 @@
         ],
         "relatedLocationIds": [
           107,
-          66
+          68
         ]
       }
     },
@@ -9491,8 +9553,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ]
       },
       "properties": {
@@ -9521,8 +9583,8 @@
           
         ],
         "displayCoordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ],
         "epistemic": {
           "confidence": "Mythological",

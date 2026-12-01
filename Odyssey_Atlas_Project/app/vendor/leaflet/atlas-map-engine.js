@@ -27,9 +27,9 @@
       maxZoom: 20.0,
       zoomSnap: 0.25,
       zoomDelta: 0.5,
-      center: [22.0, 18.0], // [lat, lon]
-      zoom: 3.2,
-      maxBounds: [[-14.0, -32.0], [48.0, 56.0]] // [[southLat, westLon], [northLat, eastLon]]
+      center: [30.0, 16.5], // [lat, lon]
+      zoom: 4.75,
+      maxBounds: [[13.5, -8.0], [46.5, 41.0]] // [[southLat, westLon], [northLat, eastLon]]
     }, options || {});
 
     this.centerLat = this.options.center[0];

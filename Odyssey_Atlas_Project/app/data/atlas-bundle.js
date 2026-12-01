@@ -100,6 +100,7 @@ window.__ATLAS_DATA__ = {
         ],
         "relatedLocationIds": [
           83,
+          45,
           47
         ]
       }
@@ -398,7 +399,7 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.696,
+          21.708,
           36.913
         ]
       },
@@ -428,14 +429,17 @@ window.__ATLAS_DATA__ = {
           13
         ],
         "displayCoordinates": [
-          21.696,
+          21.708,
           36.913
         ],
         "epistemic": {
           "confidence": "High",
           "modernEquivalent": "Pylos",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Pylos (Confidence: High)."
+          "legacyCoordinates": [
+            21.696,
+            36.913
+          ],
+          "identificationNote": "Historical/geographic identification: Pylos (Confidence: High). Earlier draft table placed this record at (36.913°N, 21.696°E)."
         },
         "booksAppearing": [
           1,
@@ -652,9 +656,9 @@ window.__ATLAS_DATA__ = {
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 5,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced as Menelaus\u0027 residence visited by Telemachus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -667,9 +671,9 @@ window.__ATLAS_DATA__ = {
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 15,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Telemachus departs from Menelaus\u0027 court",
             "directionFromPrev": "westward",
             "windDirection": null,
@@ -682,9 +686,9 @@ window.__ATLAS_DATA__ = {
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 21,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced in account of Iphitus and Odysseus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -1358,8 +1362,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.696,
-          36.913
+          21.703,
+          36.905
         ]
       },
       "properties": {
@@ -1388,8 +1392,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          21.696,
-          36.913
+          21.703,
+          36.905
         ],
         "epistemic": {
           "confidence": "High",
@@ -1674,9 +1678,9 @@ window.__ATLAS_DATA__ = {
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 5,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced as Menelaus\u0027 residence visited by Telemachus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -1689,9 +1693,9 @@ window.__ATLAS_DATA__ = {
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 15,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Telemachus departs from Menelaus\u0027 court",
             "directionFromPrev": "westward",
             "windDirection": null,
@@ -1704,9 +1708,9 @@ window.__ATLAS_DATA__ = {
             "locationId": 15,
             "character": "Menelaus",
             "narrativeBook": 21,
-            "chronologicalStep": 23,
-            "narrativeStep": 23,
-            "routeGroup": "ReturnHome",
+            "chronologicalStep": null,
+            "narrativeStep": null,
+            "routeGroup": "Journey",
             "navigationNote": "Referenced in account of Iphitus and Odysseus",
             "directionFromPrev": null,
             "windDirection": null,
@@ -2079,8 +2083,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.55,
-          38.55
+          25.568,
+          38.546
         ]
       },
       "properties": {
@@ -2109,14 +2113,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          25.55,
-          38.55
+          25.568,
+          38.546
         ],
         "epistemic": {
           "confidence": "Medium",
           "modernEquivalent": "Psara",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Psara (Confidence: Medium)."
+          "legacyCoordinates": [
+            25.55,
+            38.55
+          ],
+          "identificationNote": "Historical/geographic identification: Psara (Confidence: Medium). Earlier draft table placed this record at (38.55°N, 25.55°E)."
         },
         "booksAppearing": [
           3
@@ -2235,8 +2242,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.602,
-          38.463
+          23.596,
+          38.468
         ]
       },
       "properties": {
@@ -2265,8 +2272,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          23.602,
-          38.463
+          23.596,
+          38.468
         ],
         "epistemic": {
           "confidence": "High",
@@ -2705,15 +2712,15 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.228,
-          26.335
+          21.85,
+          32.85
         ]
       },
       "properties": {
         "id": 28,
         "label": "Libya",
         "aliases": [
-          "Libya"
+          "Libya (Cyrenaica)"
         ],
         "revisitIds": [
           
@@ -2735,14 +2742,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          20.1,
-          32.1
+          21.85,
+          32.85
         ],
         "epistemic": {
           "confidence": "High",
-          "modernEquivalent": "Libya",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Libya (Confidence: High)."
+          "modernEquivalent": "Libya (Cyrenaica)",
+          "legacyCoordinates": [
+            17.228,
+            26.335
+          ],
+          "identificationNote": "Historical/geographic identification: Libya (Cyrenaica) (Confidence: High). Earlier draft table placed this record at (26.335°N, 17.228°E)."
         },
         "booksAppearing": [
           4
@@ -2946,8 +2956,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.885,
-          31.213
+          29.875,
+          31.235
         ]
       },
       "properties": {
@@ -2976,14 +2986,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          29.88,
-          31.21
+          29.875,
+          31.235
         ],
         "epistemic": {
           "confidence": "Medium",
           "modernEquivalent": "Waters off Pharos",
-          "legacyCoordinates": null,
-          "identificationNote": "Historical/geographic identification: Waters off Pharos (Confidence: Medium)."
+          "legacyCoordinates": [
+            29.885,
+            31.213
+          ],
+          "identificationNote": "Historical/geographic identification: Waters off Pharos (Confidence: Medium). Earlier draft table placed this record at (31.213°N, 29.885°E)."
         },
         "booksAppearing": [
           4
@@ -3151,8 +3164,8 @@ window.__ATLAS_DATA__ = {
         ],
         "routeGroups": [
           "ProteusEpisode",
-          "ReturnHome",
-          "ProteusProphecy"
+          "ProteusProphecy",
+          "ReturnHome"
         ],
         "summary": "Cave associated with Proteus",
         "visits": [
@@ -3174,8 +3187,8 @@ window.__ATLAS_DATA__ = {
         ],
         "relatedLocationIds": [
           32,
-          15,
           40,
+          4,
           29
         ]
       }
@@ -3643,8 +3656,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 39,
             "character": "Menelaus",
             "narrativeBook": 4,
-            "chronologicalStep": 25,
-            "narrativeStep": 25,
+            "chronologicalStep": 24,
+            "narrativeStep": 24,
             "routeGroup": "ProteusProphecy",
             "navigationNote": "Promised destination after death",
             "directionFromPrev": "at world\u0027s end",
@@ -3658,8 +3671,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 39,
             "character": "Menelaus",
             "narrativeBook": 24,
-            "chronologicalStep": 25,
-            "narrativeStep": 25,
+            "chronologicalStep": 24,
+            "narrativeStep": 24,
             "routeGroup": "ProteusProphecy",
             "navigationNote": "Referenced as Menelaus\u0027 destined resting place",
             "directionFromPrev": null,
@@ -3756,8 +3769,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 40,
             "character": "Menelaus",
             "narrativeBook": 4,
-            "chronologicalStep": 24,
-            "narrativeStep": 24,
+            "chronologicalStep": 23,
+            "narrativeStep": 23,
             "routeGroup": "ProteusProphecy",
             "navigationNote": "Cosmic boundary associated with Elysium",
             "directionFromPrev": null,
@@ -3951,8 +3964,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.618,
-          38.368
+          20.625,
+          38.372
         ]
       },
       "properties": {
@@ -3981,8 +3994,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          20.618,
-          38.368
+          20.625,
+          38.372
         ],
         "epistemic": {
           "confidence": "Medium",
@@ -4183,8 +4196,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 45,
             "character": "Odysseus",
             "narrativeBook": 5,
-            "chronologicalStep": 41,
-            "narrativeStep": 7,
+            "chronologicalStep": 35,
+            "narrativeStep": 1,
             "routeGroup": "ReturnHome",
             "navigationNote": "Destination decreed by Zeus",
             "directionFromPrev": "eastward",
@@ -4210,13 +4223,14 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
-          51,
-          52,
+          1,
+          47,
           49,
           46,
-          47,
           48,
-          50
+          50,
+          51,
+          52
         ]
       }
     },
@@ -4226,8 +4240,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35.2
+          17.02,
+          35.22
         ]
       },
       "properties": {
@@ -4256,14 +4270,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          17,
-          35.2
+          17.02,
+          35.22
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.2°N, 17°E)."
         },
         "booksAppearing": [
           6,
@@ -4283,8 +4300,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 46,
             "character": "Odysseus",
             "narrativeBook": 6,
-            "chronologicalStep": 39,
-            "narrativeStep": 5,
+            "chronologicalStep": 40,
+            "narrativeStep": 6,
             "routeGroup": "ReturnHome",
             "navigationNote": "Nausicaa directs Odysseus here",
             "directionFromPrev": null,
@@ -4308,8 +4325,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.7,
-          35
+          16.67,
+          35.39
         ]
       },
       "properties": {
@@ -4338,14 +4355,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          16.7,
-          35
+          16.67,
+          35.39
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            16.7,
+            35
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35°N, 16.7°E)."
         },
         "booksAppearing": [
           5,
@@ -4364,8 +4384,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 47,
             "character": "Odysseus",
             "narrativeBook": 5,
-            "chronologicalStep": 35,
-            "narrativeStep": 1,
+            "chronologicalStep": 36,
+            "narrativeStep": 2,
             "routeGroup": "ReturnHome",
             "navigationNote": "Odysseus reaches shore after storm and wreck",
             "directionFromPrev": null,
@@ -4376,9 +4396,9 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
-          1,
+          45,
           48,
-          45
+          1
         ]
       }
     },
@@ -4388,8 +4408,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8,
-          35
+          16.77,
+          35.25
         ]
       },
       "properties": {
@@ -4418,14 +4438,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          16.8,
-          35
+          16.77,
+          35.25
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            16.8,
+            35
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35°N, 16.8°E)."
         },
         "booksAppearing": [
           5,
@@ -4444,8 +4467,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 48,
             "character": "Odysseus",
             "narrativeBook": 5,
-            "chronologicalStep": 36,
-            "narrativeStep": 2,
+            "chronologicalStep": 37,
+            "narrativeStep": 3,
             "routeGroup": "ReturnHome",
             "navigationNote": "Landing place after shipwreck",
             "directionFromPrev": null,
@@ -4468,8 +4491,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2,
-          35.2
+          17.16,
+          35.18
         ]
       },
       "properties": {
@@ -4498,14 +4521,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          17.2,
-          35.2
+          17.16,
+          35.18
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17.2,
+            35.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.2°N, 17.2°E)."
         },
         "booksAppearing": [
           6,
@@ -4551,8 +4577,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35.3
+          16.95,
+          35.35
         ]
       },
       "properties": {
@@ -4581,14 +4607,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          17,
-          35.3
+          16.95,
+          35.35
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35.3
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.3°N, 17°E)."
         },
         "booksAppearing": [
           6,
@@ -4607,8 +4636,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 50,
             "character": "Odysseus",
             "narrativeBook": 6,
-            "chronologicalStep": 37,
-            "narrativeStep": 3,
+            "chronologicalStep": 38,
+            "narrativeStep": 4,
             "routeGroup": "ReturnHome",
             "navigationNote": "Landmark near arrival area",
             "directionFromPrev": null,
@@ -4631,8 +4660,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35.4
+          17.05,
+          35.42
         ]
       },
       "properties": {
@@ -4661,14 +4690,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          17,
-          35.4
+          17.05,
+          35.42
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35.4
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35.4°N, 17°E)."
         },
         "booksAppearing": [
           7,
@@ -4691,8 +4723,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 51,
             "character": "Odysseus",
             "narrativeBook": 7,
-            "chronologicalStep": 39,
-            "narrativeStep": 5,
+            "chronologicalStep": 40,
+            "narrativeStep": 6,
             "routeGroup": "ReturnHome",
             "navigationNote": "Destination inside city",
             "directionFromPrev": null,
@@ -4704,6 +4736,7 @@ window.__ATLAS_DATA__ = {
         ],
         "relatedLocationIds": [
           46,
+          52,
           45
         ]
       }
@@ -4714,8 +4747,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17,
-          35
+          17.06,
+          34.98
         ]
       },
       "properties": {
@@ -4744,14 +4777,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          17.04,
-          35.19
+          17.06,
+          34.98
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            17,
+            35
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (35°N, 17°E)."
         },
         "booksAppearing": [
           5,
@@ -4785,8 +4821,9 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
-          45,
-          49
+          51,
+          49,
+          45
         ]
       }
     },
@@ -5017,6 +5054,7 @@ window.__ATLAS_DATA__ = {
         ],
         "relatedLocationIds": [
           1,
+          45,
           47
         ]
       }
@@ -5425,8 +5463,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5,
-          38.5
+          -1.49,
+          38.56
         ]
       },
       "properties": {
@@ -5455,14 +5493,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          -1.5,
-          38.5
+          -1.49,
+          38.56
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            -1.5,
+            38.5
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (38.5°N, -1.5°E)."
         },
         "booksAppearing": [
           9
@@ -5503,8 +5544,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5,
-          38.6
+          -1.53,
+          38.5
         ]
       },
       "properties": {
@@ -5533,14 +5574,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          -1.5,
-          38.6
+          -1.53,
+          38.5
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            -1.5,
+            38.6
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (38.6°N, -1.5°E)."
         },
         "booksAppearing": [
           9
@@ -5582,8 +5626,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.8,
-          38.2
+          -2.34,
+          38.08
         ]
       },
       "properties": {
@@ -5612,14 +5656,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          -1.8,
-          38.2
+          -2.34,
+          38.08
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            -1.8,
+            38.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (38.2°N, -1.8°E)."
         },
         "booksAppearing": [
           9,
@@ -5662,8 +5709,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -5694,8 +5741,8 @@ window.__ATLAS_DATA__ = {
           65
         ],
         "displayCoordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -5759,8 +5806,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -5846,7 +5893,7 @@ window.__ATLAS_DATA__ = {
           64,
           92,
           107,
-          66
+          68
         ]
       }
     },
@@ -5856,8 +5903,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.05,
-          36.21
+          0.06,
+          36.2
         ]
       },
       "properties": {
@@ -5887,8 +5934,8 @@ window.__ATLAS_DATA__ = {
           68
         ],
         "displayCoordinates": [
-          0.05,
-          36.21
+          0.06,
+          36.2
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -5906,7 +5953,8 @@ window.__ATLAS_DATA__ = {
           "Odysseus"
         ],
         "routeGroups": [
-          "Wanderings"
+          "Wanderings",
+          "Circe"
         ],
         "summary": "Arrival after wandering from Aeolia",
         "visits": [
@@ -5915,8 +5963,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 66,
             "character": "Odysseus",
             "narrativeBook": 10,
-            "chronologicalStep": 13,
-            "narrativeStep": 20,
+            "chronologicalStep": 15,
+            "narrativeStep": 22,
             "routeGroup": "Wanderings",
             "navigationNote": "Arrival after wandering from Aeolia",
             "directionFromPrev": null,
@@ -5927,8 +5975,8 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
-          108,
           67,
+          69,
           68
         ]
       }
@@ -5939,8 +5987,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.1,
-          36.2
+          0.18,
+          35.94
         ]
       },
       "properties": {
@@ -5969,8 +6017,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          0.1,
-          36.2
+          0.18,
+          35.94
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6009,8 +6057,8 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
-          66,
-          68
+          68,
+          66
         ]
       }
     },
@@ -6020,8 +6068,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.2,
-          36.4
+          0.12,
+          36.38
         ]
       },
       "properties": {
@@ -6050,8 +6098,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          0.2,
-          36.4
+          0.12,
+          36.38
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6069,8 +6117,7 @@ window.__ATLAS_DATA__ = {
           "Odysseus"
         ],
         "routeGroups": [
-          "Wanderings",
-          "Circe"
+          "Wanderings"
         ],
         "summary": "Giants destroy fleet",
         "visits": [
@@ -6079,8 +6126,8 @@ window.__ATLAS_DATA__ = {
             "locationId": 68,
             "character": "Odysseus",
             "narrativeBook": 10,
-            "chronologicalStep": 15,
-            "narrativeStep": 22,
+            "chronologicalStep": 13,
+            "narrativeStep": 20,
             "routeGroup": "Wanderings",
             "navigationNote": "Giants destroy fleet",
             "directionFromPrev": null,
@@ -6091,8 +6138,8 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
+          108,
           67,
-          69,
           66
         ]
       }
@@ -6103,8 +6150,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ]
       },
       "properties": {
@@ -6134,8 +6181,8 @@ window.__ATLAS_DATA__ = {
           70
         ],
         "displayCoordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6192,7 +6239,7 @@ window.__ATLAS_DATA__ = {
           }
         ],
         "relatedLocationIds": [
-          68,
+          66,
           70,
           75,
           77
@@ -6205,8 +6252,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10,
-          32
+          9.96,
+          32.22
         ]
       },
       "properties": {
@@ -6235,8 +6282,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          10.025,
-          32.02
+          9.96,
+          32.22
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -6837,8 +6884,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8,
-          29
+          7.92,
+          29.16
         ]
       },
       "properties": {
@@ -6867,14 +6914,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          8,
-          29
+          7.92,
+          29.16
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": "Strait of Messina",
-          "legacyCoordinates": null,
-          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Strait of Messina."
+          "legacyCoordinates": [
+            8,
+            29
+          ],
+          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Strait of Messina. Earlier draft table placed this record at (29°N, 8°E)."
         },
         "booksAppearing": [
           12
@@ -6915,8 +6965,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8,
-          29.2
+          7.98,
+          29.32
         ]
       },
       "properties": {
@@ -6946,14 +6996,17 @@ window.__ATLAS_DATA__ = {
           78
         ],
         "displayCoordinates": [
-          8,
-          29.2
+          7.98,
+          29.32
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": "Scilla (Strait of Messina)",
-          "legacyCoordinates": null,
-          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Scilla (Strait of Messina)."
+          "legacyCoordinates": [
+            8,
+            29.2
+          ],
+          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Scilla (Strait of Messina). Earlier draft table placed this record at (29.2°N, 8°E)."
         },
         "booksAppearing": [
           12
@@ -6994,8 +7047,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.2,
-          28.8
+          8.12,
+          28.88
         ]
       },
       "properties": {
@@ -7024,14 +7077,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          8.2,
-          28.8
+          8.12,
+          28.88
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": "Capo Peloro (Strait of Messina)",
-          "legacyCoordinates": null,
-          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Capo Peloro (Strait of Messina)."
+          "legacyCoordinates": [
+            8.2,
+            28.8
+          ],
+          "identificationNote": "Hybrid mythological/cosmic location anchored conceptually to Capo Peloro (Strait of Messina). Earlier draft table placed this record at (28.8°N, 8.2°E)."
         },
         "booksAppearing": [
           12
@@ -7170,8 +7226,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13,
-          29.2
+          12.63,
+          29.27
         ]
       },
       "properties": {
@@ -7200,14 +7256,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          13,
-          29.2
+          12.63,
+          29.27
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            13,
+            29.2
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (29.2°N, 13°E)."
         },
         "booksAppearing": [
           12
@@ -7248,8 +7307,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13,
-          29.4
+          13.18,
+          29.22
         ]
       },
       "properties": {
@@ -7278,14 +7337,17 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          13,
-          29.4
+          13.18,
+          29.22
         ],
         "epistemic": {
           "confidence": "Mythological",
           "modernEquivalent": null,
-          "legacyCoordinates": null,
-          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates."
+          "legacyCoordinates": [
+            13,
+            29.4
+          ],
+          "identificationNote": "Mapped by Homeric narrative/ontological topology in the Mythological World rather than confirmed modern physical coordinates. Earlier draft table placed this record at (29.4°N, 13°E)."
         },
         "booksAppearing": [
           12
@@ -9337,8 +9399,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -9367,8 +9429,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -9415,8 +9477,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9,
-          38.5
+          14.91,
+          38.495
         ]
       },
       "properties": {
@@ -9483,7 +9545,7 @@ window.__ATLAS_DATA__ = {
         ],
         "relatedLocationIds": [
           107,
-          66
+          68
         ]
       }
     },
@@ -9493,8 +9555,8 @@ window.__ATLAS_DATA__ = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ]
       },
       "properties": {
@@ -9523,8 +9585,8 @@ window.__ATLAS_DATA__ = {
           
         ],
         "displayCoordinates": [
-          10,
-          32
+          10.02,
+          32.16
         ],
         "epistemic": {
           "confidence": "Mythological",
@@ -10140,84 +10202,84 @@ window.__ATLAS_DATA__ = {
             38.18
           ],
           [
-            -2.4821,
-            38.2077
+            -2.4823,
+            38.2109
           ],
           [
-            -2.4339,
-            38.2342
+            -2.4342,
+            38.2405
           ],
           [
-            -2.3853,
-            38.2595
+            -2.3856,
+            38.2688
           ],
           [
-            -2.3363,
-            38.2836
+            -2.3366,
+            38.2959
           ],
           [
-            -2.2869,
-            38.306399999999996
+            -2.2871,
+            38.3218
           ],
           [
-            -2.2371,
-            38.3279
+            -2.2372,
+            38.3464
           ],
           [
-            -2.187,
-            38.3482
+            -2.1867,
+            38.3698
           ],
           [
-            -2.1364,
-            38.3673
+            -2.1359,
+            38.3919
           ],
           [
-            -2.0855,
-            38.3852
+            -2.0846,
+            38.4128
           ],
           [
-            -2.0342,
-            38.4018
+            -2.0328,
+            38.4324
           ],
           [
-            -1.9825,
-            38.4172
+            -1.9806,
+            38.4508
           ],
           [
-            -1.9304,
-            38.4313
+            -1.9279,
+            38.4679
           ],
           [
-            -1.878,
-            38.4442
+            -1.8747,
+            38.4838
           ],
           [
-            -1.8251,
-            38.4559
+            -1.8212,
+            38.4984
           ],
           [
-            -1.7719,
-            38.4664
+            -1.7671,
+            38.5118
           ],
           [
-            -1.7183,
-            38.4756
+            -1.7126,
+            38.5239
           ],
           [
-            -1.6643,
-            38.4835
+            -1.6576,
+            38.5348
           ],
           [
-            -1.6099,
-            38.4902
+            -1.6022,
+            38.5445
           ],
           [
-            -1.5551,
-            38.4957
+            -1.5463,
+            38.5529
           ],
           [
-            -1.5,
-            38.5
+            -1.49,
+            38.56
           ]
         ]
       },
@@ -10256,88 +10318,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            -1.5,
-            38.5
-          ],
-          [
-            -1.501,
-            38.505
-          ],
-          [
-            -1.5018,
-            38.51
-          ],
-          [
-            -1.5025,
-            38.515
-          ],
-          [
-            -1.5032,
-            38.52
-          ],
-          [
-            -1.5038,
-            38.525
-          ],
-          [
-            -1.5042,
-            38.53
-          ],
-          [
-            -1.5046,
-            38.535
-          ],
-          [
-            -1.5048,
-            38.54
-          ],
-          [
-            -1.505,
-            38.545
-          ],
-          [
-            -1.505,
-            38.55
-          ],
-          [
-            -1.505,
-            38.555
-          ],
-          [
-            -1.5048,
+            -1.49,
             38.56
           ],
           [
-            -1.5046,
-            38.565
+            -1.4914,
+            38.5566
           ],
           [
-            -1.5042,
-            38.57
+            -1.4929,
+            38.5533
           ],
           [
-            -1.5038,
-            38.575
+            -1.4945,
+            38.55
           ],
           [
-            -1.5032,
-            38.58
+            -1.4961,
+            38.5467
           ],
           [
-            -1.5025,
-            38.585
+            -1.4978,
+            38.5435
           ],
           [
-            -1.5018,
-            38.59
+            -1.4995,
+            38.5403
           ],
           [
-            -1.501,
-            38.595
+            -1.5013,
+            38.5372
           ],
           [
-            -1.5,
-            38.6
+            -1.5031,
+            38.5341
+          ],
+          [
+            -1.505,
+            38.531
+          ],
+          [
+            -1.507,
+            38.528
+          ],
+          [
+            -1.509,
+            38.525
+          ],
+          [
+            -1.5111,
+            38.5221
+          ],
+          [
+            -1.5133,
+            38.5192
+          ],
+          [
+            -1.5155,
+            38.5163
+          ],
+          [
+            -1.5178,
+            38.5135
+          ],
+          [
+            -1.5201,
+            38.5107
+          ],
+          [
+            -1.5225,
+            38.508
+          ],
+          [
+            -1.5249,
+            38.5053
+          ],
+          [
+            -1.5274,
+            38.5026
+          ],
+          [
+            -1.53,
+            38.5
           ]
         ]
       },
@@ -10376,88 +10438,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            -1.5,
-            38.6
+            -1.53,
+            38.5
           ],
           [
-            -1.5097,
-            38.576
+            -1.5649,
+            38.4682
           ],
           [
-            -1.5199,
-            38.5524
+            -1.6004,
+            38.4376
           ],
           [
-            -1.5307,
-            38.5293
+            -1.6365,
+            38.4081
           ],
           [
-            -1.5421,
-            38.5066
+            -1.6732,
+            38.3797
           ],
           [
-            -1.554,
-            38.4843
+            -1.7104,
+            38.3525
           ],
           [
-            -1.5665,
-            38.4624
+            -1.7483,
+            38.3264
           ],
           [
-            -1.5795,
-            38.4409
+            -1.7867,
+            38.3014
           ],
           [
-            -1.5931,
-            38.4198
+            -1.8258,
+            38.2776
           ],
           [
-            -1.6073,
-            38.3992
+            -1.8654,
+            38.2549
           ],
           [
-            -1.622,
-            38.379
+            -1.9056,
+            38.2333
           ],
           [
-            -1.6373,
-            38.3592
+            -1.9464,
+            38.2129
           ],
           [
-            -1.6531,
-            38.3398
+            -1.9878,
+            38.1936
           ],
           [
-            -1.6695,
-            38.3209
+            -2.0297,
+            38.1754
           ],
           [
-            -1.6865,
-            38.3024
+            -2.0723,
+            38.1584
           ],
           [
-            -1.704,
-            38.2842
+            -2.1154,
+            38.1425
           ],
           [
-            -1.7221,
-            38.2666
+            -2.1592,
+            38.1277
           ],
           [
-            -1.7407,
-            38.2493
+            -2.2035,
+            38.1141
           ],
           [
-            -1.7599,
-            38.2324
+            -2.2484,
+            38.1016
           ],
           [
-            -1.7797,
-            38.216
+            -2.2939,
+            38.0902
           ],
           [
-            -1.8,
-            38.2
+            -2.34,
+            38.08
           ]
         ]
       },
@@ -10496,88 +10558,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            -1.8,
-            38.2
+            -2.34,
+            38.08
           ],
           [
-            -0.9599,
-            37.9294
+            -1.4704,
+            37.8058
           ],
           [
-            -0.1203,
-            37.6889
+            -0.6016,
+            37.5626
           ],
           [
-            0.7188,
-            37.4785
+            0.2665,
+            37.3505
           ],
           [
-            1.5573,
-            37.2981
+            1.1339,
+            37.1694
           ],
           [
-            2.3952,
-            37.1478
+            2.0005,
+            37.0194
           ],
           [
-            3.2327,
-            37.0275
+            2.8664,
+            36.9004
           ],
           [
-            4.0696,
-            36.9373
+            3.7315,
+            36.8125
           ],
           [
-            4.9059,
-            36.8771
+            4.5959,
+            36.7556
           ],
           [
-            5.7417,
-            36.847
+            5.4595,
+            36.7298
           ],
           [
-            6.577,
-            36.847
+            6.3224,
+            36.735
           ],
           [
-            7.4117,
-            36.877
+            7.1845,
+            36.7713
           ],
           [
-            8.2459,
-            36.9371
+            8.0459,
+            36.8386
           ],
           [
-            9.0796,
-            37.0273
+            8.9065,
+            36.937
           ],
           [
-            9.9127,
-            37.1475
+            9.7664,
+            37.0664
           ],
           [
-            10.7452,
-            37.2978
+            10.6255,
+            37.2269
           ],
           [
-            11.5773,
-            37.4781
+            11.4839,
+            37.4184
           ],
           [
-            12.4088,
-            37.6885
+            12.3415,
+            37.641
           ],
           [
-            13.2397,
-            37.9289
+            13.1984,
+            37.8946
           ],
           [
-            14.0701,
-            38.1994
+            14.0546,
+            38.1793
           ],
           [
-            14.9,
-            38.5
+            14.91,
+            38.495
           ]
         ]
       },
@@ -10616,84 +10678,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            14.9,
-            38.5
-          ],
-          [
-            14.9007,
-            38.5006
-          ],
-          [
-            14.9013,
-            38.5013
-          ],
-          [
-            14.902,
-            38.5019
-          ],
-          [
-            14.9027,
-            38.5025
-          ],
-          [
-            14.9034,
-            38.5031
-          ],
-          [
-            14.9041,
-            38.5036
-          ],
-          [
-            14.9048,
-            38.5042
-          ],
-          [
-            14.9055,
-            38.5047
-          ],
-          [
-            14.9063,
-            38.5052
-          ],
-          [
-            14.907,
-            38.5058
-          ],
-          [
-            14.9078,
-            38.5062
-          ],
-          [
-            14.9085,
-            38.5067
-          ],
-          [
-            14.9093,
-            38.5072
+            14.91,
+            38.495
           ],
           [
             14.9101,
-            38.5076
+            38.4958
+          ],
+          [
+            14.9102,
+            38.4966
+          ],
+          [
+            14.9104,
+            38.4974
+          ],
+          [
+            14.9105,
+            38.4982
+          ],
+          [
+            14.9107,
+            38.4989
           ],
           [
             14.9109,
-            38.5081
+            38.4997
           ],
           [
-            14.9117,
-            38.5085
+            14.9111,
+            38.5005
           ],
           [
-            14.9125,
-            38.5089
+            14.9113,
+            38.5012
           ],
           [
-            14.9133,
-            38.5093
+            14.9115,
+            38.502
+          ],
+          [
+            14.9118,
+            38.5028
+          ],
+          [
+            14.912,
+            38.5035
+          ],
+          [
+            14.9123,
+            38.5042
+          ],
+          [
+            14.9126,
+            38.505
+          ],
+          [
+            14.9129,
+            38.5057
+          ],
+          [
+            14.9132,
+            38.5064
+          ],
+          [
+            14.9135,
+            38.5072
+          ],
+          [
+            14.9139,
+            38.5079
           ],
           [
             14.9142,
-            38.5096
+            38.5086
+          ],
+          [
+            14.9146,
+            38.5093
           ],
           [
             14.915,
@@ -10860,84 +10922,84 @@ window.__ATLAS_DATA__ = {
             38.352
           ],
           [
-            20.4468,
+            20.4474,
             38.2373
           ],
           [
-            20.1519,
-            38.1355
+            20.1531,
+            38.1354
           ],
           [
-            19.8574,
-            38.0465
+            19.8592,
+            38.0463
           ],
           [
-            19.5632,
-            37.9703
+            19.5655,
+            37.97
           ],
           [
-            19.2693,
-            37.907
+            19.2722,
+            37.9066
           ],
           [
-            18.9757,
-            37.8566
+            18.9792,
+            37.856
           ],
           [
-            18.6825,
-            37.819
+            18.6865,
+            37.8183
           ],
           [
-            18.3896,
-            37.7943
+            18.3941,
+            37.7933
           ],
           [
-            18.097,
-            37.7824
+            18.102,
+            37.7812
           ],
           [
-            17.8047,
-            37.7834
+            17.8103,
+            37.782
           ],
           [
-            17.5128,
-            37.7972
+            17.5188,
+            37.7955
           ],
           [
-            17.2212,
-            37.8239
+            17.2277,
+            37.8219
           ],
           [
-            16.9299,
-            37.8634
+            16.9369,
+            37.8612
           ],
           [
-            16.6389,
-            37.9158
+            16.6464,
+            37.9132
           ],
           [
-            16.3483,
-            37.981
+            16.3562,
+            37.9781
           ],
           [
-            16.058,
-            38.0591
+            16.0663,
+            38.0558
           ],
           [
-            15.768,
-            38.1501
+            15.7768,
+            38.1464
           ],
           [
-            15.4783,
-            38.2539
+            15.4875,
+            38.2498
           ],
           [
-            15.189,
-            38.3705
+            15.1986,
+            38.366
           ],
           [
-            14.9,
-            38.5
+            14.91,
+            38.495
           ]
         ]
       },
@@ -10976,84 +11038,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            14.9,
-            38.5
-          ],
-          [
-            14.9007,
-            38.5006
-          ],
-          [
-            14.9013,
-            38.5013
-          ],
-          [
-            14.902,
-            38.5019
-          ],
-          [
-            14.9027,
-            38.5025
-          ],
-          [
-            14.9034,
-            38.5031
-          ],
-          [
-            14.9041,
-            38.5036
-          ],
-          [
-            14.9048,
-            38.5042
-          ],
-          [
-            14.9055,
-            38.5047
-          ],
-          [
-            14.9063,
-            38.5052
-          ],
-          [
-            14.907,
-            38.5058
-          ],
-          [
-            14.9078,
-            38.5062
-          ],
-          [
-            14.9085,
-            38.5067
-          ],
-          [
-            14.9093,
-            38.5072
+            14.91,
+            38.495
           ],
           [
             14.9101,
-            38.5076
+            38.4958
+          ],
+          [
+            14.9102,
+            38.4966
+          ],
+          [
+            14.9104,
+            38.4974
+          ],
+          [
+            14.9105,
+            38.4982
+          ],
+          [
+            14.9107,
+            38.4989
           ],
           [
             14.9109,
-            38.5081
+            38.4997
           ],
           [
-            14.9117,
-            38.5085
+            14.9111,
+            38.5005
           ],
           [
-            14.9125,
-            38.5089
+            14.9113,
+            38.5012
           ],
           [
-            14.9133,
-            38.5093
+            14.9115,
+            38.502
+          ],
+          [
+            14.9118,
+            38.5028
+          ],
+          [
+            14.912,
+            38.5035
+          ],
+          [
+            14.9123,
+            38.5042
+          ],
+          [
+            14.9126,
+            38.505
+          ],
+          [
+            14.9129,
+            38.5057
+          ],
+          [
+            14.9132,
+            38.5064
+          ],
+          [
+            14.9135,
+            38.5072
+          ],
+          [
+            14.9139,
+            38.5079
           ],
           [
             14.9142,
-            38.5096
+            38.5086
+          ],
+          [
+            14.9146,
+            38.5093
           ],
           [
             14.915,
@@ -11100,84 +11162,84 @@ window.__ATLAS_DATA__ = {
             38.51
           ],
           [
-            14.2067,
-            38.1691
+            14.2076,
+            38.1786
           ],
           [
-            13.4947,
-            37.8519
+            13.4968,
+            37.8709
           ],
           [
-            12.7791,
-            37.5585
+            12.7827,
+            37.5869
           ],
           [
-            12.0598,
-            37.2889
+            12.0651,
+            37.3265
           ],
           [
-            11.3367,
-            37.0431
+            11.344,
+            37.0898
           ],
           [
-            10.6101,
-            36.8211
+            10.6196,
+            36.8768
           ],
           [
-            9.8797,
-            36.6228
+            9.8918,
+            36.6874
           ],
           [
-            9.1456,
-            36.4484
+            9.1606,
+            36.5217
           ],
           [
-            8.4079,
-            36.2977
+            8.4259,
+            36.3797
           ],
           [
-            7.6665,
-            36.1708
+            7.6879,
+            36.2614
           ],
           [
-            6.9214,
-            36.0677
+            6.9464,
+            36.1667
           ],
           [
-            6.1726,
-            35.9884
+            6.2016,
+            36.0957
           ],
           [
-            5.4202,
-            35.9328
+            5.4533,
+            36.0484
           ],
           [
-            4.6641,
-            35.9011
+            4.7016,
+            36.0248
           ],
           [
-            3.9042,
-            35.8931
+            3.9465,
+            36.0248
           ],
           [
-            3.1408,
-            35.9089
+            3.1881,
+            36.0485
           ],
           [
-            2.3736,
-            35.9485
+            2.4262,
+            36.0959
           ],
           [
-            1.6027,
-            36.0119
+            1.6608,
+            36.1669
           ],
           [
-            0.8282,
-            36.0991
+            0.8921,
+            36.2616
           ],
           [
-            0.05,
-            36.21
+            0.12,
+            36.38
           ]
         ]
       },
@@ -11188,8 +11250,8 @@ window.__ATLAS_DATA__ = {
         "routeTrack": "main",
         "fromLocationId": 108,
         "fromLabel": "Home of Aeolus (Second Visit)",
-        "toLocationId": 66,
-        "toLabel": "Telepylus",
+        "toLocationId": 68,
+        "toLabel": "Land of the Laestrygonians",
         "seaPassageLocationId": null,
         "chronologicalOrder": 13,
         "chronologicalPhase": 2,
@@ -11203,7 +11265,7 @@ window.__ATLAS_DATA__ = {
         "curvature": 0.16,
         "direction": null,
         "windDirection": null,
-        "navigationSummary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+        "navigationSummary": "Six days of rowing after expulsion from Aeolia to the Land of the Laestrygonians.",
         "citationKeys": [
           "10.80-132"
         ]
@@ -11216,88 +11278,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            0.05,
-            36.21
+            0.12,
+            36.38
           ],
           [
-            0.0526,
-            36.21
+            0.1272,
+            36.3586
           ],
           [
-            0.0552,
-            36.2099
+            0.1339,
+            36.3371
           ],
           [
-            0.0578,
-            36.2098
+            0.1402,
+            36.3155
           ],
           [
-            0.0603,
-            36.2096
+            0.1461,
+            36.2939
           ],
           [
-            0.0629,
-            36.2094
+            0.1515,
+            36.2722
           ],
           [
-            0.0654,
-            36.2091
+            0.1565,
+            36.2505
           ],
           [
-            0.068,
-            36.2088
+            0.161,
+            36.2287
           ],
           [
-            0.0705,
-            36.2084
+            0.1651,
+            36.2069
           ],
           [
-            0.073,
-            36.208
+            0.1688,
+            36.185
           ],
           [
-            0.0755,
-            36.2075
+            0.172,
+            36.163
           ],
           [
-            0.078,
-            36.207
+            0.1748,
+            36.141
           ],
           [
-            0.0805,
-            36.2064
+            0.1771,
+            36.1189
           ],
           [
-            0.083,
-            36.2058
+            0.179,
+            36.0967
           ],
           [
-            0.0854,
-            36.2051
+            0.1805,
+            36.0745
           ],
           [
-            0.0879,
-            36.2044
+            0.1815,
+            36.0522
           ],
           [
-            0.0903,
-            36.2036
+            0.1821,
+            36.0299
           ],
           [
-            0.0928,
-            36.2028
+            0.1822,
+            36.0075
           ],
           [
-            0.0952,
-            36.2019
+            0.1819,
+            35.9851
           ],
           [
-            0.0976,
-            36.201
+            0.1812,
+            35.9626
           ],
           [
-            0.1,
-            36.2
+            0.18,
+            35.94
           ]
         ]
       },
@@ -11306,8 +11368,8 @@ window.__ATLAS_DATA__ = {
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
-        "fromLocationId": 66,
-        "fromLabel": "Telepylus",
+        "fromLocationId": 68,
+        "fromLabel": "Land of the Laestrygonians",
         "toLocationId": 67,
         "toLabel": "Laestrygonian Harbor",
         "seaPassageLocationId": null,
@@ -11336,88 +11398,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            0.1,
+            0.18,
+            35.94
+          ],
+          [
+            0.1715,
+            35.9519
+          ],
+          [
+            0.1633,
+            35.9638
+          ],
+          [
+            0.1554,
+            35.9759
+          ],
+          [
+            0.1477,
+            35.9882
+          ],
+          [
+            0.1402,
+            36.0005
+          ],
+          [
+            0.1331,
+            36.013
+          ],
+          [
+            0.1262,
+            36.0255
+          ],
+          [
+            0.1195,
+            36.0382
+          ],
+          [
+            0.1131,
+            36.0511
+          ],
+          [
+            0.107,
+            36.064
+          ],
+          [
+            0.1011,
+            36.0771
+          ],
+          [
+            0.0955,
+            36.0902
+          ],
+          [
+            0.0902,
+            36.1035
+          ],
+          [
+            0.0851,
+            36.117
+          ],
+          [
+            0.0802,
+            36.1305
+          ],
+          [
+            0.0757,
+            36.1442
+          ],
+          [
+            0.0714,
+            36.1579
+          ],
+          [
+            0.0673,
+            36.1718
+          ],
+          [
+            0.0635,
+            36.1859
+          ],
+          [
+            0.06,
             36.2
-          ],
-          [
-            0.1031,
-            36.211
-          ],
-          [
-            0.1064,
-            36.2218
-          ],
-          [
-            0.1099,
-            36.2326
-          ],
-          [
-            0.1136,
-            36.2432
-          ],
-          [
-            0.1175,
-            36.2537
-          ],
-          [
-            0.1216,
-            36.2642
-          ],
-          [
-            0.1259,
-            36.2746
-          ],
-          [
-            0.1304,
-            36.2848
-          ],
-          [
-            0.1351,
-            36.295
-          ],
-          [
-            0.14,
-            36.305
-          ],
-          [
-            0.1451,
-            36.3149
-          ],
-          [
-            0.1504,
-            36.3248
-          ],
-          [
-            0.1559,
-            36.3345
-          ],
-          [
-            0.1616,
-            36.3442
-          ],
-          [
-            0.1675,
-            36.3537
-          ],
-          [
-            0.1736,
-            36.3632
-          ],
-          [
-            0.1799,
-            36.3725
-          ],
-          [
-            0.1864,
-            36.3818
-          ],
-          [
-            0.1931,
-            36.391
-          ],
-          [
-            0.2,
-            36.4
           ]
         ]
       },
@@ -11428,8 +11490,8 @@ window.__ATLAS_DATA__ = {
         "routeTrack": "main",
         "fromLocationId": 67,
         "fromLabel": "Laestrygonian Harbor",
-        "toLocationId": 68,
-        "toLabel": "Land of the Laestrygonians",
+        "toLocationId": 66,
+        "toLabel": "Telepylus",
         "seaPassageLocationId": null,
         "chronologicalOrder": 15,
         "chronologicalPhase": 2,
@@ -11443,7 +11505,7 @@ window.__ATLAS_DATA__ = {
         "curvature": 0.1,
         "direction": null,
         "windDirection": null,
-        "navigationSummary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+        "navigationSummary": "Scouts climb to Telepylus and encounter giant King Antiphates before the fleet is crushed.",
         "citationKeys": [
           "10.106-132"
         ]
@@ -11456,88 +11518,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            0.2,
-            36.4
+            0.06,
+            36.2
           ],
           [
-            0.6231,
-            36.031
+            0.4966,
+            35.8466
           ],
           [
-            1.0533,
-            35.6778
+            0.9396,
+            35.5092
           ],
           [
-            1.4905,
-            35.3402
+            1.3892,
+            35.1876
           ],
           [
-            1.9347,
-            35.0182
+            1.8452,
+            34.882
           ],
           [
-            2.386,
-            34.712
+            2.3076,
+            34.5924
           ],
           [
-            2.8443,
-            34.4214
+            2.7765,
+            34.3187
           ],
           [
-            3.3097,
-            34.1466
+            3.2519,
+            34.0609
           ],
           [
-            3.7821,
-            33.8874
+            3.7337,
+            33.8191
           ],
           [
-            4.2615,
-            33.6438
+            4.222,
+            33.5932
           ],
           [
-            4.748,
-            33.416
+            4.7168,
+            33.3832
           ],
           [
-            5.2415,
-            33.2038
+            5.218,
+            33.1892
           ],
           [
-            5.7421,
-            33.0074
+            5.7257,
+            33.0111
           ],
           [
-            6.2497,
-            32.8266
+            6.2399,
+            32.8489
           ],
           [
-            6.7643,
-            32.6614
+            6.7605,
+            32.7027
           ],
           [
-            7.286,
-            32.512
+            7.2876,
+            32.5724
           ],
           [
-            7.8147,
-            32.3782
+            7.8212,
+            32.458
           ],
           [
-            8.3505,
-            32.2602
+            8.3612,
+            32.3596
           ],
           [
-            8.8933,
-            32.1578
+            8.9076,
+            32.2772
           ],
           [
-            9.4431,
-            32.071
+            9.4606,
+            32.2106
           ],
           [
-            10,
-            32
+            10.02,
+            32.16
           ]
         ]
       },
@@ -11546,8 +11608,8 @@ window.__ATLAS_DATA__ = {
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
-        "fromLocationId": 68,
-        "fromLabel": "Land of the Laestrygonians",
+        "fromLocationId": 66,
+        "fromLabel": "Telepylus",
         "toLocationId": 69,
         "toLabel": "Aeaea",
         "seaPassageLocationId": null,
@@ -11576,88 +11638,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            10,
-            32
+            10.02,
+            32.16
           ],
           [
-            10.0011,
-            32.0012
+            10.0164,
+            32.1624
           ],
           [
-            10.0021,
-            32.0025
+            10.0129,
+            32.1649
           ],
           [
-            10.0032,
-            32.0036
+            10.0095,
+            32.1675
           ],
           [
-            10.0044,
-            32.0048
+            10.0061,
+            32.1701
           ],
           [
-            10.0055,
-            32.0059
+            10.0028,
+            32.1727
           ],
           [
-            10.0067,
-            32.007
+            9.9995,
+            32.1755
           ],
           [
-            10.0078,
-            32.0081
+            9.9963,
+            32.1783
           ],
           [
-            10.009,
-            32.0092
+            9.9931,
+            32.1811
           ],
           [
-            10.0103,
-            32.0102
+            9.99,
+            32.184
           ],
           [
-            10.0115,
-            32.0113
+            9.987,
+            32.187
           ],
           [
-            10.0128,
-            32.0122
+            9.984,
+            32.19
           ],
           [
-            10.014,
-            32.0132
+            9.9811,
+            32.1931
           ],
           [
-            10.0153,
-            32.0141
+            9.9783,
+            32.1963
           ],
           [
-            10.0167,
-            32.015
+            9.9755,
+            32.1995
           ],
           [
-            10.018,
-            32.0159
+            9.9728,
+            32.2028
           ],
           [
-            10.0194,
-            32.0168
+            9.9701,
+            32.2061
           ],
           [
-            10.0207,
-            32.0176
+            9.9675,
+            32.2095
           ],
           [
-            10.0221,
-            32.0184
+            9.9649,
+            32.2129
           ],
           [
-            10.0236,
-            32.0192
+            9.9624,
+            32.2164
           ],
           [
-            10.025,
-            32.02
+            9.96,
+            32.22
           ]
         ]
       },
@@ -11696,84 +11758,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            10.025,
-            32.02
+            9.96,
+            32.22
           ],
           [
-            9.649,
-            30.8292
+            9.5907,
+            31.0203
           ],
           [
-            9.2387,
-            29.6636
+            9.1867,
+            29.8457
           ],
           [
-            8.7943,
-            28.5233
+            8.7482,
+            28.6962
           ],
           [
-            8.3156,
-            27.4082
+            8.2751,
+            27.5719
           ],
           [
-            7.8026,
-            26.3183
+            7.7674,
+            26.4727
           ],
           [
-            7.2554,
-            25.2537
+            7.225,
+            25.3986
           ],
           [
-            6.674,
-            24.2144
+            6.6481,
+            24.3497
           ],
           [
-            6.0583,
-            23.2002
+            6.0366,
+            23.3259
           ],
           [
-            5.4084,
-            22.2114
+            5.3905,
+            22.3272
           ],
           [
-            4.7243,
-            21.2478
+            4.7098,
+            21.3536
           ],
           [
-            4.0059,
-            20.3094
+            3.9945,
+            20.4052
           ],
           [
-            3.2533,
-            19.3962
+            3.2446,
+            19.4819
           ],
           [
-            2.4665,
-            18.5084
+            2.4601,
+            18.5837
           ],
           [
-            1.6454,
-            17.6457
+            1.641,
+            17.7106
           ],
           [
-            0.7901,
-            16.8083
+            0.7874,
+            16.8627
           ],
           [
-            -0.0994,
-            15.9962
+            -0.1009,
+            16.0399
           ],
           [
-            -1.0232,
-            15.2093
+            -1.0238,
+            15.2422
           ],
           [
             -1.9813,
-            14.4476
+            14.4697
           ],
           [
-            -2.9735,
-            13.7112
+            -2.9733,
+            13.7223
           ],
           [
             -4,
@@ -12660,84 +12722,84 @@ window.__ATLAS_DATA__ = {
             10
           ],
           [
-            0.9598,
-            10.891
+            0.9641,
+            10.8986
           ],
           [
-            1.8712,
-            11.804
+            1.8795,
+            11.8192
           ],
           [
-            2.7342,
-            12.739
+            2.7462,
+            12.7619
           ],
           [
-            3.5488,
-            13.696
+            3.5641,
+            13.7266
           ],
           [
-            4.315,
-            14.675
+            4.3332,
+            14.7134
           ],
           [
-            5.0328,
-            15.676
+            5.0536,
+            15.7222
           ],
           [
-            5.7022,
-            16.699
+            5.7252,
+            16.753
           ],
           [
-            6.3232,
-            17.744
+            6.3481,
+            17.8059
           ],
           [
-            6.8958,
-            18.811
+            6.9222,
+            18.8808
           ],
           [
-            7.42,
-            19.9
+            7.4476,
+            19.9778
           ],
           [
-            7.8958,
-            21.011
+            7.9242,
+            21.0968
           ],
           [
-            8.3232,
-            22.144
+            8.3521,
+            22.2379
           ],
           [
-            8.7022,
-            23.299
+            8.7312,
+            23.401
           ],
           [
-            9.0328,
-            24.476
+            9.0616,
+            24.5862
           ],
           [
-            9.315,
-            25.675
+            9.3432,
+            25.7933
           ],
           [
-            9.5488,
-            26.896
+            9.5761,
+            27.0226
           ],
           [
-            9.7342,
-            28.139
+            9.7602,
+            28.2739
           ],
           [
-            9.8712,
-            29.404
+            9.8955,
+            29.5472
           ],
           [
-            9.9598,
-            30.691
+            9.9821,
+            30.8426
           ],
           [
-            10,
-            32
+            10.02,
+            32.16
           ]
         ]
       },
@@ -12776,84 +12838,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            10,
-            32
+            10.02,
+            32.16
           ],
           [
-            9.8304,
-            31.8392
+            9.8518,
+            31.9909
           ],
           [
-            9.6576,
-            31.6848
+            9.6802,
+            31.8282
           ],
           [
-            9.4816,
-            31.5368
+            9.5051,
+            31.672
           ],
           [
-            9.3024,
-            31.3952
+            9.3265999999999991,
+            31.5222
           ],
           [
-            9.12,
-            31.26
+            9.1446,
+            31.3788
           ],
           [
-            8.9344,
-            31.1312
+            8.9592,
+            31.2419
           ],
           [
-            8.7456,
-            31.0088
+            8.7702,
+            31.1113
           ],
           [
-            8.5536,
-            30.8928
+            8.5779,
+            30.9873
           ],
           [
-            8.3584,
-            30.7832
+            8.3821,
+            30.8696
           ],
           [
-            8.16,
-            30.68
+            8.1828,
+            30.7584
           ],
           [
-            7.9584,
-            30.5832
+            7.9801,
+            30.6536
           ],
           [
-            7.7536,
-            30.4928
+            7.7739,
+            30.5553
           ],
           [
-            7.5456,
-            30.4088
+            7.5642,
+            30.4633
           ],
           [
-            7.3344,
-            30.3312
+            7.3512,
+            30.3779
           ],
           [
-            7.12,
-            30.26
+            7.1346,
+            30.2988
           ],
           [
-            6.9024,
-            30.1952
+            6.9146,
+            30.2262
           ],
           [
-            6.6816,
-            30.1368
+            6.6911,
+            30.16
           ],
           [
-            6.4576,
-            30.0848
+            6.4642,
+            30.1002
           ],
           [
-            6.2304,
-            30.0392
+            6.2338,
+            30.0469
           ],
           [
             6,
@@ -12900,84 +12962,84 @@ window.__ATLAS_DATA__ = {
             30
           ],
           [
-            6.1133,
-            29.9766
+            6.1072,
+            29.9835
           ],
           [
-            6.2252,
-            29.9504
+            6.2132,
+            29.9644
           ],
           [
-            6.3357,
-            29.9214
+            6.318,
+            29.9425
           ],
           [
-            6.4448,
-            29.8896
+            6.4216,
+            29.918
           ],
           [
-            6.5525,
-            29.855
+            6.5241,
+            29.8908
           ],
           [
-            6.6588,
-            29.8176
+            6.6254,
+            29.8609
           ],
           [
-            6.7637,
-            29.7774
+            6.7255,
+            29.8283
           ],
           [
-            6.8672,
-            29.7344
+            6.8244,
+            29.793
           ],
           [
-            6.9693,
-            29.6886
+            6.9222,
+            29.7551
           ],
           [
-            7.07,
-            29.64
+            7.0188,
+            29.7144
           ],
           [
-            7.1693,
-            29.5886
+            7.1142,
+            29.6711
           ],
           [
-            7.2672,
-            29.5344
+            7.2084,
+            29.625
           ],
           [
-            7.3637,
-            29.4774
+            7.3015,
+            29.5763
           ],
           [
-            7.4588,
-            29.4176
+            7.3934,
+            29.5249
           ],
           [
-            7.5525,
-            29.355
+            7.4841,
+            29.4708
           ],
           [
-            7.6448,
-            29.2896
+            7.5736,
+            29.414
           ],
           [
-            7.7357,
-            29.2214
+            7.662,
+            29.3545
           ],
           [
-            7.8252,
-            29.1504
+            7.7492,
+            29.2924
           ],
           [
-            7.9133,
-            29.0766
+            7.8352,
+            29.2275
           ],
           [
-            8,
-            29
+            7.92,
+            29.16
           ]
         ]
       },
@@ -13016,88 +13078,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            8,
-            29
-          ],
-          [
-            7.9981,
-            29.01
-          ],
-          [
-            7.9964,
-            29.02
-          ],
-          [
-            7.9949,
-            29.03
-          ],
-          [
-            7.9936,
-            29.04
-          ],
-          [
-            7.9925,
-            29.05
-          ],
-          [
-            7.9916,
-            29.06
-          ],
-          [
-            7.9909,
-            29.07
-          ],
-          [
-            7.9904,
-            29.08
-          ],
-          [
-            7.9901,
-            29.09
-          ],
-          [
-            7.99,
-            29.1
-          ],
-          [
-            7.9901,
-            29.11
-          ],
-          [
-            7.9904,
-            29.12
-          ],
-          [
-            7.9909,
-            29.13
-          ],
-          [
-            7.9916,
-            29.14
-          ],
-          [
-            7.9925,
-            29.15
-          ],
-          [
-            7.9936,
+            7.92,
             29.16
           ],
           [
-            7.9949,
-            29.17
+            7.9215,
+            29.1686
           ],
           [
-            7.9964,
-            29.18
+            7.9231,
+            29.1771
           ],
           [
-            7.9981,
-            29.19
+            7.9249,
+            29.1855
           ],
           [
-            8,
-            29.2
+            7.9269,
+            29.1939
+          ],
+          [
+            7.929,
+            29.2022
+          ],
+          [
+            7.9313,
+            29.2105
+          ],
+          [
+            7.9337,
+            29.2187
+          ],
+          [
+            7.9363,
+            29.2269
+          ],
+          [
+            7.9391,
+            29.235
+          ],
+          [
+            7.942,
+            29.243
+          ],
+          [
+            7.9451,
+            29.251
+          ],
+          [
+            7.9483,
+            29.2589
+          ],
+          [
+            7.9517,
+            29.2667
+          ],
+          [
+            7.9553,
+            29.2745
+          ],
+          [
+            7.959,
+            29.2822
+          ],
+          [
+            7.9629,
+            29.2899
+          ],
+          [
+            7.9669,
+            29.2975
+          ],
+          [
+            7.9711,
+            29.3051
+          ],
+          [
+            7.9755,
+            29.3126
+          ],
+          [
+            7.98,
+            29.32
           ]
         ]
       },
@@ -13136,88 +13198,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            8,
-            29.2
+            7.98,
+            29.32
           ],
           [
-            8.0062,
-            29.1781
+            7.9828,
+            29.2967
           ],
           [
-            8.0128,
-            29.1564
+            7.9861,
+            29.2735
           ],
           [
-            8.0198,
-            29.1349
+            7.9898,
+            29.2504
           ],
           [
-            8.0272,
-            29.1136
+            7.9939,
+            29.2275
           ],
           [
-            8.035,
-            29.0925
+            7.9985,
+            29.2048
           ],
           [
-            8.0432,
-            29.0716
+            8.0035,
+            29.1821
           ],
           [
-            8.0518,
-            29.0509
+            8.009,
+            29.1596
           ],
           [
-            8.0608,
-            29.0304
+            8.0149,
+            29.1373
           ],
           [
-            8.0702,
-            29.0101
+            8.0212,
+            29.1151
           ],
           [
-            8.08,
-            28.99
+            8.028,
+            29.093
           ],
           [
-            8.0902,
-            28.9701
+            8.0352,
+            29.0711
           ],
           [
-            8.1008,
-            28.9504
+            8.0429,
+            29.0493
           ],
           [
-            8.1118,
-            28.9309
+            8.051,
+            29.0276
           ],
           [
-            8.1232,
-            28.9116
+            8.0595,
+            29.0061
           ],
           [
-            8.135,
-            28.8925
+            8.0685,
+            28.9848
           ],
           [
-            8.1472,
-            28.8736
+            8.0779,
+            28.9635
           ],
           [
-            8.1598,
-            28.8549
+            8.0878,
+            28.9424
           ],
           [
-            8.1728,
-            28.8364
+            8.0981,
+            28.9215
           ],
           [
-            8.1862,
-            28.8181
+            8.1088,
+            28.9007
           ],
           [
-            8.2,
-            28.8
+            8.12,
+            28.88
           ]
         ]
       },
@@ -13256,84 +13318,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            8.2,
-            28.8
+            8.12,
+            28.88
           ],
           [
-            8.4399,
-            28.8893
+            8.3652,
+            28.9665
           ],
           [
-            8.6804,
-            28.9708
+            8.6107,
+            29.0451
           ],
           [
-            8.9213,
-            29.0445
+            8.8565,
+            29.1158
           ],
           [
-            9.1626,
-            29.1104
+            9.1027,
+            29.1785
           ],
           [
-            9.4045,
-            29.1684
+            9.3493,
+            29.2332
           ],
           [
-            9.6468,
-            29.2186
+            9.5962,
+            29.28
           ],
           [
-            9.8897,
-            29.261
+            9.8435,
+            29.3188
           ],
           [
-            10.133,
-            29.2956
+            10.0911,
+            29.3497
           ],
           [
-            10.3767,
-            29.3223
+            10.3391,
+            29.3726
           ],
           [
-            10.621,
-            29.3412
+            10.5874,
+            29.3876
           ],
           [
-            10.8657,
-            29.3523
+            10.8361,
+            29.3946
           ],
           [
-            11.111,
-            29.3556
+            11.0851,
+            29.3937
           ],
           [
-            11.3567,
-            29.351
+            11.3345,
+            29.3848
           ],
           [
-            11.6028,
-            29.3386
+            11.5842,
+            29.368
           ],
           [
-            11.8495,
-            29.3184
+            11.8343,
+            29.3432
           ],
           [
-            12.0966,
-            29.2904
+            12.0847,
+            29.3105
           ],
           [
-            12.3443,
-            29.2545
+            12.3355,
+            29.2698
           ],
           [
-            12.5924,
-            29.2108
+            12.5867,
+            29.2211
           ],
           [
-            12.8409,
-            29.1593
+            12.8382,
+            29.1645
           ],
           [
             13.09,
@@ -13380,84 +13442,84 @@ window.__ATLAS_DATA__ = {
             29.1
           ],
           [
-            13.0846,
+            13.0654,
             29.1041
           ],
           [
-            13.0792,
-            29.1084
+            13.0409,
+            29.1087
           ],
           [
-            13.074,
-            29.1127
+            13.0167,
+            29.1138
           ],
           [
-            13.0688,
-            29.1171
+            12.9926,
+            29.1193
           ],
           [
-            13.0638,
-            29.1216
+            12.9686,
+            29.1252
           ],
           [
-            13.0588,
-            29.1262
+            12.9449,
+            29.1317
           ],
           [
-            13.0539,
-            29.1309
+            12.9213,
+            29.1386
           ],
           [
-            13.0492,
-            29.1357
+            12.8978,
+            29.1459
           ],
           [
-            13.0446,
-            29.1405
+            12.8746,
+            29.1537
           ],
           [
-            13.04,
-            29.1455
+            12.8515,
+            29.162
           ],
           [
-            13.0356,
-            29.1505
+            12.8286,
+            29.1707
           ],
           [
-            13.0312,
-            29.1557
+            12.8058,
+            29.1799
           ],
           [
-            13.027,
-            29.1609
+            12.7833,
+            29.1896
           ],
           [
-            13.0228,
-            29.1662
+            12.7609,
+            29.1997
           ],
           [
-            13.0188,
-            29.1716
+            12.7386,
+            29.2102
           ],
           [
-            13.0148,
-            29.1771
+            12.7166,
+            29.2213
           ],
           [
-            13.0109,
-            29.1827
+            12.6947,
+            29.2328
           ],
           [
-            13.0072,
-            29.1884
+            12.6729,
+            29.2447
           ],
           [
-            13.0036,
-            29.1941
+            12.6514,
+            29.2571
           ],
           [
-            13,
-            29.2
+            12.63,
+            29.27
           ]
         ]
       },
@@ -13496,88 +13558,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            13,
-            29.2
-          ],
-          [
-            12.9981,
-            29.21
-          ],
-          [
-            12.9964,
-            29.22
-          ],
-          [
-            12.9949,
-            29.23
-          ],
-          [
-            12.9936,
-            29.24
-          ],
-          [
-            12.9925,
-            29.25
-          ],
-          [
-            12.9916,
-            29.26
-          ],
-          [
-            12.9909,
+            12.63,
             29.27
           ],
           [
-            12.9904,
-            29.28
+            12.658,
+            29.2727
           ],
           [
-            12.9901,
-            29.29
+            12.6859,
+            29.2749
           ],
           [
-            12.99,
-            29.3
+            12.7138,
+            29.2765
           ],
           [
-            12.9901,
-            29.31
+            12.7416,
+            29.2776
           ],
           [
-            12.9904,
-            29.32
+            12.7694,
+            29.2781
           ],
           [
-            12.9909,
-            29.33
+            12.7971,
+            29.2781
           ],
           [
-            12.9916,
-            29.34
+            12.8248,
+            29.2775
           ],
           [
-            12.9925,
-            29.35
+            12.8524,
+            29.2764
           ],
           [
-            12.9936,
-            29.36
+            12.88,
+            29.2747
           ],
           [
-            12.9949,
-            29.37
+            12.9075,
+            29.2725
           ],
           [
-            12.9964,
-            29.38
+            12.935,
+            29.2697
           ],
           [
-            12.9981,
-            29.39
+            12.9624,
+            29.2664
           ],
           [
-            13,
-            29.4
+            12.9898,
+            29.2625
+          ],
+          [
+            13.0171,
+            29.2581
+          ],
+          [
+            13.0444,
+            29.2531
+          ],
+          [
+            13.0716,
+            29.2476
+          ],
+          [
+            13.0988,
+            29.2415
+          ],
+          [
+            13.1259,
+            29.2349
+          ],
+          [
+            13.153,
+            29.2277
+          ],
+          [
+            13.18,
+            29.22
           ]
         ]
       },
@@ -13616,84 +13678,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            13,
-            29.4
+            13.18,
+            29.22
           ],
           [
-            12.3549,
-            29.972
+            12.53,
+            29.8051
           ],
           [
-            11.6987,
-            30.508
+            11.8685,
+            30.3538
           ],
           [
-            11.0315,
-            31.008
+            11.1955,
+            30.866
           ],
           [
-            10.3533,
-            31.472
+            10.5111,
+            31.3418
           ],
           [
-            9.664,
-            31.9
+            9.8152,
+            31.7812
           ],
           [
-            8.9637,
-            32.292
+            9.1078,
+            32.1841
           ],
           [
-            8.2523,
-            32.648
+            8.389,
+            32.5507
           ],
           [
-            7.5299,
-            32.968
+            7.6587,
+            32.8807
           ],
           [
-            6.7965,
-            33.252
+            6.9169,
+            33.1744
           ],
           [
-            6.052,
-            33.5
+            6.1636,
+            33.4316
           ],
           [
-            5.2965,
-            33.712
+            5.3989,
+            33.6524
           ],
           [
-            4.5299,
-            33.888
+            4.6227,
+            33.8367
           ],
           [
-            3.7523,
-            34.028
+            3.835,
+            33.9847
           ],
           [
-            2.9637,
-            34.132
+            3.0358,
+            34.0961
           ],
           [
-            2.164,
-            34.2
+            2.2252,
+            34.1712
           ],
           [
-            1.3533,
-            34.232
+            1.4031,
+            34.2098
           ],
           [
-            0.5315,
-            34.228
+            0.5695,
+            34.212
           ],
           [
-            -0.3013,
-            34.188
+            -0.2755,
+            34.1778
           ],
           [
-            -1.1451,
-            34.112
+            -1.132,
+            34.1071
           ],
           [
             -2,
@@ -13740,84 +13802,84 @@ window.__ATLAS_DATA__ = {
             34
           ],
           [
-            -1.0821,
-            34.3698
+            -1.069,
+            34.3837
           ],
           [
-            -0.1624,
-            34.7059
+            -0.1359,
+            34.7332
           ],
           [
-            0.7591,
-            35.0083
+            0.7993,
+            35.0485
           ],
           [
-            1.6824,
-            35.2771
+            1.7366,
+            35.3296
           ],
           [
-            2.6075,
-            35.5122
+            2.676,
+            35.5764
           ],
           [
-            3.5344,
-            35.7137
+            3.6175,
+            35.7889
           ],
           [
-            4.4631,
-            35.8815
+            4.5612,
+            35.9672
           ],
           [
-            5.3936,
-            36.0157
+            5.5069,
+            36.1113
           ],
           [
-            6.3259,
-            36.1162
+            6.4548,
+            36.2212
           ],
           [
-            7.26,
-            36.183
+            7.4047,
+            36.2968
           ],
           [
-            8.1959,
-            36.2162
+            8.3568,
+            36.3382
           ],
           [
-            9.1336,
-            36.2157
+            9.3109,
+            36.3453
           ],
           [
-            10.0731,
-            36.1815
+            10.2672,
+            36.3182
           ],
           [
-            11.0144,
-            36.1137
+            11.2255,
+            36.2569
           ],
           [
-            11.9575,
-            36.0122
+            12.186,
+            36.1614
           ],
           [
-            12.9024,
-            35.8771
+            13.1486,
+            36.0316
           ],
           [
-            13.8491,
-            35.7083
+            14.1133,
+            35.8675
           ],
           [
-            14.7976,
-            35.5059
+            15.0801,
+            35.6692
           ],
           [
-            15.7479,
-            35.2698
+            16.049,
+            35.4367
           ],
           [
-            16.7,
-            35
+            17.02,
+            35.17
           ]
         ]
       },
@@ -13828,8 +13890,8 @@ window.__ATLAS_DATA__ = {
         "routeTrack": "main",
         "fromLocationId": 1,
         "fromLabel": "Ogygia",
-        "toLocationId": 47,
-        "toLabel": "Scherian Coast",
+        "toLocationId": 45,
+        "toLabel": "Scheria",
         "seaPassageLocationId": 55,
         "chronologicalOrder": 35,
         "chronologicalPhase": 6,
@@ -13843,7 +13905,7 @@ window.__ATLAS_DATA__ = {
         "curvature": 0.18,
         "direction": null,
         "windDirection": null,
-        "navigationSummary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+        "navigationSummary": "Eighteen-day raft voyage eastward from Ogygia to sight the shadowy mountains of Scheria.",
         "citationKeys": [
           "5.30-35"
         ]
@@ -13856,88 +13918,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            16.7,
-            35
+            17.02,
+            35.17
           ],
           [
-            16.705,
-            35.0011
+            17.0004,
+            35.1777
           ],
           [
-            16.71,
-            35.0022
+            16.981,
+            35.1857
           ],
           [
-            16.715,
-            35.0031
+            16.9619,
+            35.1941
           ],
           [
-            16.72,
-            35.0038
+            16.943,
+            35.2028
           ],
           [
-            16.725,
-            35.0045
+            16.9242,
+            35.2119
           ],
           [
-            16.73,
-            35.005
+            16.9058,
+            35.2213
           ],
           [
-            16.735,
-            35.0055
+            16.8875,
+            35.2311
           ],
           [
-            16.74,
-            35.0058
+            16.8694,
+            35.2412
           ],
           [
-            16.745,
-            35.0059
+            16.8516,
+            35.2517
           ],
           [
-            16.75,
-            35.006
+            16.834,
+            35.2625
           ],
           [
-            16.755,
-            35.0059
+            16.8166,
+            35.2737
           ],
           [
-            16.76,
-            35.0058
+            16.7994,
+            35.2852
           ],
           [
-            16.765,
-            35.0055
+            16.7825,
+            35.2971
           ],
           [
-            16.77,
-            35.005
+            16.7658,
+            35.3093
           ],
           [
-            16.775,
-            35.0045
+            16.7493,
+            35.3219
           ],
           [
-            16.78,
-            35.0038
+            16.733,
+            35.3348
           ],
           [
-            16.785,
-            35.0031
+            16.7169,
+            35.3481
           ],
           [
-            16.79,
-            35.0022
+            16.701,
+            35.3617
           ],
           [
-            16.795,
-            35.0011
+            16.6854,
+            35.3757
           ],
           [
-            16.8,
-            35
+            16.67,
+            35.39
           ]
         ]
       },
@@ -13946,14 +14008,134 @@ window.__ATLAS_DATA__ = {
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
+        "fromLocationId": 45,
+        "fromLabel": "Scheria",
+        "toLocationId": 47,
+        "toLabel": "Scherian Coast",
+        "seaPassageLocationId": null,
+        "chronologicalOrder": 36,
+        "chronologicalPhase": 6,
+        "narrativeOrder": 2,
+        "narrativeBook": 5,
+        "narrativeFrameLocationId": null,
+        "isFlashback": false,
+        "isProphetic": false,
+        "routeGroup": "ReturnHome",
+        "worldTransition": "Mythological",
+        "curvature": 0.1,
+        "direction": null,
+        "windDirection": null,
+        "navigationSummary": "Storm-tossed Odysseus struggles toward the rocky Scherian Coast.",
+        "citationKeys": [
+          "5.30-35"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "odysseus-leg-37",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.67,
+            35.39
+          ],
+          [
+            16.6766,
+            35.3841
+          ],
+          [
+            16.683,
+            35.3782
+          ],
+          [
+            16.6893,
+            35.3721
+          ],
+          [
+            16.6954,
+            35.3658
+          ],
+          [
+            16.7013,
+            35.3595
+          ],
+          [
+            16.7071,
+            35.353
+          ],
+          [
+            16.7126,
+            35.3465
+          ],
+          [
+            16.7181,
+            35.3398
+          ],
+          [
+            16.7233,
+            35.3329
+          ],
+          [
+            16.7284,
+            35.326
+          ],
+          [
+            16.7333,
+            35.3189
+          ],
+          [
+            16.7381,
+            35.3118
+          ],
+          [
+            16.7426,
+            35.3045
+          ],
+          [
+            16.7471,
+            35.297
+          ],
+          [
+            16.7513,
+            35.2895
+          ],
+          [
+            16.7554,
+            35.2818
+          ],
+          [
+            16.7593,
+            35.2741
+          ],
+          [
+            16.763,
+            35.2662
+          ],
+          [
+            16.7666,
+            35.2581
+          ],
+          [
+            16.77,
+            35.25
+          ]
+        ]
+      },
+      "properties": {
+        "segmentId": "odysseus-leg-37",
+        "featureKind": "travel-leg",
+        "character": "Odysseus",
+        "routeTrack": "main",
         "fromLocationId": 47,
         "fromLabel": "Scherian Coast",
         "toLocationId": 48,
         "toLabel": "Scherian River Mouth",
         "seaPassageLocationId": null,
-        "chronologicalOrder": 36,
+        "chronologicalOrder": 37,
         "chronologicalPhase": 6,
-        "narrativeOrder": 2,
+        "narrativeOrder": 3,
         "narrativeBook": 5,
         "narrativeFrameLocationId": null,
         "isFlashback": false,
@@ -13971,98 +14153,98 @@ window.__ATLAS_DATA__ = {
     },
     {
       "type": "Feature",
-      "id": "odysseus-leg-37",
+      "id": "odysseus-leg-38",
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            16.8,
-            35
+            16.77,
+            35.25
           ],
           [
-            16.8066,
-            35.0173
+            16.7779,
+            35.2571
           ],
           [
-            16.8135,
-            35.0343
+            16.7858,
+            35.2639
           ],
           [
-            16.8208,
-            35.0511
+            16.7939,
+            35.2705
           ],
           [
-            16.8285,
-            35.0677
+            16.8022,
+            35.2769
           ],
           [
-            16.8365,
-            35.084
+            16.8105,
+            35.2831
           ],
           [
-            16.8449,
-            35.1001
+            16.819,
+            35.2891
           ],
           [
-            16.8536,
-            35.1159
+            16.8275,
+            35.2948
           ],
           [
-            16.8627,
-            35.1315
+            16.8362,
+            35.3004
+          ],
+          [
+            16.8451,
+            35.3057
+          ],
+          [
+            16.854,
+            35.3108
+          ],
+          [
+            16.8631,
+            35.3157
           ],
           [
             16.8722,
-            35.1469
+            35.3204
           ],
           [
-            16.882,
-            35.162
+            16.8815,
+            35.3248
           ],
           [
-            16.8922,
-            35.1769
+            16.891,
+            35.3291
           ],
           [
-            16.9027,
-            35.1915
+            16.9005,
+            35.3331
           ],
           [
-            16.9136,
-            35.2059
+            16.9102,
+            35.3369
           ],
           [
-            16.9249,
-            35.2201
+            16.9199,
+            35.3405
           ],
           [
-            16.9365,
-            35.234
+            16.9298,
+            35.3439
           ],
           [
-            16.9485,
-            35.2477
+            16.9399,
+            35.3471
           ],
           [
-            16.9608,
-            35.2611
-          ],
-          [
-            16.9735,
-            35.2743
-          ],
-          [
-            16.9866,
-            35.2873
-          ],
-          [
-            17,
-            35.3
+            16.95,
+            35.35
           ]
         ]
       },
       "properties": {
-        "segmentId": "odysseus-leg-37",
+        "segmentId": "odysseus-leg-38",
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
@@ -14071,9 +14253,9 @@ window.__ATLAS_DATA__ = {
         "toLocationId": 50,
         "toLabel": "Athena Grove",
         "seaPassageLocationId": null,
-        "chronologicalOrder": 37,
+        "chronologicalOrder": 38,
         "chronologicalPhase": 6,
-        "narrativeOrder": 3,
+        "narrativeOrder": 4,
         "narrativeBook": 6,
         "narrativeFrameLocationId": null,
         "isFlashback": false,
@@ -14091,98 +14273,98 @@ window.__ATLAS_DATA__ = {
     },
     {
       "type": "Feature",
-      "id": "odysseus-leg-38",
+      "id": "odysseus-leg-39",
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            17,
-            35.3
+            16.95,
+            35.35
           ],
           [
-            17.0011,
-            35.295
+            16.955,
+            35.3443
           ],
           [
-            17.0022,
-            35.29
+            16.9598,
+            35.3385
           ],
           [
-            17.0031,
-            35.285
+            16.9645,
+            35.3326
           ],
           [
-            17.0038,
-            35.28
+            16.969,
+            35.3267
           ],
           [
-            17.0045,
-            35.275
+            16.9733,
+            35.3206
           ],
           [
-            17.005,
-            35.27
+            16.9776,
+            35.3145
           ],
           [
-            17.0055,
-            35.265
+            16.9816,
+            35.3083
           ],
           [
-            17.0058,
-            35.26
+            16.9855,
+            35.302
           ],
           [
-            17.0059,
-            35.255
+            16.9892,
+            35.2957
           ],
           [
-            17.006,
-            35.25
+            16.9928,
+            35.2892
           ],
           [
-            17.0059,
-            35.245
+            16.9962,
+            35.2827
           ],
           [
-            17.0058,
-            35.24
+            16.9995,
+            35.276
           ],
           [
-            17.0055,
-            35.235
+            17.0026,
+            35.2693
           ],
           [
-            17.005,
-            35.23
+            17.0056,
+            35.2625
           ],
           [
-            17.0045,
-            35.225
+            17.0084,
+            35.2556
           ],
           [
-            17.0038,
+            17.011,
+            35.2487
+          ],
+          [
+            17.0135,
+            35.2416
+          ],
+          [
+            17.0158,
+            35.2345
+          ],
+          [
+            17.018,
+            35.2273
+          ],
+          [
+            17.02,
             35.22
-          ],
-          [
-            17.0031,
-            35.215
-          ],
-          [
-            17.0022,
-            35.21
-          ],
-          [
-            17.0011,
-            35.205
-          ],
-          [
-            17,
-            35.2
           ]
         ]
       },
       "properties": {
-        "segmentId": "odysseus-leg-38",
+        "segmentId": "odysseus-leg-39",
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
@@ -14191,9 +14373,9 @@ window.__ATLAS_DATA__ = {
         "toLocationId": 46,
         "toLabel": "Phaeacian City",
         "seaPassageLocationId": null,
-        "chronologicalOrder": 38,
+        "chronologicalOrder": 39,
         "chronologicalPhase": 6,
-        "narrativeOrder": 4,
+        "narrativeOrder": 5,
         "narrativeBook": 7,
         "narrativeFrameLocationId": null,
         "isFlashback": false,
@@ -14211,98 +14393,98 @@ window.__ATLAS_DATA__ = {
     },
     {
       "type": "Feature",
-      "id": "odysseus-leg-39",
+      "id": "odysseus-leg-40",
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            17,
-            35.2
-          ],
-          [
-            16.9977,
-            35.21
-          ],
-          [
-            16.9957,
+            17.02,
             35.22
           ],
           [
-            16.9939,
-            35.23
+            17.0192,
+            35.2303
           ],
           [
-            16.9923,
-            35.24
+            17.0187,
+            35.2406
           ],
           [
-            16.991,
-            35.25
+            17.0184,
+            35.2509
           ],
           [
-            16.9899,
-            35.26
+            17.0183,
+            35.2612
           ],
           [
-            16.9891,
-            35.27
+            17.0185,
+            35.2714
           ],
           [
-            16.9885,
-            35.28
+            17.0189,
+            35.2815
           ],
           [
-            16.9881,
-            35.29
+            17.0196,
+            35.2916
           ],
           [
-            16.988,
-            35.3
+            17.0205,
+            35.3017
           ],
           [
-            16.9881,
-            35.31
+            17.0216,
+            35.3118
           ],
           [
-            16.9885,
-            35.32
+            17.023,
+            35.3218
           ],
           [
-            16.9891,
-            35.33
+            17.0246,
+            35.3318
           ],
           [
-            16.9899,
-            35.34
+            17.0265,
+            35.3417
           ],
           [
-            16.991,
-            35.35
+            17.0286,
+            35.3516
           ],
           [
-            16.9923,
-            35.36
+            17.0309,
+            35.3615
           ],
           [
-            16.9939,
-            35.37
+            17.0335,
+            35.3714
           ],
           [
-            16.9957,
-            35.38
+            17.0363,
+            35.3812
           ],
           [
-            16.9977,
-            35.39
+            17.0394,
+            35.3909
           ],
           [
-            17,
-            35.4
+            17.0427,
+            35.4006
+          ],
+          [
+            17.0462,
+            35.4103
+          ],
+          [
+            17.05,
+            35.42
           ]
         ]
       },
       "properties": {
-        "segmentId": "odysseus-leg-39",
+        "segmentId": "odysseus-leg-40",
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
@@ -14311,9 +14493,9 @@ window.__ATLAS_DATA__ = {
         "toLocationId": 51,
         "toLabel": "Palace of Alcinous",
         "seaPassageLocationId": null,
-        "chronologicalOrder": 39,
+        "chronologicalOrder": 40,
         "chronologicalPhase": 6,
-        "narrativeOrder": 5,
+        "narrativeOrder": 6,
         "narrativeBook": 7,
         "narrativeFrameLocationId": null,
         "isFlashback": false,
@@ -14331,213 +14513,93 @@ window.__ATLAS_DATA__ = {
     },
     {
       "type": "Feature",
-      "id": "odysseus-leg-40",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            17,
-            35.4
-          ],
-          [
-            17.0032,
-            35.3887
-          ],
-          [
-            17.0061,
-            35.3774
-          ],
-          [
-            17.0089,
-            35.366
-          ],
-          [
-            17.0114,
-            35.3546
-          ],
-          [
-            17.0136,
-            35.3432
-          ],
-          [
-            17.0157,
-            35.3318
-          ],
-          [
-            17.0175,
-            35.3204
-          ],
-          [
-            17.019,
-            35.309
-          ],
-          [
-            17.0204,
-            35.2975
-          ],
-          [
-            17.0215,
-            35.286
-          ],
-          [
-            17.0224,
-            35.2745
-          ],
-          [
-            17.023,
-            35.263
-          ],
-          [
-            17.0235,
-            35.2514
-          ],
-          [
-            17.0237,
-            35.2398
-          ],
-          [
-            17.0236,
-            35.2282
-          ],
-          [
-            17.0234,
-            35.2166
-          ],
-          [
-            17.0229,
-            35.205
-          ],
-          [
-            17.0221,
-            35.1934
-          ],
-          [
-            17.0212,
-            35.1817
-          ],
-          [
-            17.02,
-            35.17
-          ]
-        ]
-      },
-      "properties": {
-        "segmentId": "odysseus-leg-40",
-        "featureKind": "travel-leg",
-        "character": "Odysseus",
-        "routeTrack": "main",
-        "fromLocationId": 51,
-        "fromLabel": "Palace of Alcinous",
-        "toLocationId": 45,
-        "toLabel": "Scheria",
-        "seaPassageLocationId": null,
-        "chronologicalOrder": 40,
-        "chronologicalPhase": 6,
-        "narrativeOrder": 6,
-        "narrativeBook": 8,
-        "narrativeFrameLocationId": null,
-        "isFlashback": false,
-        "isProphetic": false,
-        "routeGroup": "ReturnHome",
-        "worldTransition": "Mythological",
-        "curvature": 0.1,
-        "direction": null,
-        "windDirection": null,
-        "navigationSummary": "Assembly and games on the island of Scheria.",
-        "citationKeys": [
-          "8.50-56"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "odysseus-leg-41",
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            17.02,
-            35.17
+            17.05,
+            35.42
           ],
           [
-            17.0208,
-            35.1712
+            17.0547,
+            35.3981
           ],
           [
-            17.0216,
-            35.1724
+            17.0589,
+            35.3762
           ],
           [
-            17.0225,
-            35.1735
+            17.0627,
+            35.3543
           ],
           [
-            17.0234,
-            35.1746
+            17.0661,
+            35.3323
           ],
           [
-            17.0243,
-            35.1758
+            17.069,
+            35.3104
           ],
           [
-            17.0252,
-            35.1768
+            17.0715,
+            35.2884
           ],
           [
-            17.0261,
-            35.1779
+            17.0735,
+            35.2665
           ],
           [
-            17.027,
-            35.179
+            17.0751,
+            35.2445
           ],
           [
-            17.028,
-            35.18
+            17.0763,
+            35.2225
           ],
           [
-            17.029,
-            35.181
+            17.077,
+            35.2005
           ],
           [
-            17.03,
-            35.182
+            17.0773,
+            35.1785
           ],
           [
-            17.031,
-            35.183
+            17.0771,
+            35.1565
           ],
           [
-            17.0321,
-            35.1839
+            17.0765,
+            35.1345
           ],
           [
-            17.0332,
-            35.1848
+            17.0755,
+            35.1124
           ],
           [
-            17.0342,
-            35.1858
+            17.074,
+            35.0904
           ],
           [
-            17.0354,
-            35.1866
+            17.0721,
+            35.0683
           ],
           [
-            17.0365,
-            35.1875
+            17.0697,
+            35.0463
           ],
           [
-            17.0376,
-            35.1884
+            17.0669,
+            35.0242
           ],
           [
-            17.0388,
-            35.1892
+            17.0637,
+            35.0021
           ],
           [
-            17.04,
-            35.19
+            17.06,
+            34.98
           ]
         ]
       },
@@ -14546,8 +14608,8 @@ window.__ATLAS_DATA__ = {
         "featureKind": "travel-leg",
         "character": "Odysseus",
         "routeTrack": "main",
-        "fromLocationId": 45,
-        "fromLabel": "Scheria",
+        "fromLocationId": 51,
+        "fromLabel": "Palace of Alcinous",
         "toLocationId": 52,
         "toLabel": "Land of the Phaeacians",
         "seaPassageLocationId": null,
@@ -14563,9 +14625,9 @@ window.__ATLAS_DATA__ = {
         "curvature": 0.1,
         "direction": null,
         "windDirection": null,
-        "navigationSummary": "Hospitality of the nobles across the Land of the Phaeacians.",
+        "navigationSummary": "Assembly, athletic games, and hospitality across the Land of the Phaeacians.",
         "citationKeys": [
-          "5.35-40"
+          "8.50-56"
         ]
       }
     },
@@ -14576,88 +14638,88 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            17.04,
-            35.19
+            17.06,
+            34.98
           ],
           [
-            17.0479,
-            35.1923
+            17.0627,
+            34.9911
           ],
           [
-            17.0558,
-            35.1945
+            17.0657,
+            35.0022
           ],
           [
-            17.0637,
-            35.1964
+            17.0689,
+            35.0131
           ],
           [
-            17.0716,
-            35.1981
+            17.0723,
+            35.0238
           ],
           [
-            17.0795,
-            35.1997
+            17.076,
+            35.0345
           ],
           [
-            17.0875,
-            35.2011
+            17.0799,
+            35.045
           ],
           [
-            17.0955,
-            35.2022
+            17.0841,
+            35.0555
           ],
           [
-            17.1034,
-            35.2032
+            17.0885,
+            35.0658
           ],
           [
-            17.1114,
-            35.204
+            17.0931,
+            35.0759
           ],
           [
-            17.1194,
-            35.2046
+            17.098,
+            35.086
           ],
           [
-            17.1274,
-            35.205
+            17.1031,
+            35.0959
           ],
           [
-            17.1354,
-            35.2052
+            17.1085,
+            35.1058
           ],
           [
-            17.1435,
-            35.2052
+            17.1141,
+            35.1155
           ],
           [
-            17.1515,
-            35.2051
+            17.1199,
+            35.125
           ],
           [
-            17.1595,
-            35.2047
+            17.126,
+            35.1345
           ],
           [
-            17.1676,
-            35.2041
+            17.1323,
+            35.1438
           ],
           [
-            17.1757,
-            35.2034
+            17.1389,
+            35.1531
           ],
           [
-            17.1838,
-            35.2025
+            17.1457,
+            35.1622
           ],
           [
-            17.1919,
-            35.2013
+            17.1527,
+            35.1711
           ],
           [
-            17.2,
-            35.2
+            17.16,
+            35.18
           ]
         ]
       },
@@ -14696,84 +14758,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            17.2,
-            35.2
+            17.16,
+            35.18
           ],
           [
-            17.3272,
-            35.4117
+            17.2889,
+            35.3933
           ],
           [
-            17.4596,
-            35.6178
+            17.423,
+            35.601
           ],
           [
-            17.5969,
-            35.8183
+            17.5621,
+            35.803
           ],
           [
-            17.7394,
-            36.0132
+            17.7064,
+            35.9993
           ],
           [
-            17.8869,
-            36.2025
+            17.8557,
+            36.1899
           ],
           [
-            18.0395,
-            36.3861
+            18.0102,
+            36.3748
           ],
           [
-            18.1972,
-            36.5642
+            18.1697,
+            36.5541
           ],
           [
-            18.3599,
-            36.7366
+            18.3344,
+            36.7277
           ],
           [
-            18.5277,
-            36.9034
+            18.5041,
+            36.8956
           ],
           [
-            18.7006,
-            37.0646
+            18.679,
+            37.0578
           ],
           [
-            18.8785,
-            37.2202
+            18.8589,
+            37.2144
           ],
           [
-            19.0615,
-            37.3702
+            19.044,
+            37.3653
           ],
           [
-            19.2496,
-            37.5146
+            19.2341,
+            37.5105
           ],
           [
-            19.4427,
-            37.6533
+            19.4294,
+            37.65
           ],
           [
-            19.6409,
-            37.7865
+            19.6297,
+            37.7839
           ],
           [
-            19.8442,
-            37.914
+            19.8352,
+            37.9121
           ],
           [
-            20.0525,
-            38.0359
+            20.0457,
+            38.0346
           ],
           [
-            20.266,
-            38.1522
+            20.2614,
+            38.1514
           ],
           [
-            20.4844,
-            38.2629
+            20.4821,
+            38.2625
           ],
           [
             20.708,
@@ -16860,84 +16922,84 @@ window.__ATLAS_DATA__ = {
             38.436
           ],
           [
-            20.7178,
-            38.3759
+            20.7183,
+            38.3756
           ],
           [
-            20.7913,
-            38.3141
+            20.7922,
+            38.3135
           ],
           [
-            20.8622,
-            38.2506
+            20.8636,
+            38.2496
           ],
           [
-            20.9308,
-            38.1854
+            20.9326,
+            38.1841
           ],
           [
-            20.9969,
-            38.1185
+            20.9991,
+            38.1169
           ],
           [
-            21.0605,
-            38.0499
+            21.0632,
+            38.048
           ],
           [
-            21.1218,
-            37.9797
+            21.1248,
+            37.9774
           ],
           [
-            21.1806,
-            37.9077
+            21.184,
+            37.9051
           ],
           [
-            21.2369,
-            37.8341
+            21.2407,
+            37.8311
           ],
           [
-            21.2908,
-            37.7588
+            21.295,
+            37.7554
           ],
           [
-            21.3423,
-            37.6818
+            21.3468,
+            37.678
           ],
           [
-            21.3914,
-            37.6031
+            21.3962,
+            37.5989
           ],
           [
-            21.438,
-            37.5228
+            21.4431,
+            37.5181
           ],
           [
-            21.4821,
-            37.4407
+            21.4876,
+            37.4356
           ],
           [
-            21.5239,
-            37.357
+            21.5296,
+            37.3514
           ],
           [
-            21.5632,
-            37.2716
+            21.5692,
+            37.2655
           ],
           [
-            21.6,
-            37.1845
+            21.6063,
+            37.1779
           ],
           [
-            21.6345,
-            37.0957
+            21.641,
+            37.0887
           ],
           [
-            21.6664,
-            37.0052
+            21.6732,
+            36.9977
           ],
           [
-            21.696,
-            36.913
+            21.703,
+            36.905
           ]
         ]
       },
@@ -16976,87 +17038,87 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            21.696,
-            36.913
+            21.703,
+            36.905
           ],
           [
-            21.696,
-            36.913
+            21.7032,
+            36.9054
           ],
           [
-            21.696,
-            36.913
+            21.7034,
+            36.9059
           ],
           [
-            21.696,
-            36.913
+            21.7035,
+            36.9063
           ],
           [
-            21.696,
-            36.913
+            21.7037,
+            36.9068
           ],
           [
-            21.696,
-            36.913
+            21.704,
+            36.9072
           ],
           [
-            21.696,
-            36.913
+            21.7042,
+            36.9076
           ],
           [
-            21.696,
-            36.913
+            21.7044,
+            36.908
           ],
           [
-            21.696,
-            36.913
+            21.7046,
+            36.9084
           ],
           [
-            21.696,
-            36.913
+            21.7049,
+            36.9088
           ],
           [
-            21.696,
-            36.913
+            21.7051,
+            36.9092
           ],
           [
-            21.696,
-            36.913
+            21.7054,
+            36.9096
           ],
           [
-            21.696,
-            36.913
+            21.7056,
+            36.91
           ],
           [
-            21.696,
-            36.913
+            21.7059,
+            36.9104
           ],
           [
-            21.696,
-            36.913
+            21.7062,
+            36.9108
           ],
           [
-            21.696,
-            36.913
+            21.7064,
+            36.9112
           ],
           [
-            21.696,
-            36.913
+            21.7067,
+            36.9116
           ],
           [
-            21.696,
-            36.913
+            21.707,
+            36.9119
           ],
           [
-            21.696,
-            36.913
+            21.7074,
+            36.9123
           ],
           [
-            21.696,
-            36.913
+            21.7077,
+            36.9126
           ],
           [
-            21.696,
+            21.708,
             36.913
           ]
         ]
@@ -17096,84 +17158,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            21.696,
+            21.708,
             36.913
           ],
           [
-            21.7105,
-            36.9296
+            21.7219,
+            36.9294
           ],
           [
-            21.7254,
-            36.9456
+            21.7362,
+            36.9453
           ],
           [
-            21.7406,
-            36.9612
+            21.7508,
+            36.9608
           ],
           [
-            21.7562,
-            36.9763
+            21.7658,
+            36.9757
           ],
           [
-            21.7721,
-            36.9908
+            21.7811,
+            36.9902
           ],
           [
-            21.7883,
-            37.0049
+            21.7967,
+            37.0042
           ],
           [
-            21.8048,
-            37.0185
+            21.8126,
+            37.0177
           ],
           [
-            21.8217,
-            37.0316
+            21.8289,
+            37.0308
           ],
           [
-            21.8389,
-            37.0442
+            21.8455,
+            37.0434
           ],
           [
-            21.8564,
-            37.0563
+            21.8624,
+            37.0554
           ],
           [
-            21.8743,
-            37.0679
+            21.8797,
+            37.0671
           ],
           [
-            21.8925,
-            37.079
+            21.8973,
+            37.0782
           ],
           [
-            21.911,
-            37.0896
+            21.9152,
+            37.0888
           ],
           [
-            21.9299,
-            37.0997
+            21.9335,
+            37.099
           ],
           [
-            21.9491,
-            37.1093
+            21.9521,
+            37.1087
           ],
           [
-            21.9686,
-            37.1185
+            21.971,
+            37.1179
           ],
           [
-            21.9884,
-            37.1271
+            21.9902,
+            37.1267
           ],
           [
-            22.0086,
-            37.1352
+            22.0098,
+            37.1349
           ],
           [
-            22.0291,
-            37.1429
+            22.0297,
+            37.1427
           ],
           [
             22.05,
@@ -17460,83 +17522,83 @@ window.__ATLAS_DATA__ = {
             37.15
           ],
           [
-            22.0287,
-            37.1435
+            22.0293,
+            37.1433
           ],
           [
-            22.0078,
-            37.1365
+            22.009,
+            37.1361
           ],
           [
-            21.9872,
-            37.1289
+            21.989,
+            37.1284
           ],
           [
-            21.9671,
-            37.1207
+            21.9695,
+            37.1201
           ],
           [
-            21.9473,
-            37.112
+            21.9503,
+            37.1113
           ],
           [
-            21.9279,
-            37.1027
+            21.9315,
+            37.1019
           ],
           [
-            21.9088,
-            37.0928
+            21.913,
+            37.0919
           ],
           [
-            21.8902,
-            37.0824
+            21.895,
+            37.0815
           ],
           [
-            21.8719,
-            37.0714
+            21.8773,
+            37.0704
           ],
           [
-            21.854,
-            37.0598
+            21.86,
+            37.0589
           ],
           [
-            21.8365,
-            37.0477
+            21.8431,
+            37.0467
           ],
           [
-            21.8194,
-            37.035
+            21.8266,
+            37.0341
           ],
           [
-            21.8026,
-            37.0217
+            21.8104,
+            37.0208
           ],
           [
-            21.7863,
-            37.0079
+            21.7947,
+            37.0071
           ],
           [
-            21.7703,
-            36.9935
+            21.7793,
+            36.9928
           ],
           [
-            21.7547,
-            36.9785
+            21.7643,
+            36.9779
           ],
           [
-            21.7394,
-            36.963
+            21.7496,
+            36.9625
           ],
           [
-            21.7246,
-            36.9469
+            21.7354,
+            36.9465
           ],
           [
-            21.7101,
-            36.9302
+            21.7215,
+            36.93
           ],
           [
-            21.696,
+            21.708,
             36.913
           ]
         ]
@@ -17576,84 +17638,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            21.696,
+            21.708,
             36.913
           ],
           [
-            21.6939,
-            36.9539
+            21.7053,
+            36.9541
           ],
           [
-            21.6906,
-            36.9944
+            21.7014,
+            36.9947
           ],
           [
-            21.6862,
-            37.0344
+            21.6964,
+            37.0349
           ],
           [
-            21.6805,
-            37.074
+            21.6901,
+            37.0746
           ],
           [
-            21.6737,
-            37.1132
+            21.6827,
+            37.1139
           ],
           [
-            21.6657,
-            37.152
+            21.6741,
+            37.1528
           ],
           [
-            21.6566,
-            37.1903
+            21.6644,
+            37.1912
           ],
           [
-            21.6462,
-            37.2282
+            21.6534,
+            37.2292
           ],
           [
-            21.6347,
-            37.2657
+            21.6413,
+            37.2667
           ],
           [
-            21.622,
-            37.3028
+            21.628,
+            37.3037
           ],
           [
-            21.6081,
-            37.3394
+            21.6135,
+            37.3404
           ],
           [
-            21.593,
-            37.3756
+            21.5978,
+            37.3766
           ],
           [
-            21.5768,
-            37.4114
+            21.581,
+            37.4123
           ],
           [
-            21.5593,
-            37.4468
+            21.5629,
+            37.4476
           ],
           [
-            21.5407,
-            37.4817
+            21.5437,
+            37.4824
           ],
           [
-            21.5209,
-            37.5162
+            21.5233,
+            37.5168
           ],
           [
-            21.5,
-            37.5503
+            21.5018,
+            37.5508
           ],
           [
-            21.4778,
-            37.584
+            21.479,
+            37.5843
           ],
           [
-            21.4545,
-            37.6172
+            21.4551,
+            37.6174
           ],
           [
             21.43,
@@ -18660,84 +18722,84 @@ window.__ATLAS_DATA__ = {
             38.367
           ],
           [
-            26.1037,
+            26.1046,
             38.3695
           ],
           [
-            26.0725,
+            26.0744,
             38.3727
           ],
           [
-            26.0417,
+            26.0445,
             38.3765
           ],
           [
-            26.011,
-            38.3811
+            26.0147,
+            38.381
           ],
           [
-            25.9805,
-            38.3864
+            25.9852,
+            38.3862
           ],
           [
-            25.9503,
-            38.3924
+            25.9559,
+            38.3921
           ],
           [
-            25.9203,
-            38.3991
+            25.9268,
+            38.3987
           ],
           [
-            25.8905,
-            38.4065
+            25.8979,
+            38.4059
           ],
           [
-            25.8609,
-            38.4146
+            25.8692,
+            38.4139
           ],
           [
-            25.8315,
-            38.4234
+            25.8408,
+            38.4225
           ],
           [
-            25.8024,
-            38.4329
+            25.8125,
+            38.4318
           ],
           [
-            25.7735,
-            38.4431
+            25.7845,
+            38.4417
           ],
           [
-            25.7448,
-            38.454
+            25.7567,
+            38.4524
           ],
           [
-            25.7163,
-            38.4656
+            25.7291,
+            38.4637
           ],
           [
-            25.688,
-            38.4779
+            25.7017,
+            38.4757
           ],
           [
-            25.66,
-            38.4909
+            25.6745,
+            38.4884
           ],
           [
-            25.6322,
-            38.5046
+            25.6476,
+            38.5018
           ],
           [
-            25.6045,
-            38.5191
+            25.6208,
+            38.5159
           ],
           [
-            25.5772,
-            38.5342
+            25.5943,
+            38.5306
           ],
           [
-            25.55,
-            38.55
+            25.568,
+            38.546
           ]
         ]
       },
@@ -18776,83 +18838,83 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            25.55,
-            38.55
+            25.568,
+            38.546
           ],
           [
-            25.6075,
-            38.5253
+            25.6246,
+            38.5217
           ],
           [
-            25.6652,
-            38.5021
+            25.6815,
+            38.4989
           ],
           [
-            25.7233,
-            38.4803
+            25.7387,
+            38.4774
           ],
           [
-            25.7816,
-            38.4599
+            25.7961,
+            38.4574
           ],
           [
-            25.8401,
-            38.441
+            25.8538,
+            38.4388
           ],
           [
-            25.8989,
-            38.4235
+            25.9117,
+            38.4216
           ],
           [
-            25.958,
-            38.4075
+            25.9699,
+            38.4059
           ],
           [
-            26.0173,
-            38.3929
+            26.0284,
+            38.3915
           ],
           [
-            26.0769,
-            38.3797
+            26.0871,
+            38.3786
           ],
           [
-            26.1368,
-            38.368
+            26.146,
+            38.3671
           ],
           [
-            26.1969,
-            38.3577
+            26.2053,
+            38.357
           ],
           [
-            26.2573,
-            38.3489
+            26.2648,
+            38.3483
           ],
           [
-            26.318,
-            38.3415
+            26.3245,
+            38.3411
           ],
           [
-            26.3789,
-            38.3355
+            26.3845,
+            38.3352
           ],
           [
-            26.4401,
-            38.331
+            26.4448,
+            38.3308
           ],
           [
-            26.5016,
-            38.3279
+            26.5053,
+            38.3278
           ],
           [
-            26.5633,
-            38.3263
+            26.5661,
+            38.3262
           ],
           [
-            26.6252,
+            26.6271,
             38.3261
           ],
           [
-            26.6875,
+            26.6884,
             38.3273
           ],
           [
@@ -18900,84 +18962,84 @@ window.__ATLAS_DATA__ = {
             38.33
           ],
           [
-            26.5906,
-            38.2888
+            26.5902,
+            38.289
           ],
           [
-            26.4314,
-            38.2526
+            26.4306,
+            38.253
           ],
           [
-            26.2724,
-            38.2215
+            26.2713,
+            38.222
           ],
           [
-            26.1136,
-            38.1954
+            26.1121,
+            38.1961
           ],
           [
-            25.955,
-            38.1744
+            25.9532,
+            38.1753
           ],
           [
-            25.7967,
-            38.1584
+            25.7945,
+            38.1595
           ],
           [
-            25.6385,
-            38.1474
+            25.6361,
+            38.1487
           ],
           [
-            25.4806,
-            38.1414
+            25.4778,
+            38.143
           ],
           [
-            25.3229,
-            38.1405
+            25.3198,
+            38.1423
           ],
           [
-            25.1654,
-            38.1447
+            25.162,
+            38.1467
           ],
           [
-            25.0081,
-            38.1538
+            25.0044,
+            38.1561
           ],
           [
-            24.851,
-            38.168
+            24.847,
+            38.1706
           ],
           [
-            24.6941,
-            38.1873
+            24.6899,
+            38.1901
           ],
           [
-            24.5375,
-            38.2116
+            24.5329,
+            38.2147
           ],
           [
-            24.381,
-            38.2409
+            24.3762,
+            38.2443
           ],
           [
-            24.2248,
-            38.2752
+            24.2197,
+            38.2789
           ],
           [
-            24.0688,
-            38.3146
+            24.0635,
+            38.3186
           ],
           [
-            23.913,
-            38.359
+            23.9074,
+            38.3634
           ],
           [
-            23.7574,
-            38.4085
+            23.7516,
+            38.4132
           ],
           [
-            23.602,
-            38.463
+            23.596,
+            38.468
           ]
         ]
       },
@@ -19016,84 +19078,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            23.602,
-            38.463
+            23.596,
+            38.468
           ],
           [
-            23.6538,
-            38.4505
+            23.6482,
+            38.4553
           ],
           [
-            23.7051,
-            38.4368
+            23.6998,
+            38.4414
           ],
           [
-            23.7558,
-            38.422
+            23.7509,
+            38.4265
           ],
           [
-            23.806,
-            38.4062
+            23.8014,
+            38.4104
           ],
           [
-            23.8556,
-            38.3891
+            23.8513,
+            38.3932
           ],
           [
-            23.9046,
-            38.371
+            23.9007,
+            38.3748
           ],
           [
-            23.9531,
-            38.3518
+            23.9495,
+            38.3554
           ],
           [
-            24.0011,
-            38.3314
+            23.9978,
+            38.3348
           ],
           [
-            24.0485,
-            38.31
+            24.0454,
+            38.3131
           ],
           [
-            24.0953,
-            38.2874
+            24.0926,
+            38.2902
           ],
           [
-            24.1416,
-            38.2637
+            24.1391,
+            38.2663
           ],
           [
-            24.1873,
-            38.2388
+            24.1852,
+            38.2412
           ],
           [
-            24.2324,
-            38.2129
+            24.2306,
+            38.215
           ],
           [
-            24.277,
-            38.1858
+            24.2755,
+            38.1876
           ],
           [
-            24.3211,
-            38.1576
+            24.3198,
+            38.1592
           ],
           [
-            24.3646,
-            38.1284
+            24.3636,
+            38.1296
           ],
           [
-            24.4075,
-            38.0979
+            24.4068,
+            38.0989
           ],
           [
-            24.4499,
-            38.0664
+            24.4494,
+            38.067
           ],
           [
-            24.4917,
-            38.0338
+            24.4915,
+            38.0341
           ],
           [
             24.533,
@@ -20100,80 +20162,80 @@ window.__ATLAS_DATA__ = {
             33.854
           ],
           [
-            35.6886,
-            33.5932
+            35.5438,
+            33.769
           ],
           [
-            35.5091,
-            33.3398
+            35.2348,
+            33.6728
           ],
           [
-            35.3235,
-            33.0938
+            34.9349,
+            33.5656
           ],
           [
-            35.1319,
-            32.8551
+            34.6442,
+            33.4473
           ],
           [
-            34.9341,
-            32.6239
+            34.3626,
+            33.3178
           ],
           [
-            34.7302,
-            32.4001
+            34.0902,
+            33.1773
           ],
           [
-            34.5203,
-            32.1837
+            33.8268,
+            33.0257
           ],
           [
-            34.3042,
-            31.9747
+            33.5727,
+            32.8629
           ],
           [
-            34.0821,
-            31.7731
+            33.3277,
+            32.6891
           ],
           [
-            33.8538,
-            31.5789
+            33.0918,
+            32.5041
           ],
           [
-            33.6195,
-            31.3921
+            32.8651,
+            32.3081
           ],
           [
-            33.379,
-            31.2127
+            32.6475,
+            32.1009
           ],
           [
-            33.1325,
-            31.0407
+            32.439,
+            31.8827
           ],
           [
-            32.8798,
-            30.8761
+            32.2398,
+            31.6533
           ],
           [
-            32.6211,
-            30.7189
+            32.0496,
+            31.4128
           ],
           [
-            32.3563,
-            30.5691
+            31.8686,
+            31.1613
           ],
           [
-            32.0853,
-            30.4268
+            31.6967,
+            30.8986
           ],
           [
-            31.8083,
-            30.2918
+            31.534,
+            30.6248
           ],
           [
-            31.5252,
-            30.1642
+            31.3804,
+            30.34
           ],
           [
             31.236,
@@ -20200,7 +20262,7 @@ window.__ATLAS_DATA__ = {
         "isProphetic": false,
         "routeGroup": "Wanderings",
         "worldTransition": "Real",
-        "curvature": 0.16,
+        "curvature": -0.24,
         "direction": null,
         "windDirection": null,
         "navigationSummary": "Entering the Nile Delta of Egypt and gathering wealth.",
@@ -20220,84 +20282,84 @@ window.__ATLAS_DATA__ = {
             30.044
           ],
           [
-            30.644,
-            29.9564
+            30.8253,
+            30.3805
           ],
           [
-            30.0558,
-            29.8888
+            30.4085,
+            30.6963
           ],
           [
-            29.4712,
-            29.8413
+            29.9855,
+            30.9915
           ],
           [
-            28.8904,
-            29.8138
+            29.5563,
+            31.266
           ],
           [
-            28.3132,
-            29.8063
+            29.121,
+            31.5198
           ],
           [
-            27.7398,
-            29.8189
+            28.6795,
+            31.7531
           ],
           [
-            27.17,
-            29.8516
+            28.2318,
+            31.9656
           ],
           [
-            26.604,
-            29.9042
+            27.7779,
+            32.1576
           ],
           [
-            26.0416,
-            29.977
+            27.3179,
+            32.3288
           ],
           [
-            25.483,
-            30.0698
+            26.8517,
+            32.4795
           ],
           [
-            24.928,
-            30.1826
+            26.3793,
+            32.6094
           ],
           [
-            24.3768,
-            30.3154
+            25.9007,
+            32.7188
           ],
           [
-            23.8292,
-            30.4684
+            25.416,
+            32.8074
           ],
           [
-            23.2854,
-            30.6413
+            24.9251,
+            32.8755
           ],
           [
-            22.7452,
-            30.8343
+            24.428,
+            32.9228
           ],
           [
-            22.2088,
-            31.0474
+            23.9247,
+            32.9496
           ],
           [
-            21.676,
-            31.2805
+            23.4153,
+            32.9557
           ],
           [
-            21.147,
-            31.5336
+            22.8997,
+            32.9411
           ],
           [
-            20.6216,
-            31.8068
+            22.3779,
+            32.9059
           ],
           [
-            20.1,
-            32.1
+            21.85,
+            32.85
           ]
         ]
       },
@@ -20320,7 +20382,7 @@ window.__ATLAS_DATA__ = {
         "isProphetic": false,
         "routeGroup": "Wanderings",
         "worldTransition": "Real",
-        "curvature": 0.18,
+        "curvature": -0.22,
         "direction": null,
         "windDirection": null,
         "navigationSummary": "Voyaging along the Cyrenaican coast of Libya where lambs are born horned.",
@@ -20336,84 +20398,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            20.1,
-            32.1
+            21.85,
+            32.85
           ],
           [
-            20.5741,
-            31.8883
+            22.2766,
+            32.8903
           ],
           [
-            21.0498,
-            31.6943
+            22.7006,
+            32.9177
           ],
           [
-            21.527,
-            31.5178
+            23.122,
+            32.9323
           ],
           [
-            22.0059,
-            31.359
+            23.5408,
+            32.934
           ],
           [
-            22.4864,
-            31.2178
+            23.957,
+            32.9229
           ],
           [
-            22.9684,
-            31.0942
+            24.3705,
+            32.8989
           ],
           [
-            23.4521,
-            30.9882
+            24.7814,
+            32.862
           ],
           [
-            23.9374,
-            30.8998
+            25.1897,
+            32.8123
           ],
           [
-            24.4242,
-            30.829
+            25.5954,
+            32.7497
           ],
           [
-            24.9127,
-            30.7758
+            25.9985,
+            32.6743
           ],
           [
-            25.4027,
-            30.7403
+            26.3989,
+            32.586
           ],
           [
-            25.8944,
-            30.7224
+            26.7967,
+            32.4849
           ],
           [
-            26.3876,
-            30.7221
+            27.1919,
+            32.3709
           ],
           [
-            26.8824,
-            30.7394
+            27.5845,
+            32.2441
           ],
           [
-            27.3789,
-            30.7743
+            27.9745,
+            32.1044
           ],
           [
-            27.8769,
-            30.8268
+            28.3618,
+            31.9518
           ],
           [
-            28.3765,
-            30.8969
+            28.7465,
+            31.7864
           ],
           [
-            28.8778,
-            30.9847
+            29.1286,
+            31.6081
           ],
           [
-            29.3806,
-            31.09
+            29.5081,
+            31.417
           ],
           [
             29.885,
@@ -20440,7 +20502,7 @@ window.__ATLAS_DATA__ = {
         "isProphetic": false,
         "routeGroup": "ProteusEpisode",
         "worldTransition": "Real",
-        "curvature": -0.18,
+        "curvature": 0.16,
         "direction": null,
         "windDirection": null,
         "navigationSummary": "Returning off Egypt to Pharos Island.",
@@ -20580,84 +20642,84 @@ window.__ATLAS_DATA__ = {
             31.216
           ],
           [
-            29.8896,
-            31.2156
-          ],
-          [
             29.8891,
-            31.2152
-          ],
-          [
-            29.8887,
-            31.2148
+            31.2168
           ],
           [
             29.8882,
-            31.2145
-          ],
-          [
-            29.8877,
-            31.2141
+            31.2176
           ],
           [
             29.8873,
-            31.2138
+            31.2185
           ],
           [
-            29.8868,
-            31.2134
+            29.8864,
+            31.2193
           ],
           [
-            29.8863,
-            31.2131
+            29.8855,
+            31.2202
           ],
           [
-            29.8858,
-            31.2128
+            29.8847,
+            31.2211
           ],
           [
-            29.8853,
-            31.2125
+            29.8839,
+            31.222
           ],
           [
-            29.8848,
-            31.2122
+            29.8831,
+            31.2229
           ],
           [
-            29.8843,
-            31.2119
+            29.8823,
+            31.2238
           ],
           [
-            29.8838,
-            31.2116
+            29.8816,
+            31.2248
           ],
           [
-            29.8833,
-            31.2114
+            29.8808,
+            31.2257
           ],
           [
-            29.8827,
-            31.2111
+            29.8801,
+            31.2267
           ],
           [
-            29.8822,
-            31.2109
+            29.8794,
+            31.2277
           ],
           [
-            29.8817,
-            31.2106
+            29.8787,
+            31.2287
           ],
           [
-            29.8811,
-            31.2104
+            29.878,
+            31.2297
           ],
           [
-            29.8806,
-            31.2102
+            29.8774,
+            31.2307
           ],
           [
-            29.88,
-            31.21
+            29.8768,
+            31.2318
+          ],
+          [
+            29.8762,
+            31.2328
+          ],
+          [
+            29.8756,
+            31.2339
+          ],
+          [
+            29.875,
+            31.235
           ]
         ]
       },
@@ -20696,84 +20758,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            29.88,
-            31.21
+            29.875,
+            31.235
           ],
           [
-            29.8723,
-            31.2024
+            29.8678,
+            31.2263
           ],
           [
-            29.8644,
-            31.1951
+            29.8604,
+            31.2177
           ],
           [
-            29.8564,
-            31.188
+            29.8529,
+            31.2094
           ],
           [
-            29.8482,
-            31.1811
+            29.8452,
+            31.2013
           ],
           [
-            29.84,
-            31.1744
+            29.8373,
+            31.1934
           ],
           [
-            29.8315,
-            31.1679
+            29.8293,
+            31.1857
           ],
           [
-            29.823,
-            31.1617
+            29.8211,
+            31.1782
           ],
           [
-            29.8143,
-            31.1556
+            29.8128,
+            31.1709
           ],
           [
-            29.8055,
-            31.1498
+            29.8043,
+            31.1639
           ],
           [
-            29.7966,
-            31.1442
+            29.7956,
+            31.157
           ],
           [
-            29.7875,
-            31.1388
+            29.7868,
+            31.1504
           ],
           [
-            29.7783,
-            31.1336
+            29.7778,
+            31.1439
           ],
           [
-            29.769,
-            31.1287
+            29.7686,
+            31.1377
           ],
           [
-            29.7595,
-            31.1239
+            29.7593,
+            31.1317
           ],
           [
-            29.75,
-            31.1194
+            29.7498,
+            31.1259
           ],
           [
             29.7402,
-            31.1151
+            31.1203
           ],
           [
             29.7304,
-            31.111
+            31.1149
           ],
           [
             29.7204,
-            31.1071
+            31.1097
           ],
           [
             29.7103,
-            31.1034
+            31.1048
           ],
           [
             29.7,
@@ -20931,126 +20993,6 @@ window.__ATLAS_DATA__ = {
     },
     {
       "type": "Feature",
-      "id": "menelaus-leg-23",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            29.8,
-            31.25
-          ],
-          [
-            29.321,
-            31.4014
-          ],
-          [
-            28.8536,
-            31.5676
-          ],
-          [
-            28.3979,
-            31.7485
-          ],
-          [
-            27.9538,
-            31.9442
-          ],
-          [
-            27.5214,
-            32.1546
-          ],
-          [
-            27.1006,
-            32.3797
-          ],
-          [
-            26.6916,
-            32.6195
-          ],
-          [
-            26.2941,
-            32.8741
-          ],
-          [
-            25.9083,
-            33.1434
-          ],
-          [
-            25.5342,
-            33.4274
-          ],
-          [
-            25.1717,
-            33.7262
-          ],
-          [
-            24.8209,
-            34.0397
-          ],
-          [
-            24.4818,
-            34.3679
-          ],
-          [
-            24.1542,
-            34.7109
-          ],
-          [
-            23.8384,
-            35.0686
-          ],
-          [
-            23.5342,
-            35.441
-          ],
-          [
-            23.2417,
-            35.8281
-          ],
-          [
-            22.9608,
-            36.23
-          ],
-          [
-            22.6916,
-            36.6466
-          ],
-          [
-            22.434,
-            37.078
-          ]
-        ]
-      },
-      "properties": {
-        "segmentId": "menelaus-leg-23",
-        "featureKind": "travel-leg",
-        "character": "Menelaus",
-        "routeTrack": "main",
-        "fromLocationId": 33,
-        "fromLabel": "Proteus Cave",
-        "toLocationId": 15,
-        "toLabel": "Lacedaemon",
-        "seaPassageLocationId": null,
-        "chronologicalOrder": 23,
-        "chronologicalPhase": 4,
-        "narrativeOrder": 23,
-        "narrativeBook": 4,
-        "narrativeFrameLocationId": 15,
-        "isFlashback": true,
-        "isProphetic": false,
-        "routeGroup": "ReturnHome",
-        "worldTransition": "Mythological-\u003eReal",
-        "curvature": 0.2,
-        "direction": null,
-        "windDirection": null,
-        "navigationSummary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
-        "citationKeys": [
-          "4.351-381"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "menelaus-prophecy-1",
       "geometry": {
         "type": "LineString",
@@ -21151,9 +21093,9 @@ window.__ATLAS_DATA__ = {
         "toLocationId": 40,
         "toLabel": "Oceanus",
         "seaPassageLocationId": null,
-        "chronologicalOrder": 24,
+        "chronologicalOrder": 23,
         "chronologicalPhase": 4,
-        "narrativeOrder": 24,
+        "narrativeOrder": 23,
         "narrativeBook": 4,
         "narrativeFrameLocationId": 15,
         "isFlashback": true,
@@ -21163,7 +21105,7 @@ window.__ATLAS_DATA__ = {
         "curvature": 0.2,
         "direction": "to the ends of the earth",
         "windDirection": "ever-blowing West Wind",
-        "navigationSummary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+        "navigationSummary": "Prophecy at Proteus Cave: Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
         "citationKeys": [
           "4.554-566"
         ]
@@ -21271,9 +21213,9 @@ window.__ATLAS_DATA__ = {
         "toLocationId": 39,
         "toLabel": "Elysium",
         "seaPassageLocationId": null,
-        "chronologicalOrder": 25,
+        "chronologicalOrder": 24,
         "chronologicalPhase": 4,
-        "narrativeOrder": 25,
+        "narrativeOrder": 24,
         "narrativeBook": 4,
         "narrativeFrameLocationId": 15,
         "isFlashback": true,
@@ -21283,10 +21225,130 @@ window.__ATLAS_DATA__ = {
         "curvature": 0.16,
         "direction": "at world\u0027s end",
         "windDirection": "cooling Zephyrus from Oceanus",
-        "navigationSummary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+        "navigationSummary": "Prophecy at Proteus Cave: Destined afterlife of Menelaus and Helen in the Elysian Plain at world\u0027s end.",
         "citationKeys": [
           "4.554-566",
           "24.80-95"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "menelaus-leg-23",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.8,
+            31.25
+          ],
+          [
+            29.3208,
+            31.4012
+          ],
+          [
+            28.8533,
+            31.5672
+          ],
+          [
+            28.3974,
+            31.7479
+          ],
+          [
+            27.9532,
+            31.9433
+          ],
+          [
+            27.5206,
+            32.1535
+          ],
+          [
+            27.0997,
+            32.3784
+          ],
+          [
+            26.6904,
+            32.6181
+          ],
+          [
+            26.2928,
+            32.8725
+          ],
+          [
+            25.9068,
+            33.1416
+          ],
+          [
+            25.5325,
+            33.4255
+          ],
+          [
+            25.1698,
+            33.7241
+          ],
+          [
+            24.8188,
+            34.0375
+          ],
+          [
+            24.4794,
+            34.3656
+          ],
+          [
+            24.1517,
+            34.7084
+          ],
+          [
+            23.8356,
+            35.066
+          ],
+          [
+            23.5312,
+            35.4383
+          ],
+          [
+            23.2384,
+            35.8254
+          ],
+          [
+            22.9573,
+            36.2272
+          ],
+          [
+            22.6878,
+            36.6437
+          ],
+          [
+            22.43,
+            37.075
+          ]
+        ]
+      },
+      "properties": {
+        "segmentId": "menelaus-leg-23",
+        "featureKind": "travel-leg",
+        "character": "Menelaus",
+        "routeTrack": "main",
+        "fromLocationId": 33,
+        "fromLabel": "Proteus Cave",
+        "toLocationId": 4,
+        "toLabel": "Sparta",
+        "seaPassageLocationId": null,
+        "chronologicalOrder": 25,
+        "chronologicalPhase": 4,
+        "narrativeOrder": 25,
+        "narrativeBook": 4,
+        "narrativeFrameLocationId": 15,
+        "isFlashback": true,
+        "isProphetic": false,
+        "routeGroup": "ReturnHome",
+        "worldTransition": "Mythological-\u003eReal",
+        "curvature": 0.2,
+        "direction": "northwest with a fair wind",
+        "windDirection": "favorable fair wind",
+        "navigationSummary": "After offering hecatombs on the Nile, Menelaus sails home with a fair wind to Sparta (Lacedaemon).",
+        "citationKeys": [
+          "4.351-381"
         ]
       }
     },
@@ -21541,84 +21603,84 @@ window.__ATLAS_DATA__ = {
             38.374
           ],
           [
-            20.6114,
-            38.3738
+            20.6117,
+            38.3741
           ],
           [
-            20.6119,
-            38.3736
+            20.6125,
+            38.3742
           ],
           [
-            20.6123,
-            38.3733
+            20.6132,
+            38.3742
           ],
           [
-            20.6127,
-            38.3731
-          ],
-          [
-            20.6131,
-            38.3729
-          ],
-          [
-            20.6135,
-            38.3726
-          ],
-          [
-            20.6138,
-            38.3723
-          ],
-          [
-            20.6142,
-            38.3721
+            20.6139,
+            38.3742
           ],
           [
             20.6146,
-            38.3718
-          ],
-          [
-            20.6149,
-            38.3715
+            38.3742
           ],
           [
             20.6153,
-            38.3712
+            38.3742
           ],
           [
-            20.6156,
-            38.3709
+            20.616,
+            38.3742
           ],
           [
-            20.6159,
-            38.3705
+            20.6167,
+            38.3741
           ],
           [
-            20.6163,
-            38.3702
+            20.6174,
+            38.3741
           ],
           [
-            20.6166,
-            38.3699
+            20.6181,
+            38.374
           ],
           [
-            20.6169,
-            38.3695
+            20.6188,
+            38.3739
           ],
           [
-            20.6172,
-            38.3691
+            20.6195,
+            38.3737
           ],
           [
-            20.6175,
-            38.3688
+            20.6202,
+            38.3736
           ],
           [
-            20.6177,
-            38.3684
+            20.6209,
+            38.3734
           ],
           [
-            20.618,
-            38.368
+            20.6216,
+            38.3732
+          ],
+          [
+            20.6223,
+            38.373
+          ],
+          [
+            20.623,
+            38.3728
+          ],
+          [
+            20.6237,
+            38.3726
+          ],
+          [
+            20.6243,
+            38.3723
+          ],
+          [
+            20.625,
+            38.372
           ]
         ]
       },
@@ -22503,84 +22565,84 @@ window.__ATLAS_DATA__ = {
             34
           ],
           [
-            -1.0821,
-            34.3698
+            -1.0903,
+            34.3888
           ],
           [
-            -0.1624,
-            34.7059
+            -0.178,
+            34.7439
           ],
           [
-            0.7591,
-            35.0083
+            0.7367,
+            35.0655
           ],
           [
-            1.6824,
-            35.2771
+            1.6539,
+            35.3534
           ],
           [
-            2.6075,
-            35.5122
+            2.5737,
+            35.6077
           ],
           [
-            3.5344,
-            35.7137
+            3.4959,
+            35.8285
           ],
           [
-            4.4631,
-            35.8815
+            4.4207,
+            36.0156
           ],
           [
-            5.3936,
-            36.0157
+            5.3479,
+            36.1691
           ],
           [
-            6.3259,
-            36.1162
+            6.2777,
+            36.289
           ],
           [
-            7.26,
-            36.183
+            7.2099,
+            36.3753
           ],
           [
-            8.1959,
-            36.2162
+            8.1447,
+            36.428
           ],
           [
-            9.1336,
-            36.2157
+            9.0819,
+            36.4471
           ],
           [
-            10.0731,
-            36.1815
+            10.0217,
+            36.4326
           ],
           [
-            11.0144,
-            36.1137
+            10.9639,
+            36.3845
           ],
           [
-            11.9575,
-            36.0122
+            11.9087,
+            36.3027
           ],
           [
-            12.9024,
-            35.8771
+            12.8559,
+            36.1874
           ],
           [
-            13.8491,
-            35.7083
+            13.8057,
+            36.0385
           ],
           [
-            14.7976,
-            35.5059
+            14.758,
+            35.8559
           ],
           [
-            15.7479,
-            35.2698
+            15.7127,
+            35.6398
           ],
           [
-            16.7,
-            35
+            16.67,
+            35.39
           ]
         ]
       },
@@ -22619,84 +22681,84 @@ window.__ATLAS_DATA__ = {
         "type": "LineString",
         "coordinates": [
           [
-            17.2,
-            35.2
+            17.16,
+            35.18
           ],
           [
-            17.3272,
-            35.4117
+            17.2889,
+            35.3933
           ],
           [
-            17.4596,
-            35.6178
+            17.423,
+            35.601
           ],
           [
-            17.5969,
-            35.8183
+            17.5621,
+            35.803
           ],
           [
-            17.7394,
-            36.0132
+            17.7064,
+            35.9993
           ],
           [
-            17.8869,
-            36.2025
+            17.8557,
+            36.1899
           ],
           [
-            18.0395,
-            36.3861
+            18.0102,
+            36.3748
           ],
           [
-            18.1972,
-            36.5642
+            18.1697,
+            36.5541
           ],
           [
-            18.3599,
-            36.7366
+            18.3344,
+            36.7277
           ],
           [
-            18.5277,
-            36.9034
+            18.5041,
+            36.8956
           ],
           [
-            18.7006,
-            37.0646
+            18.679,
+            37.0578
           ],
           [
-            18.8785,
-            37.2202
+            18.8589,
+            37.2144
           ],
           [
-            19.0615,
-            37.3702
+            19.044,
+            37.3653
           ],
           [
-            19.2496,
-            37.5146
+            19.2341,
+            37.5105
           ],
           [
-            19.4427,
-            37.6533
+            19.4294,
+            37.65
           ],
           [
-            19.6409,
-            37.7865
+            19.6297,
+            37.7839
           ],
           [
-            19.8442,
-            37.914
+            19.8352,
+            37.9121
           ],
           [
-            20.0525,
-            38.0359
+            20.0457,
+            38.0346
           ],
           [
-            20.266,
-            38.1522
+            20.2614,
+            38.1514
           ],
           [
-            20.4844,
-            38.2629
+            20.4821,
+            38.2625
           ],
           [
             20.708,
@@ -22741,52 +22803,52 @@ window.__ATLAS_DATA__ = {
         "coordinates": [
           [
             [
-              17.2,
-              35.2
+              17.16,
+              35.18
             ],
             [
-              17.3574,
-              35.3825
+              17.3204,
+              35.365
             ],
             [
-              17.5211,
-              35.5561
+              17.487,
+              35.541
             ],
             [
-              17.691,
-              35.7207
+              17.6599,
+              35.7078
             ],
             [
-              17.8671,
-              35.8764
+              17.8392,
+              35.8656
             ],
             [
-              18.0494,
-              36.0232
+              18.0247,
+              36.0142
             ],
             [
-              18.238,
-              36.161
+              18.2166,
+              36.1538
             ],
             [
-              18.4328,
-              36.2899
+              18.4147,
+              36.2842
             ],
             [
-              18.6338,
-              36.4098
+              18.6192,
+              36.4056
             ],
             [
-              18.841,
-              36.5208
+              18.8299,
+              36.5178
             ],
             [
-              19.0544,
-              36.6228
+              19.047,
+              36.621
             ],
             [
-              19.2741,
-              36.7159
+              19.2703,
+              36.715
             ],
             [
               19.5,
@@ -22795,52 +22857,52 @@ window.__ATLAS_DATA__ = {
           ],
           [
             [
-              17.2,
-              35.2
+              17.16,
+              35.18
             ],
             [
-              17.1261,
-              35.3966
+              17.0899,
+              35.3774
             ],
             [
-              17.0444,
-              35.5878
+              17.0119,
+              35.5696
             ],
             [
-              16.955,
-              35.7735
+              16.926,
+              35.7564
             ],
             [
-              16.8578,
-              35.9538
+              16.8324,
+              35.938
             ],
             [
-              16.7528,
-              36.1286
+              16.7308,
+              36.1142
             ],
             [
-              16.64,
-              36.298
+              16.6214,
+              36.2852
             ],
             [
-              16.5194,
-              36.4619
+              16.5041,
+              36.4509
             ],
             [
-              16.3911,
-              36.6204
+              16.379,
+              36.6113
             ],
             [
-              16.255,
-              36.7735
+              16.2461,
+              36.7664
             ],
             [
-              16.1111,
-              36.9211
+              16.1052,
+              36.9162
             ],
             [
-              15.9594,
-              37.0633
+              15.9565,
+              37.0608
             ],
             [
               15.8,
@@ -22849,52 +22911,52 @@ window.__ATLAS_DATA__ = {
           ],
           [
             [
-              17.2,
-              35.2
+              17.16,
+              35.18
             ],
             [
-              17.3718,
-              35.0842
+              17.3347,
+              35.0667
             ],
             [
-              17.5367,
-              34.9622
+              17.5026,
+              34.9471
             ],
             [
-              17.6945,
-              34.834
+              17.6634,
+              34.8211
             ],
             [
-              17.8453,
-              34.6996
+              17.8174,
+              34.6887
             ],
             [
-              17.9892,
-              34.5589
+              17.9645,
+              34.5499
             ],
             [
-              18.126,
-              34.412
+              18.1046,
+              34.4048
             ],
             [
-              18.2558,
-              34.2589
+              18.2378,
+              34.2533
             ],
             [
-              18.3787,
-              34.0996
+              18.3641,
+              34.0954
             ],
             [
-              18.4945,
-              33.934
+              18.4834,
+              33.9311
             ],
             [
-              18.6033,
-              33.7622
+              18.5959,
+              33.7604
             ],
             [
-              18.7052,
-              33.5842
+              18.7014,
+              33.5834
             ],
             [
               18.8,
@@ -23156,11 +23218,11 @@ window.__ATLAS_DATA__ = {
       "frameContext": null,
       "cameraBounds": [
         [
-          36.456,
+          36.447,
           19.812
         ],
         [
-          40.414,
+          40.415,
           27.655
         ]
       ],
@@ -23344,8 +23406,8 @@ window.__ATLAS_DATA__ = {
         "Journey",
         "Wanderings",
         "ProteusEpisode",
-        "ReturnHome",
         "ProteusProphecy",
+        "ReturnHome",
         "AmbushSubplot"
       ],
       "summary": "At Lacedaemon, Menelaus recounts his storm-driven wanderings from Cape Malea to Crete, Cyprus, Phoenicia, Egypt, Libya, and Proteus\u0027 cave off Pharos, while the suitors set an ambush at Asteris.",
@@ -23393,9 +23455,9 @@ window.__ATLAS_DATA__ = {
         "menelaus-leg-20",
         "menelaus-leg-21",
         "menelaus-leg-22",
-        "menelaus-leg-23",
         "menelaus-prophecy-1",
         "menelaus-prophecy-2",
+        "menelaus-leg-23",
         "suitors-ambush-1",
         "suitors-ambush-2",
         "suitors-ambush-3"
@@ -23650,21 +23712,6 @@ window.__ATLAS_DATA__ = {
         {
           "eventId": "b4-step-16",
           "character": "Menelaus",
-          "routeGroup": "ReturnHome",
-          "segmentId": "menelaus-leg-23",
-          "locationIds": [
-            33,
-            15
-          ],
-          "label": "Proteus Cave → Lacedaemon",
-          "summary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
-          "citationKeys": [
-            "4.351-381"
-          ]
-        },
-        {
-          "eventId": "b4-step-17",
-          "character": "Menelaus",
           "routeGroup": "ProteusProphecy",
           "segmentId": "menelaus-prophecy-1",
           "locationIds": [
@@ -23672,13 +23719,13 @@ window.__ATLAS_DATA__ = {
             40
           ],
           "label": "Proteus Cave → Oceanus",
-          "summary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+          "summary": "Prophecy at Proteus Cave: Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
           "citationKeys": [
             "4.554-566"
           ]
         },
         {
-          "eventId": "b4-step-18",
+          "eventId": "b4-step-17",
           "character": "Menelaus",
           "routeGroup": "ProteusProphecy",
           "segmentId": "menelaus-prophecy-2",
@@ -23687,10 +23734,25 @@ window.__ATLAS_DATA__ = {
             39
           ],
           "label": "Oceanus → Elysium",
-          "summary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+          "summary": "Prophecy at Proteus Cave: Destined afterlife of Menelaus and Helen in the Elysian Plain at world\u0027s end.",
           "citationKeys": [
             "4.554-566",
             "24.80-95"
+          ]
+        },
+        {
+          "eventId": "b4-step-18",
+          "character": "Menelaus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "menelaus-leg-23",
+          "locationIds": [
+            33,
+            4
+          ],
+          "label": "Proteus Cave → Sparta",
+          "summary": "After offering hecatombs on the Nile, Menelaus sails home with a fair wind to Sparta (Lacedaemon).",
+          "citationKeys": [
+            "4.351-381"
           ]
         },
         {
@@ -23767,7 +23829,8 @@ window.__ATLAS_DATA__ = {
       ],
       "activeSegmentIds": [
         "odysseus-leg-35",
-        "odysseus-leg-36"
+        "odysseus-leg-36",
+        "odysseus-leg-37"
       ],
       "referencedSegmentIds": [
         
@@ -23792,10 +23855,10 @@ window.__ATLAS_DATA__ = {
           "segmentId": "odysseus-leg-35",
           "locationIds": [
             1,
-            47
+            45
           ],
-          "label": "Ogygia → Scherian Coast",
-          "summary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+          "label": "Ogygia → Scheria",
+          "summary": "Eighteen-day raft voyage eastward from Ogygia to sight the shadowy mountains of Scheria.",
           "citationKeys": [
             "5.30-35"
           ]
@@ -23805,6 +23868,21 @@ window.__ATLAS_DATA__ = {
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
           "segmentId": "odysseus-leg-36",
+          "locationIds": [
+            45,
+            47
+          ],
+          "label": "Scheria → Scherian Coast",
+          "summary": "Storm-tossed Odysseus struggles toward the rocky Scherian Coast.",
+          "citationKeys": [
+            "5.30-35"
+          ]
+        },
+        {
+          "eventId": "b5-step-3",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-37",
           "locationIds": [
             47,
             48
@@ -23837,7 +23915,7 @@ window.__ATLAS_DATA__ = {
         52
       ],
       "activeSegmentIds": [
-        "odysseus-leg-37"
+        "odysseus-leg-38"
       ],
       "referencedSegmentIds": [
         
@@ -23859,7 +23937,7 @@ window.__ATLAS_DATA__ = {
           "eventId": "b6-step-1",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-37",
+          "segmentId": "odysseus-leg-38",
           "locationIds": [
             48,
             50
@@ -23921,8 +23999,8 @@ window.__ATLAS_DATA__ = {
         16
       ],
       "activeSegmentIds": [
-        "odysseus-leg-38",
-        "odysseus-leg-39"
+        "odysseus-leg-39",
+        "odysseus-leg-40"
       ],
       "referencedSegmentIds": [
         
@@ -23944,7 +24022,7 @@ window.__ATLAS_DATA__ = {
           "eventId": "b7-step-1",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-38",
+          "segmentId": "odysseus-leg-39",
           "locationIds": [
             50,
             46
@@ -23959,7 +24037,7 @@ window.__ATLAS_DATA__ = {
           "eventId": "b7-step-2",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-39",
+          "segmentId": "odysseus-leg-40",
           "locationIds": [
             46,
             51
@@ -23992,7 +24070,6 @@ window.__ATLAS_DATA__ = {
         16
       ],
       "activeSegmentIds": [
-        "odysseus-leg-40",
         "odysseus-leg-41",
         "sea-passage-57"
       ],
@@ -24016,34 +24093,19 @@ window.__ATLAS_DATA__ = {
           "eventId": "b8-step-1",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-40",
+          "segmentId": "odysseus-leg-41",
           "locationIds": [
             51,
-            45
+            52
           ],
-          "label": "Palace of Alcinous → Scheria",
-          "summary": "Assembly and games on the island of Scheria.",
+          "label": "Palace of Alcinous → Land of the Phaeacians",
+          "summary": "Assembly, athletic games, and hospitality across the Land of the Phaeacians.",
           "citationKeys": [
             "8.50-56"
           ]
         },
         {
           "eventId": "b8-step-2",
-          "character": "Odysseus",
-          "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-41",
-          "locationIds": [
-            45,
-            52
-          ],
-          "label": "Scheria → Land of the Phaeacians",
-          "summary": "Hospitality of the nobles across the Land of the Phaeacians.",
-          "citationKeys": [
-            "5.35-40"
-          ]
-        },
-        {
-          "eventId": "b8-step-3",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
           "segmentId": "sea-passage-57",
@@ -24102,11 +24164,11 @@ window.__ATLAS_DATA__ = {
       },
       "cameraBounds": [
         [
-          34.53,
+          34.553,
           -6.845
         ],
         [
-          42.07,
+          42.067,
           30.553
         ]
       ],
@@ -24270,12 +24332,12 @@ window.__ATLAS_DATA__ = {
       },
       "cameraBounds": [
         [
-          31.025,
-          -5.178
+          31.21,
+          -5.799
         ],
         [
-          39.475,
-          24.095
+          39.445,
+          24.176
         ]
       ],
       "events": [
@@ -24361,10 +24423,10 @@ window.__ATLAS_DATA__ = {
           "segmentId": "odysseus-leg-13",
           "locationIds": [
             108,
-            66
+            68
           ],
-          "label": "Home of Aeolus (Second Visit) → Telepylus",
-          "summary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+          "label": "Home of Aeolus (Second Visit) → Land of the Laestrygonians",
+          "summary": "Six days of rowing after expulsion from Aeolia to the Land of the Laestrygonians.",
           "citationKeys": [
             "10.80-132"
           ]
@@ -24375,10 +24437,10 @@ window.__ATLAS_DATA__ = {
           "routeGroup": "Wanderings",
           "segmentId": "odysseus-leg-14",
           "locationIds": [
-            66,
+            68,
             67
           ],
-          "label": "Telepylus → Laestrygonian Harbor",
+          "label": "Land of the Laestrygonians → Laestrygonian Harbor",
           "summary": "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.",
           "citationKeys": [
             "10.87-94"
@@ -24391,10 +24453,10 @@ window.__ATLAS_DATA__ = {
           "segmentId": "odysseus-leg-15",
           "locationIds": [
             67,
-            68
+            66
           ],
-          "label": "Laestrygonian Harbor → Land of the Laestrygonians",
-          "summary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+          "label": "Laestrygonian Harbor → Telepylus",
+          "summary": "Scouts climb to Telepylus and encounter giant King Antiphates before the fleet is crushed.",
           "citationKeys": [
             "10.106-132"
           ]
@@ -24405,10 +24467,10 @@ window.__ATLAS_DATA__ = {
           "routeGroup": "Circe",
           "segmentId": "odysseus-leg-16",
           "locationIds": [
-            68,
+            66,
             69
           ],
-          "label": "Land of the Laestrygonians → Aeaea",
+          "label": "Telepylus → Aeaea",
           "summary": "Odysseus\u0027 lone surviving ship cuts its cable and escapes to Circe\u0027s island of Aeaea.",
           "citationKeys": [
             "10.135-198"
@@ -24477,11 +24539,11 @@ window.__ATLAS_DATA__ = {
       },
       "cameraBounds": [
         [
-          -9.91,
+          -9.913,
           -11.8
         ],
         [
-          41.31,
+          41.333,
           55.8
         ]
       ],
@@ -24658,12 +24720,12 @@ window.__ATLAS_DATA__ = {
       },
       "cameraBounds": [
         [
-          6.19,
-          -4.85
+          6.187,
+          -4.858
         ],
         [
-          39.21,
-          19.85
+          39.233,
+          19.908
         ]
       ],
       "events": [
@@ -24844,12 +24906,12 @@ window.__ATLAS_DATA__ = {
       "frameContext": null,
       "cameraBounds": [
         [
-          34.485,
-          16.336
+          34.462,
+          16.358
         ],
         [
-          38.947,
-          22.094
+          38.95,
+          22.092
         ]
       ],
       "events": [
@@ -26305,9 +26367,9 @@ window.__ATLAS_DATA__ = {
         92,
         107,
         108,
-        66,
-        67,
         68,
+        67,
+        66,
         69,
         70,
         35,
@@ -26346,11 +26408,11 @@ window.__ATLAS_DATA__ = {
       ],
       "cameraBounds": [
         [
-          24.105,
+          28.371,
           -8.289
         ],
         [
-          43.43,
+          42.873,
           41.621
         ]
       ],
@@ -26523,10 +26585,10 @@ window.__ATLAS_DATA__ = {
           "segmentId": "odysseus-leg-13",
           "locationIds": [
             108,
-            66
+            68
           ],
-          "label": "Home of Aeolus (Second Visit) → Telepylus (Book 10)",
-          "summary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+          "label": "Home of Aeolus (Second Visit) → Land of the Laestrygonians (Book 10)",
+          "summary": "Six days of rowing after expulsion from Aeolia to the Land of the Laestrygonians.",
           "citationKeys": [
             "10.80-132"
           ]
@@ -26538,10 +26600,10 @@ window.__ATLAS_DATA__ = {
           "routeGroup": "Wanderings",
           "segmentId": "odysseus-leg-14",
           "locationIds": [
-            66,
+            68,
             67
           ],
-          "label": "Telepylus → Laestrygonian Harbor (Book 10)",
+          "label": "Land of the Laestrygonians → Laestrygonian Harbor (Book 10)",
           "summary": "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.",
           "citationKeys": [
             "10.87-94"
@@ -26555,10 +26617,10 @@ window.__ATLAS_DATA__ = {
           "segmentId": "odysseus-leg-15",
           "locationIds": [
             67,
-            68
+            66
           ],
-          "label": "Laestrygonian Harbor → Land of the Laestrygonians (Book 10)",
-          "summary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+          "label": "Laestrygonian Harbor → Telepylus (Book 10)",
+          "summary": "Scouts climb to Telepylus and encounter giant King Antiphates before the fleet is crushed.",
           "citationKeys": [
             "10.106-132"
           ]
@@ -26570,10 +26632,10 @@ window.__ATLAS_DATA__ = {
           "routeGroup": "Circe",
           "segmentId": "odysseus-leg-16",
           "locationIds": [
-            68,
+            66,
             69
           ],
-          "label": "Land of the Laestrygonians → Aeaea (Book 10)",
+          "label": "Telepylus → Aeaea (Book 10)",
           "summary": "Odysseus\u0027 lone surviving ship cuts its cable and escapes to Circe\u0027s island of Aeaea.",
           "citationKeys": [
             "10.135-198"
@@ -26762,11 +26824,11 @@ window.__ATLAS_DATA__ = {
       ],
       "cameraBounds": [
         [
-          -9.4,
+          -9.433,
           -11.8
         ],
         [
-          37.4,
+          37.653,
           55.8
         ]
       ],
@@ -26945,9 +27007,9 @@ window.__ATLAS_DATA__ = {
         31,
         32,
         33,
-        15,
         40,
-        39
+        39,
+        4
       ],
       "segmentIds": [
         "odysseus-leg-27",
@@ -26963,9 +27025,9 @@ window.__ATLAS_DATA__ = {
         "menelaus-leg-20",
         "menelaus-leg-21",
         "menelaus-leg-22",
-        "menelaus-leg-23",
         "menelaus-prophecy-1",
-        "menelaus-prophecy-2"
+        "menelaus-prophecy-2",
+        "menelaus-leg-23"
       ],
       "cameraBounds": [
         [
@@ -27190,22 +27252,6 @@ window.__ATLAS_DATA__ = {
           "eventId": "p4-step-14",
           "character": "Menelaus",
           "narrativeBook": 4,
-          "routeGroup": "ReturnHome",
-          "segmentId": "menelaus-leg-23",
-          "locationIds": [
-            33,
-            15
-          ],
-          "label": "Proteus Cave → Lacedaemon (Book 4)",
-          "summary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
-          "citationKeys": [
-            "4.351-381"
-          ]
-        },
-        {
-          "eventId": "p4-step-15",
-          "character": "Menelaus",
-          "narrativeBook": 4,
           "routeGroup": "ProteusProphecy",
           "segmentId": "menelaus-prophecy-1",
           "locationIds": [
@@ -27213,13 +27259,13 @@ window.__ATLAS_DATA__ = {
             40
           ],
           "label": "Proteus Cave → Oceanus (Book 4)",
-          "summary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+          "summary": "Prophecy at Proteus Cave: Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
           "citationKeys": [
             "4.554-566"
           ]
         },
         {
-          "eventId": "p4-step-16",
+          "eventId": "p4-step-15",
           "character": "Menelaus",
           "narrativeBook": 4,
           "routeGroup": "ProteusProphecy",
@@ -27229,10 +27275,26 @@ window.__ATLAS_DATA__ = {
             39
           ],
           "label": "Oceanus → Elysium (Book 4)",
-          "summary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+          "summary": "Prophecy at Proteus Cave: Destined afterlife of Menelaus and Helen in the Elysian Plain at world\u0027s end.",
           "citationKeys": [
             "4.554-566",
             "24.80-95"
+          ]
+        },
+        {
+          "eventId": "p4-step-16",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ReturnHome",
+          "segmentId": "menelaus-leg-23",
+          "locationIds": [
+            33,
+            4
+          ],
+          "label": "Proteus Cave → Sparta (Book 4)",
+          "summary": "After offering hecatombs on the Nile, Menelaus sails home with a fair wind to Sparta (Lacedaemon).",
+          "citationKeys": [
+            "4.351-381"
           ]
         }
       ]
@@ -27455,12 +27517,12 @@ window.__ATLAS_DATA__ = {
       "summary": "Odysseus crosses by raft from Ogygia to the liminal island of Scheria and returns aboard the Phaeacian convoy to Phorcys Harbor, while Telemachus sails back from Sparta past Pylos and Elis to Ithaca.",
       "locationIds": [
         1,
+        45,
         47,
         48,
         50,
         46,
         51,
-        45,
         52,
         49,
         84,
@@ -27504,10 +27566,10 @@ window.__ATLAS_DATA__ = {
           "segmentId": "odysseus-leg-35",
           "locationIds": [
             1,
-            47
+            45
           ],
-          "label": "Ogygia → Scherian Coast (Book 5)",
-          "summary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+          "label": "Ogygia → Scheria (Book 5)",
+          "summary": "Eighteen-day raft voyage eastward from Ogygia to sight the shadowy mountains of Scheria.",
           "citationKeys": [
             "5.30-35"
           ]
@@ -27519,6 +27581,22 @@ window.__ATLAS_DATA__ = {
           "routeGroup": "ReturnHome",
           "segmentId": "odysseus-leg-36",
           "locationIds": [
+            45,
+            47
+          ],
+          "label": "Scheria → Scherian Coast (Book 5)",
+          "summary": "Storm-tossed Odysseus struggles toward the rocky Scherian Coast.",
+          "citationKeys": [
+            "5.30-35"
+          ]
+        },
+        {
+          "eventId": "p6-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 5,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-37",
+          "locationIds": [
             47,
             48
           ],
@@ -27529,11 +27607,11 @@ window.__ATLAS_DATA__ = {
           ]
         },
         {
-          "eventId": "p6-step-3",
+          "eventId": "p6-step-4",
           "character": "Odysseus",
           "narrativeBook": 6,
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-37",
+          "segmentId": "odysseus-leg-38",
           "locationIds": [
             48,
             50
@@ -27545,11 +27623,11 @@ window.__ATLAS_DATA__ = {
           ]
         },
         {
-          "eventId": "p6-step-4",
+          "eventId": "p6-step-5",
           "character": "Odysseus",
           "narrativeBook": 7,
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-38",
+          "segmentId": "odysseus-leg-39",
           "locationIds": [
             50,
             46
@@ -27561,11 +27639,11 @@ window.__ATLAS_DATA__ = {
           ]
         },
         {
-          "eventId": "p6-step-5",
+          "eventId": "p6-step-6",
           "character": "Odysseus",
           "narrativeBook": 7,
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-39",
+          "segmentId": "odysseus-leg-40",
           "locationIds": [
             46,
             51
@@ -27577,35 +27655,19 @@ window.__ATLAS_DATA__ = {
           ]
         },
         {
-          "eventId": "p6-step-6",
-          "character": "Odysseus",
-          "narrativeBook": 8,
-          "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-40",
-          "locationIds": [
-            51,
-            45
-          ],
-          "label": "Palace of Alcinous → Scheria (Book 8)",
-          "summary": "Assembly and games on the island of Scheria.",
-          "citationKeys": [
-            "8.50-56"
-          ]
-        },
-        {
           "eventId": "p6-step-7",
           "character": "Odysseus",
           "narrativeBook": 8,
           "routeGroup": "ReturnHome",
           "segmentId": "odysseus-leg-41",
           "locationIds": [
-            45,
+            51,
             52
           ],
-          "label": "Scheria → Land of the Phaeacians (Book 8)",
-          "summary": "Hospitality of the nobles across the Land of the Phaeacians.",
+          "label": "Palace of Alcinous → Land of the Phaeacians (Book 8)",
+          "summary": "Assembly, athletic games, and hospitality across the Land of the Phaeacians.",
           "citationKeys": [
-            "5.35-40"
+            "8.50-56"
           ]
         },
         {

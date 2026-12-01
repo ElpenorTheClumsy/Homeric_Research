@@ -38,6 +38,9 @@
     this._lastRenderedId = null;
     this._lastRenderedLang = null;
     this._sheetMode = "half"; // 'peek' | 'half' | 'full' for < 768px mobile bottom sheet
+    this._artIndex = 0;
+    this._currentArtList = [];
+    this._lightboxEl = null;
 
     var self = this;
     this.state.subscribe(function (st, changedKeys) {
@@ -53,28 +56,55 @@
     this.render(this.state.get());
   }
 
+  DetailDrawer.prototype._setOpenState = function (isOpen) {
+    var wasClosed = this.container.classList.contains("is-closed");
+    this.container.classList.remove("hidden");
+    this.container.classList.toggle("is-closed", !isOpen);
+    this.container.setAttribute("aria-hidden", isOpen ? "false" : "true");
+    this.container.inert = !isOpen;
+
+    if (wasClosed === isOpen && this.mapView && this.mapView.engine) {
+      var engine = this.mapView.engine;
+      clearTimeout(this._resizeSyncTimer);
+      this._resizeSyncTimer = setTimeout(function () {
+        engine._updateViewTransform();
+      }, 240);
+    }
+  };
+
   DetailDrawer.prototype.render = function (st) {
     var locId = st.selectedLocationId;
     if (locId === null || locId === undefined) {
-      this.container.classList.add("hidden");
+      this._closeLightbox();
+      this._setOpenState(false);
       this._lastRenderedId = null;
       return;
     }
 
     var feat = this.data.getLocation(locId);
     if (!feat) {
-      this.container.classList.add("hidden");
+      this._closeLightbox();
+      this._setOpenState(false);
       return;
     }
 
-    this.container.classList.remove("hidden");
+    this._setOpenState(true);
     var isSameLocation = (this._lastRenderedId === locId);
     var savedScrollTop = (isSameLocation && this.contentEl) ? this.contentEl.scrollTop : 0;
+    if (!isSameLocation) {
+      this._closeLightbox();
+      this._artIndex = 0;
+    }
     this._lastRenderedId = locId;
     this._lastRenderedLang = st.activeTranslation || "butler";
 
     var props = feat.properties;
     var lang = this._lastRenderedLang;
+    var artList = (window.OdysseyAtlas.ArtCatalog && window.OdysseyAtlas.ArtCatalog.getArtForLocation)
+      ? window.OdysseyAtlas.ArtCatalog.getArtForLocation(props)
+      : [];
+    this._currentArtList = artList;
+    if (this._artIndex >= artList.length) this._artIndex = 0;
 
     // Collect unique citation keys across all visits
     var citationKeys = [];
@@ -96,14 +126,14 @@
     );
 
     // =========================================================================
-    // CARD 1: HEADER, ONTOLOGY BADGES & QUICK ACTIONS
+    // STICKY TOP BAR: TITLE, PARENT LINK & CLOSE BUTTON
     // =========================================================================
-    html.push('<section class="drawer-card">');
+    html.push('<div class="drawer-sticky-header">');
     if (props.clusterHeadId) {
       var headFeat = this.data.getLocation(props.clusterHeadId);
       if (headFeat) {
         html.push(
-          '<div style="margin-bottom:6px;">' +
+          '<div style="margin-bottom:5px;">' +
           '<button type="button" class="mini-text-btn" data-jump-loc-id="' + headFeat.properties.id + '" title="Inspect parent site">' +
           '&larr; Part of ' + escapeHtml(headFeat.properties.label) +
           '</button>' +
@@ -111,9 +141,8 @@
         );
       }
     }
-
     html.push('<div class="drawer-header-top">');
-    html.push('  <div>');
+    html.push('  <div style="min-width:0;">');
     html.push('    <h2 class="drawer-title">' + escapeHtml(props.label) + '</h2>');
     if (props.aliases && props.aliases.length > 0) {
       html.push('    <div class="drawer-aliases">Also known as: ' + escapeHtml(props.aliases.join(" • ")) + '</div>');
@@ -121,6 +150,46 @@
     html.push('  </div>');
     html.push('  <button type="button" id="drawer-btn-close" class="drawer-close-btn" title="Close Panel (Esc)" aria-label="Close">&times;</button>');
     html.push('</div>');
+    html.push('</div>');
+
+    // =========================================================================
+    // CARD 1: ARTWORK, ONTOLOGY BADGES & QUICK ACTIONS
+    // =========================================================================
+    html.push('<section class="drawer-card">');
+
+    // Featured Museum Artwork Showcase + Thumbnail Strip (if location has curated art)
+    if (artList.length > 0) {
+      var activeArt = artList[this._artIndex] || artList[0];
+      var heroPos = activeArt.position || "50% 50%";
+      html.push('<div class="drawer-art-showcase">');
+      html.push('  <div class="drawer-art-hero-wrap" id="drawer-art-hero-wrap" title="Click to enlarge in full-screen viewer">');
+      html.push('    <img id="drawer-art-hero-img" class="drawer-art-hero-img" src="' + escapeHtml(activeArt.src) + '" alt="' + escapeHtml(activeArt.title) + '" style="object-position:' + escapeHtml(heroPos) + ';" loading="lazy" />');
+      html.push('    <button type="button" id="drawer-art-expand-btn" class="drawer-art-expand-btn" title="View full-size artwork" aria-label="Enlarge artwork">&#x26F6;</button>');
+      if (artList.length > 1) {
+        html.push('    <button type="button" id="drawer-art-prev" class="drawer-art-nav drawer-art-prev" title="Previous artwork" aria-label="Previous artwork">&#8249;</button>');
+        html.push('    <button type="button" id="drawer-art-next" class="drawer-art-nav drawer-art-next" title="Next artwork" aria-label="Next artwork">&#8250;</button>');
+        html.push('    <span id="drawer-art-counter" class="drawer-art-counter">' + (this._artIndex + 1) + ' / ' + artList.length + '</span>');
+      }
+      html.push('  </div>');
+      html.push('  <div class="drawer-art-caption">');
+      html.push('    <div id="drawer-art-title" class="drawer-art-title">' + escapeHtml(activeArt.title) + '</div>');
+      html.push('    <div id="drawer-art-artist" class="drawer-art-artist">' + escapeHtml(activeArt.artist) + '</div>');
+      html.push('  </div>');
+      if (artList.length > 1) {
+        html.push('  <div class="drawer-art-thumbs" id="drawer-art-thumbs">');
+        for (var ai = 0; ai < artList.length; ai++) {
+          var isCur = (ai === this._artIndex);
+          var thumbPos = artList[ai].position || "50% 50%";
+          html.push(
+            '    <button type="button" class="drawer-art-thumb-btn' + (isCur ? ' active' : '') + '" data-art-idx="' + ai + '" title="' + escapeHtml(artList[ai].title) + '">' +
+            '<img src="' + escapeHtml(artList[ai].src) + '" alt="" style="object-position:' + escapeHtml(thumbPos) + ';" loading="lazy" />' +
+            '</button>'
+          );
+        }
+        html.push('  </div>');
+      }
+      html.push('</div>');
+    }
 
     html.push('<div class="badge-row">');
     html.push('  <span class="world-pill pill-' + escapeHtml(props.world) + '">' + escapeHtml(props.world) + ' World</span>');
@@ -327,11 +396,45 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url).then(function () {
             window.OdysseyAtlas.showToast("Copied link to " + props.label + "!");
+          }).catch(function () {
+            window.OdysseyAtlas.showToast("Deep link in address bar: " + window.location.hash);
           });
         } else {
           window.OdysseyAtlas.showToast("Deep link in address bar: " + window.location.hash);
         }
       });
+    }
+
+    // Artwork Showcase Controls (Prev/Next, Thumbnails, Lightbox Enlarge)
+    if (this._currentArtList && this._currentArtList.length > 0) {
+      var heroImg = document.getElementById("drawer-art-hero-img");
+      var expandBtn = document.getElementById("drawer-art-expand-btn");
+      var prevBtn = document.getElementById("drawer-art-prev");
+      var nextBtn = document.getElementById("drawer-art-next");
+      var thumbBtns = this.contentEl.querySelectorAll("[data-art-idx]");
+
+      var openLb = function () { self._openLightbox(props.label); };
+      if (heroImg) heroImg.addEventListener("click", openLb);
+      if (expandBtn) expandBtn.addEventListener("click", function (e) { e.stopPropagation(); openLb(); });
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          self._setActiveArtIndex((self._artIndex - 1 + self._currentArtList.length) % self._currentArtList.length);
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          self._setActiveArtIndex((self._artIndex + 1) % self._currentArtList.length);
+        });
+      }
+      for (var ti = 0; ti < thumbBtns.length; ti++) {
+        thumbBtns[ti].addEventListener("click", function (e) {
+          var idx = parseInt(e.currentTarget.getAttribute("data-art-idx"), 10);
+          self._setActiveArtIndex(idx);
+        });
+      }
     }
 
     // Edition Switcher Tabs
@@ -467,6 +570,142 @@
       isPlaying: false
     });
     window.OdysseyAtlas.showToast("Jumped to Book " + bookNum + " (Step " + (stepIdx + 1) + ")");
+  };
+
+  DetailDrawer.prototype._setActiveArtIndex = function (idx) {
+    if (!this._currentArtList || !this._currentArtList.length) return;
+    this._artIndex = Math.max(0, Math.min(this._currentArtList.length - 1, idx));
+    var art = this._currentArtList[this._artIndex];
+
+    var heroImg = document.getElementById("drawer-art-hero-img");
+    var titleEl = document.getElementById("drawer-art-title");
+    var artistEl = document.getElementById("drawer-art-artist");
+    var counterEl = document.getElementById("drawer-art-counter");
+    if (heroImg) {
+      heroImg.src = art.src;
+      heroImg.alt = art.title;
+      heroImg.style.objectPosition = art.position || "50% 50%";
+    }
+    if (titleEl) titleEl.textContent = art.title;
+    if (artistEl) artistEl.textContent = art.artist;
+    if (counterEl) counterEl.textContent = (this._artIndex + 1) + " / " + this._currentArtList.length;
+
+    var thumbs = this.contentEl.querySelectorAll("[data-art-idx]");
+    for (var i = 0; i < thumbs.length; i++) {
+      var ti = parseInt(thumbs[i].getAttribute("data-art-idx"), 10);
+      thumbs[i].classList.toggle("active", ti === this._artIndex);
+    }
+
+    if (this._lightboxEl && !this._lightboxEl.classList.contains("hidden")) {
+      this._syncLightboxContent();
+    }
+  };
+
+  DetailDrawer.prototype._ensureLightbox = function () {
+    if (this._lightboxEl) return this._lightboxEl;
+    var self = this;
+    var lb = document.createElement("div");
+    lb.id = "art-lightbox-modal";
+    lb.className = "art-lightbox-modal hidden";
+    lb.setAttribute("role", "dialog");
+    lb.setAttribute("aria-modal", "true");
+    lb.setAttribute("aria-label", "Artwork Full-Screen Viewer");
+    lb.innerHTML = [
+      '<div class="art-lightbox-backdrop" data-lb-close="1"></div>',
+      '<div class="art-lightbox-frame">',
+      '  <button type="button" class="art-lightbox-close" data-lb-close="1" title="Close (Esc)" aria-label="Close">&times;</button>',
+      '  <button type="button" id="lb-btn-prev" class="art-lightbox-nav art-lightbox-prev" title="Previous (&larr;)" aria-label="Previous">&#8249;</button>',
+      '  <div class="art-lightbox-img-stage">',
+      '    <img id="lb-img" class="art-lightbox-img" src="" alt="" />',
+      '  </div>',
+      '  <button type="button" id="lb-btn-next" class="art-lightbox-nav art-lightbox-next" title="Next (&rarr;)" aria-label="Next">&#8250;</button>',
+      '  <div class="art-lightbox-footer">',
+      '    <div>',
+      '      <div id="lb-title" class="art-lightbox-title"></div>',
+      '      <div id="lb-artist" class="art-lightbox-artist"></div>',
+      '    </div>',
+      '    <div id="lb-counter" class="art-lightbox-counter"></div>',
+      '  </div>',
+      '</div>'
+    ].join("");
+    document.body.appendChild(lb);
+    this._lightboxEl = lb;
+
+    var closeEls = lb.querySelectorAll("[data-lb-close]");
+    for (var i = 0; i < closeEls.length; i++) {
+      closeEls[i].addEventListener("click", function () { self._closeLightbox(); });
+    }
+    var prevBtn = document.getElementById("lb-btn-prev");
+    var nextBtn = document.getElementById("lb-btn-next");
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        self._setActiveArtIndex((self._artIndex - 1 + self._currentArtList.length) % self._currentArtList.length);
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        self._setActiveArtIndex((self._artIndex + 1) % self._currentArtList.length);
+      });
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (!self._lightboxEl || self._lightboxEl.classList.contains("hidden")) return;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        self._closeLightbox();
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        if (self._currentArtList.length > 1) {
+          self._setActiveArtIndex((self._artIndex - 1 + self._currentArtList.length) % self._currentArtList.length);
+        }
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        if (self._currentArtList.length > 1) {
+          self._setActiveArtIndex((self._artIndex + 1) % self._currentArtList.length);
+        }
+      } else if (e.code === "Space" || e.key === "1" || e.key === "2" || e.key === "3" || e.key === "4") {
+        // Prevent background timeline/layer shortcuts while viewing full-screen artwork
+        e.preventDefault();
+        e.stopImmediatePropagation();
+      }
+    }, true);
+
+    return lb;
+  };
+
+  DetailDrawer.prototype._syncLightboxContent = function () {
+    if (!this._currentArtList || !this._currentArtList.length) return;
+    var art = this._currentArtList[this._artIndex] || this._currentArtList[0];
+    var imgEl = document.getElementById("lb-img");
+    var titleEl = document.getElementById("lb-title");
+    var artistEl = document.getElementById("lb-artist");
+    var counterEl = document.getElementById("lb-counter");
+    var prevBtn = document.getElementById("lb-btn-prev");
+    var nextBtn = document.getElementById("lb-btn-next");
+    if (imgEl) { imgEl.src = art.src; imgEl.alt = art.title; }
+    if (titleEl) titleEl.textContent = art.title;
+    if (artistEl) artistEl.textContent = art.artist + (this._lightboxPlaceName ? (" • " + this._lightboxPlaceName) : "");
+    if (counterEl) counterEl.textContent = this._currentArtList.length > 1 ? ((this._artIndex + 1) + " / " + this._currentArtList.length) : "";
+    var showNav = this._currentArtList.length > 1;
+    if (prevBtn) prevBtn.style.display = showNav ? "" : "none";
+    if (nextBtn) nextBtn.style.display = showNav ? "" : "none";
+  };
+
+  DetailDrawer.prototype._openLightbox = function (placeName) {
+    if (!this._currentArtList || !this._currentArtList.length) return;
+    this._lightboxPlaceName = placeName || "";
+    var lb = this._ensureLightbox();
+    this._syncLightboxContent();
+    lb.classList.remove("hidden");
+  };
+
+  DetailDrawer.prototype._closeLightbox = function () {
+    if (this._lightboxEl) {
+      this._lightboxEl.classList.add("hidden");
+    }
   };
 
   window.OdysseyAtlas.DetailDrawer = DetailDrawer;

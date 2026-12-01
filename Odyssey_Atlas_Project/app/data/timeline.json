@@ -221,11 +221,11 @@
       "frameContext": null,
       "cameraBounds": [
         [
-          36.456,
+          36.447,
           19.812
         ],
         [
-          40.414,
+          40.415,
           27.655
         ]
       ],
@@ -409,8 +409,8 @@
         "Journey",
         "Wanderings",
         "ProteusEpisode",
-        "ReturnHome",
         "ProteusProphecy",
+        "ReturnHome",
         "AmbushSubplot"
       ],
       "summary": "At Lacedaemon, Menelaus recounts his storm-driven wanderings from Cape Malea to Crete, Cyprus, Phoenicia, Egypt, Libya, and Proteus\u0027 cave off Pharos, while the suitors set an ambush at Asteris.",
@@ -458,9 +458,9 @@
         "menelaus-leg-20",
         "menelaus-leg-21",
         "menelaus-leg-22",
-        "menelaus-leg-23",
         "menelaus-prophecy-1",
         "menelaus-prophecy-2",
+        "menelaus-leg-23",
         "suitors-ambush-1",
         "suitors-ambush-2",
         "suitors-ambush-3"
@@ -715,21 +715,6 @@
         {
           "eventId": "b4-step-16",
           "character": "Menelaus",
-          "routeGroup": "ReturnHome",
-          "segmentId": "menelaus-leg-23",
-          "locationIds": [
-            33,
-            15
-          ],
-          "label": "Proteus Cave → Lacedaemon",
-          "summary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
-          "citationKeys": [
-            "4.351-381"
-          ]
-        },
-        {
-          "eventId": "b4-step-17",
-          "character": "Menelaus",
           "routeGroup": "ProteusProphecy",
           "segmentId": "menelaus-prophecy-1",
           "locationIds": [
@@ -737,13 +722,13 @@
             40
           ],
           "label": "Proteus Cave → Oceanus",
-          "summary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+          "summary": "Prophecy at Proteus Cave: Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
           "citationKeys": [
             "4.554-566"
           ]
         },
         {
-          "eventId": "b4-step-18",
+          "eventId": "b4-step-17",
           "character": "Menelaus",
           "routeGroup": "ProteusProphecy",
           "segmentId": "menelaus-prophecy-2",
@@ -752,10 +737,25 @@
             39
           ],
           "label": "Oceanus → Elysium",
-          "summary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+          "summary": "Prophecy at Proteus Cave: Destined afterlife of Menelaus and Helen in the Elysian Plain at world\u0027s end.",
           "citationKeys": [
             "4.554-566",
             "24.80-95"
+          ]
+        },
+        {
+          "eventId": "b4-step-18",
+          "character": "Menelaus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "menelaus-leg-23",
+          "locationIds": [
+            33,
+            4
+          ],
+          "label": "Proteus Cave → Sparta",
+          "summary": "After offering hecatombs on the Nile, Menelaus sails home with a fair wind to Sparta (Lacedaemon).",
+          "citationKeys": [
+            "4.351-381"
           ]
         },
         {
@@ -832,7 +832,8 @@
       ],
       "activeSegmentIds": [
         "odysseus-leg-35",
-        "odysseus-leg-36"
+        "odysseus-leg-36",
+        "odysseus-leg-37"
       ],
       "referencedSegmentIds": [
         
@@ -857,10 +858,10 @@
           "segmentId": "odysseus-leg-35",
           "locationIds": [
             1,
-            47
+            45
           ],
-          "label": "Ogygia → Scherian Coast",
-          "summary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+          "label": "Ogygia → Scheria",
+          "summary": "Eighteen-day raft voyage eastward from Ogygia to sight the shadowy mountains of Scheria.",
           "citationKeys": [
             "5.30-35"
           ]
@@ -870,6 +871,21 @@
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
           "segmentId": "odysseus-leg-36",
+          "locationIds": [
+            45,
+            47
+          ],
+          "label": "Scheria → Scherian Coast",
+          "summary": "Storm-tossed Odysseus struggles toward the rocky Scherian Coast.",
+          "citationKeys": [
+            "5.30-35"
+          ]
+        },
+        {
+          "eventId": "b5-step-3",
+          "character": "Odysseus",
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-37",
           "locationIds": [
             47,
             48
@@ -902,7 +918,7 @@
         52
       ],
       "activeSegmentIds": [
-        "odysseus-leg-37"
+        "odysseus-leg-38"
       ],
       "referencedSegmentIds": [
         
@@ -924,7 +940,7 @@
           "eventId": "b6-step-1",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-37",
+          "segmentId": "odysseus-leg-38",
           "locationIds": [
             48,
             50
@@ -986,8 +1002,8 @@
         16
       ],
       "activeSegmentIds": [
-        "odysseus-leg-38",
-        "odysseus-leg-39"
+        "odysseus-leg-39",
+        "odysseus-leg-40"
       ],
       "referencedSegmentIds": [
         
@@ -1009,7 +1025,7 @@
           "eventId": "b7-step-1",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-38",
+          "segmentId": "odysseus-leg-39",
           "locationIds": [
             50,
             46
@@ -1024,7 +1040,7 @@
           "eventId": "b7-step-2",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-39",
+          "segmentId": "odysseus-leg-40",
           "locationIds": [
             46,
             51
@@ -1057,7 +1073,6 @@
         16
       ],
       "activeSegmentIds": [
-        "odysseus-leg-40",
         "odysseus-leg-41",
         "sea-passage-57"
       ],
@@ -1081,34 +1096,19 @@
           "eventId": "b8-step-1",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-40",
+          "segmentId": "odysseus-leg-41",
           "locationIds": [
             51,
-            45
+            52
           ],
-          "label": "Palace of Alcinous → Scheria",
-          "summary": "Assembly and games on the island of Scheria.",
+          "label": "Palace of Alcinous → Land of the Phaeacians",
+          "summary": "Assembly, athletic games, and hospitality across the Land of the Phaeacians.",
           "citationKeys": [
             "8.50-56"
           ]
         },
         {
           "eventId": "b8-step-2",
-          "character": "Odysseus",
-          "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-41",
-          "locationIds": [
-            45,
-            52
-          ],
-          "label": "Scheria → Land of the Phaeacians",
-          "summary": "Hospitality of the nobles across the Land of the Phaeacians.",
-          "citationKeys": [
-            "5.35-40"
-          ]
-        },
-        {
-          "eventId": "b8-step-3",
           "character": "Odysseus",
           "routeGroup": "ReturnHome",
           "segmentId": "sea-passage-57",
@@ -1167,11 +1167,11 @@
       },
       "cameraBounds": [
         [
-          34.53,
+          34.553,
           -6.845
         ],
         [
-          42.07,
+          42.067,
           30.553
         ]
       ],
@@ -1335,12 +1335,12 @@
       },
       "cameraBounds": [
         [
-          31.025,
-          -5.178
+          31.21,
+          -5.799
         ],
         [
-          39.475,
-          24.095
+          39.445,
+          24.176
         ]
       ],
       "events": [
@@ -1426,10 +1426,10 @@
           "segmentId": "odysseus-leg-13",
           "locationIds": [
             108,
-            66
+            68
           ],
-          "label": "Home of Aeolus (Second Visit) → Telepylus",
-          "summary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+          "label": "Home of Aeolus (Second Visit) → Land of the Laestrygonians",
+          "summary": "Six days of rowing after expulsion from Aeolia to the Land of the Laestrygonians.",
           "citationKeys": [
             "10.80-132"
           ]
@@ -1440,10 +1440,10 @@
           "routeGroup": "Wanderings",
           "segmentId": "odysseus-leg-14",
           "locationIds": [
-            66,
+            68,
             67
           ],
-          "label": "Telepylus → Laestrygonian Harbor",
+          "label": "Land of the Laestrygonians → Laestrygonian Harbor",
           "summary": "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.",
           "citationKeys": [
             "10.87-94"
@@ -1456,10 +1456,10 @@
           "segmentId": "odysseus-leg-15",
           "locationIds": [
             67,
-            68
+            66
           ],
-          "label": "Laestrygonian Harbor → Land of the Laestrygonians",
-          "summary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+          "label": "Laestrygonian Harbor → Telepylus",
+          "summary": "Scouts climb to Telepylus and encounter giant King Antiphates before the fleet is crushed.",
           "citationKeys": [
             "10.106-132"
           ]
@@ -1470,10 +1470,10 @@
           "routeGroup": "Circe",
           "segmentId": "odysseus-leg-16",
           "locationIds": [
-            68,
+            66,
             69
           ],
-          "label": "Land of the Laestrygonians → Aeaea",
+          "label": "Telepylus → Aeaea",
           "summary": "Odysseus\u0027 lone surviving ship cuts its cable and escapes to Circe\u0027s island of Aeaea.",
           "citationKeys": [
             "10.135-198"
@@ -1542,11 +1542,11 @@
       },
       "cameraBounds": [
         [
-          -9.91,
+          -9.913,
           -11.8
         ],
         [
-          41.31,
+          41.333,
           55.8
         ]
       ],
@@ -1723,12 +1723,12 @@
       },
       "cameraBounds": [
         [
-          6.19,
-          -4.85
+          6.187,
+          -4.858
         ],
         [
-          39.21,
-          19.85
+          39.233,
+          19.908
         ]
       ],
       "events": [
@@ -1909,12 +1909,12 @@
       "frameContext": null,
       "cameraBounds": [
         [
-          34.485,
-          16.336
+          34.462,
+          16.358
         ],
         [
-          38.947,
-          22.094
+          38.95,
+          22.092
         ]
       ],
       "events": [
@@ -3370,9 +3370,9 @@
         92,
         107,
         108,
-        66,
-        67,
         68,
+        67,
+        66,
         69,
         70,
         35,
@@ -3411,11 +3411,11 @@
       ],
       "cameraBounds": [
         [
-          24.105,
+          28.371,
           -8.289
         ],
         [
-          43.43,
+          42.873,
           41.621
         ]
       ],
@@ -3588,10 +3588,10 @@
           "segmentId": "odysseus-leg-13",
           "locationIds": [
             108,
-            66
+            68
           ],
-          "label": "Home of Aeolus (Second Visit) → Telepylus (Book 10)",
-          "summary": "Six days of rowing after expulsion from Aeolia to Telepylus of the Laestrygonians.",
+          "label": "Home of Aeolus (Second Visit) → Land of the Laestrygonians (Book 10)",
+          "summary": "Six days of rowing after expulsion from Aeolia to the Land of the Laestrygonians.",
           "citationKeys": [
             "10.80-132"
           ]
@@ -3603,10 +3603,10 @@
           "routeGroup": "Wanderings",
           "segmentId": "odysseus-leg-14",
           "locationIds": [
-            66,
+            68,
             67
           ],
-          "label": "Telepylus → Laestrygonian Harbor (Book 10)",
+          "label": "Land of the Laestrygonians → Laestrygonian Harbor (Book 10)",
           "summary": "Eleven ships enter the narrow cliff-enclosed Laestrygonian Harbor.",
           "citationKeys": [
             "10.87-94"
@@ -3620,10 +3620,10 @@
           "segmentId": "odysseus-leg-15",
           "locationIds": [
             67,
-            68
+            66
           ],
-          "label": "Laestrygonian Harbor → Land of the Laestrygonians (Book 10)",
-          "summary": "Scouts encounter King Antiphates in the Land of the Laestrygonians.",
+          "label": "Laestrygonian Harbor → Telepylus (Book 10)",
+          "summary": "Scouts climb to Telepylus and encounter giant King Antiphates before the fleet is crushed.",
           "citationKeys": [
             "10.106-132"
           ]
@@ -3635,10 +3635,10 @@
           "routeGroup": "Circe",
           "segmentId": "odysseus-leg-16",
           "locationIds": [
-            68,
+            66,
             69
           ],
-          "label": "Land of the Laestrygonians → Aeaea (Book 10)",
+          "label": "Telepylus → Aeaea (Book 10)",
           "summary": "Odysseus\u0027 lone surviving ship cuts its cable and escapes to Circe\u0027s island of Aeaea.",
           "citationKeys": [
             "10.135-198"
@@ -3827,11 +3827,11 @@
       ],
       "cameraBounds": [
         [
-          -9.4,
+          -9.433,
           -11.8
         ],
         [
-          37.4,
+          37.653,
           55.8
         ]
       ],
@@ -4010,9 +4010,9 @@
         31,
         32,
         33,
-        15,
         40,
-        39
+        39,
+        4
       ],
       "segmentIds": [
         "odysseus-leg-27",
@@ -4028,9 +4028,9 @@
         "menelaus-leg-20",
         "menelaus-leg-21",
         "menelaus-leg-22",
-        "menelaus-leg-23",
         "menelaus-prophecy-1",
-        "menelaus-prophecy-2"
+        "menelaus-prophecy-2",
+        "menelaus-leg-23"
       ],
       "cameraBounds": [
         [
@@ -4255,22 +4255,6 @@
           "eventId": "p4-step-14",
           "character": "Menelaus",
           "narrativeBook": 4,
-          "routeGroup": "ReturnHome",
-          "segmentId": "menelaus-leg-23",
-          "locationIds": [
-            33,
-            15
-          ],
-          "label": "Proteus Cave → Lacedaemon (Book 4)",
-          "summary": "After offering hecatombs on the Nile, Menelaus sails home to Lacedaemon.",
-          "citationKeys": [
-            "4.351-381"
-          ]
-        },
-        {
-          "eventId": "p4-step-15",
-          "character": "Menelaus",
-          "narrativeBook": 4,
           "routeGroup": "ProteusProphecy",
           "segmentId": "menelaus-prophecy-1",
           "locationIds": [
@@ -4278,13 +4262,13 @@
             40
           ],
           "label": "Proteus Cave → Oceanus (Book 4)",
-          "summary": "Proteus prophesies that Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
+          "summary": "Prophecy at Proteus Cave: Menelaus will not die in Argos, but be sent by the gods to the cosmic stream of Oceanus.",
           "citationKeys": [
             "4.554-566"
           ]
         },
         {
-          "eventId": "p4-step-16",
+          "eventId": "p4-step-15",
           "character": "Menelaus",
           "narrativeBook": 4,
           "routeGroup": "ProteusProphecy",
@@ -4294,10 +4278,26 @@
             39
           ],
           "label": "Oceanus → Elysium (Book 4)",
-          "summary": "Destined dwelling of Menelaus and Helen in the Elysian Plain at the ends of the earth.",
+          "summary": "Prophecy at Proteus Cave: Destined afterlife of Menelaus and Helen in the Elysian Plain at world\u0027s end.",
           "citationKeys": [
             "4.554-566",
             "24.80-95"
+          ]
+        },
+        {
+          "eventId": "p4-step-16",
+          "character": "Menelaus",
+          "narrativeBook": 4,
+          "routeGroup": "ReturnHome",
+          "segmentId": "menelaus-leg-23",
+          "locationIds": [
+            33,
+            4
+          ],
+          "label": "Proteus Cave → Sparta (Book 4)",
+          "summary": "After offering hecatombs on the Nile, Menelaus sails home with a fair wind to Sparta (Lacedaemon).",
+          "citationKeys": [
+            "4.351-381"
           ]
         }
       ]
@@ -4520,12 +4520,12 @@
       "summary": "Odysseus crosses by raft from Ogygia to the liminal island of Scheria and returns aboard the Phaeacian convoy to Phorcys Harbor, while Telemachus sails back from Sparta past Pylos and Elis to Ithaca.",
       "locationIds": [
         1,
+        45,
         47,
         48,
         50,
         46,
         51,
-        45,
         52,
         49,
         84,
@@ -4569,10 +4569,10 @@
           "segmentId": "odysseus-leg-35",
           "locationIds": [
             1,
-            47
+            45
           ],
-          "label": "Ogygia → Scherian Coast (Book 5)",
-          "summary": "Eighteen-day raft voyage eastward from Ogygia to the rocky Scherian Coast.",
+          "label": "Ogygia → Scheria (Book 5)",
+          "summary": "Eighteen-day raft voyage eastward from Ogygia to sight the shadowy mountains of Scheria.",
           "citationKeys": [
             "5.30-35"
           ]
@@ -4584,6 +4584,22 @@
           "routeGroup": "ReturnHome",
           "segmentId": "odysseus-leg-36",
           "locationIds": [
+            45,
+            47
+          ],
+          "label": "Scheria → Scherian Coast (Book 5)",
+          "summary": "Storm-tossed Odysseus struggles toward the rocky Scherian Coast.",
+          "citationKeys": [
+            "5.30-35"
+          ]
+        },
+        {
+          "eventId": "p6-step-3",
+          "character": "Odysseus",
+          "narrativeBook": 5,
+          "routeGroup": "ReturnHome",
+          "segmentId": "odysseus-leg-37",
+          "locationIds": [
             47,
             48
           ],
@@ -4594,11 +4610,11 @@
           ]
         },
         {
-          "eventId": "p6-step-3",
+          "eventId": "p6-step-4",
           "character": "Odysseus",
           "narrativeBook": 6,
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-37",
+          "segmentId": "odysseus-leg-38",
           "locationIds": [
             48,
             50
@@ -4610,11 +4626,11 @@
           ]
         },
         {
-          "eventId": "p6-step-4",
+          "eventId": "p6-step-5",
           "character": "Odysseus",
           "narrativeBook": 7,
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-38",
+          "segmentId": "odysseus-leg-39",
           "locationIds": [
             50,
             46
@@ -4626,11 +4642,11 @@
           ]
         },
         {
-          "eventId": "p6-step-5",
+          "eventId": "p6-step-6",
           "character": "Odysseus",
           "narrativeBook": 7,
           "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-39",
+          "segmentId": "odysseus-leg-40",
           "locationIds": [
             46,
             51
@@ -4642,35 +4658,19 @@
           ]
         },
         {
-          "eventId": "p6-step-6",
-          "character": "Odysseus",
-          "narrativeBook": 8,
-          "routeGroup": "ReturnHome",
-          "segmentId": "odysseus-leg-40",
-          "locationIds": [
-            51,
-            45
-          ],
-          "label": "Palace of Alcinous → Scheria (Book 8)",
-          "summary": "Assembly and games on the island of Scheria.",
-          "citationKeys": [
-            "8.50-56"
-          ]
-        },
-        {
           "eventId": "p6-step-7",
           "character": "Odysseus",
           "narrativeBook": 8,
           "routeGroup": "ReturnHome",
           "segmentId": "odysseus-leg-41",
           "locationIds": [
-            45,
+            51,
             52
           ],
-          "label": "Scheria → Land of the Phaeacians (Book 8)",
-          "summary": "Hospitality of the nobles across the Land of the Phaeacians.",
+          "label": "Palace of Alcinous → Land of the Phaeacians (Book 8)",
+          "summary": "Assembly, athletic games, and hospitality across the Land of the Phaeacians.",
           "citationKeys": [
-            "5.35-40"
+            "8.50-56"
           ]
         },
         {

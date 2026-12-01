@@ -23,6 +23,15 @@
     7: "7. Palace & Peace"
   };
 
+  var HOMERIC_ARCS = [
+    { start: 1, end: 4, label: "Telemachy" },
+    { start: 5, end: 8, label: "Ogygia & Scheria" },
+    { start: 9, end: 12, label: "Flashback (Apologoi)", isFlashback: true },
+    { start: 13, end: 16, label: "Return to Ithaca" },
+    { start: 17, end: 20, label: "Palace & Disguise" },
+    { start: 21, end: 24, label: "Reckoning & Peace" }
+  ];
+
   function TimelineBar(containerId, stateStore, dataLoader, mapView) {
     this.container = document.getElementById(containerId);
     this.state = stateStore;
@@ -30,6 +39,7 @@
     this.mapView = mapView;
 
     this._playTimer = null;
+    this._isCollapsed = false;
     this._renderShell();
     this._bindEvents();
     this._bindKeyboard();
@@ -47,31 +57,52 @@
   TimelineBar.prototype._renderShell = function () {
     this.container.innerHTML = [
       '<div class="timeline-top-row">',
-      '  <div class="timeline-controls-group">',
-      '    <div class="segmented-switch" role="group" aria-label="Timeline Story Mode">',
-      '      <button type="button" class="seg-btn" data-mode-btn="narrative" title="Homer\'s Storytelling Order (Books 1–24)">Narrative (Books 1–24)</button>',
-      '      <button type="button" class="seg-btn" data-mode-btn="chronological" title="Actual Story-Time Order (Phases 1–7)">Chronological (1–7)</button>',
-      '    </div>',
-      '    <div class="segmented-switch" role="group" aria-label="Timeline Filter Scope">',
-      '      <button type="button" class="seg-btn" data-scope-btn="all" title="Show Full Unfiltered Atlas">All Atlas</button>',
-      '      <button type="button" class="seg-btn" data-scope-btn="cumulative" title="Show Journey Cumulative Up to Current Point">Cumulative</button>',
-      '      <button type="button" class="seg-btn" data-scope-btn="active" title="Isolate Only Current Book or Phase">Active Only</button>',
-      '    </div>',
+      '  <div class="timeline-controls-group timeline-transport-cluster">',
       '    <button type="button" id="tl-btn-prev-major" class="transport-btn" title="Previous Book / Phase">|&lt;</button>',
       '    <button type="button" id="tl-btn-prev-step" class="transport-btn" title="Previous Sub-Step (&larr;)">&lt;</button>',
-      '    <button type="button" id="tl-btn-play" class="transport-btn" title="Play / Pause Journey Animation (Space)">&#9654; Play</button>',
+      '    <button type="button" id="tl-btn-play" class="transport-btn transport-btn-primary" title="Play / Pause Journey Animation (Space)">&#9654; Play</button>',
       '    <button type="button" id="tl-btn-next-step" class="transport-btn" title="Next Sub-Step (&rarr;)">&gt;</button>',
       '    <button type="button" id="tl-btn-next-major" class="transport-btn" title="Next Book / Phase">&gt;|</button>',
-      '    <button type="button" id="tl-btn-speed" class="transport-btn" title="Toggle Playback Speed (1x / 2x)">1x</button>',
-      '    <label class="layer-toggle-row" style="color:#e6d7b8;font-size:11.5px;padding:0 4px;" title="Automatically pan and zoom camera as story progresses">',
+      '  </div>',
+      '  <div id="timeline-story-banner" class="timeline-story-banner"></div>',
+      '  <div class="timeline-controls-group timeline-options-cluster">',
+      '    <div class="timeline-switch-wrap">',
+      '      <span class="timeline-switch-label">Follow</span>',
+      '      <select id="tl-select-traveler" class="timeline-select" aria-label="Track a specific traveler" title="Follow all travelers or isolate one character\'s journey">',
+      '        <option value="all">All Travelers</option>',
+      '        <option value="Odysseus">Odysseus Only</option>',
+      '        <option value="Telemachus">Telemachus Only</option>',
+      '        <option value="Menelaus">Menelaus Only</option>',
+      '        <option value="Suitors">Suitors &amp; Hermes</option>',
+      '      </select>',
+      '    </div>',
+      '    <div class="timeline-switch-wrap">',
+      '      <span class="timeline-switch-label">Order</span>',
+      '      <div class="segmented-switch" role="group" aria-label="Timeline Story Mode">',
+      '        <button type="button" class="seg-btn" data-mode-btn="narrative" title="Homer\'s Storytelling Order (Books 1–24)">As Told</button>',
+      '        <button type="button" class="seg-btn" data-mode-btn="chronological" title="Actual Story-Time Order (Phases 1–7)">Chrono</button>',
+      '      </div>',
+      '    </div>',
+      '    <div class="timeline-switch-wrap">',
+      '      <span class="timeline-switch-label">Show</span>',
+      '      <div class="segmented-switch" role="group" aria-label="Timeline Filter Scope">',
+      '        <button type="button" class="seg-btn" data-scope-btn="all" title="Show Full Unfiltered Atlas">Full Map</button>',
+      '        <button type="button" class="seg-btn" data-scope-btn="cumulative" title="Show Journey Cumulative Up to Current Point">So Far</button>',
+      '        <button type="button" class="seg-btn" data-scope-btn="active" title="Isolate Only Current Book or Phase">This Book</button>',
+      '      </div>',
+      '    </div>',
+      '    <button type="button" id="tl-btn-speed" class="transport-btn transport-btn-subtle" title="Toggle Playback Speed (1x / 2x)">1x</button>',
+      '    <label class="timeline-autofocus-toggle" title="Automatically pan and zoom camera as story progresses">',
       '      <input type="checkbox" id="tl-cb-autofocus" checked />',
       '      <span>Auto-Focus</span>',
       '    </label>',
+      '    <button type="button" id="tl-btn-collapse" class="transport-btn transport-btn-subtle timeline-collapse-btn" title="Minimize or expand timeline tracks" aria-expanded="true">&#9662; Hide</button>',
       '  </div>',
-      '  <div id="timeline-story-banner" class="timeline-story-banner"></div>',
       '</div>',
-      '<div id="timeline-substep-strip" class="substep-strip"></div>',
-      '<div id="timeline-scrubber-track" class="scrubber-track"></div>'
+      '<div class="timeline-collapsible-body">',
+      '  <div id="timeline-scrubber-track" class="scrubber-track"></div>',
+      '  <div id="timeline-substep-strip" class="substep-strip"></div>',
+      '</div>'
     ].join("\n");
   };
 
@@ -83,8 +114,90 @@
     }
   };
 
+  TimelineBar.prototype._eventMatchesCharacters = function (ev, activeChars) {
+    if (!ev) return false;
+    if (!activeChars || activeChars.length === 0) return false;
+    if (ev.character) {
+      return activeChars.indexOf(ev.character) >= 0;
+    }
+    if (ev.characters && ev.characters.length) {
+      for (var i = 0; i < ev.characters.length; i++) {
+        if (activeChars.indexOf(ev.characters[i]) >= 0) return true;
+      }
+      return false;
+    }
+    return true;
+  };
+
+  TimelineBar.prototype._findMatchingStepIndex = function (containerObj, activeChars, startIdx, delta) {
+    var evs = (containerObj && containerObj.events) ? containerObj.events : [];
+    for (var i = startIdx; i >= 0 && i < evs.length; i += delta) {
+      if (this._eventMatchesCharacters(evs[i], activeChars)) {
+        return i;
+      }
+    }
+    return -1;
+  };
+
+  TimelineBar.prototype._findMatchingContainer = function (st, startNum, delta, activeChars) {
+    var maxNum = st.timelineMode === "narrative" ? 24 : 7;
+    var lookup = st.timelineMode === "narrative" ? this.data.bookByNumber : this.data.phaseByNumber;
+    for (var n = startNum; n >= 1 && n <= maxNum; n += delta) {
+      var obj = lookup[n];
+      if (!obj || !obj.events || !obj.events.length) continue;
+      var stepIdx = delta > 0
+        ? this._findMatchingStepIndex(obj, activeChars, 0, 1)
+        : this._findMatchingStepIndex(obj, activeChars, obj.events.length - 1, -1);
+      if (stepIdx >= 0) {
+        return { num: n, stepIdx: stepIdx };
+      }
+    }
+    return null;
+  };
+
   TimelineBar.prototype._bindEvents = function () {
     var self = this;
+
+    // Follow Traveler Dropdown (Solo Character Tracking)
+    var travelerSel = document.getElementById("tl-select-traveler");
+    if (travelerSel) {
+      travelerSel.addEventListener("change", function (e) {
+        var val = e.target.value;
+        var st = self.state.get();
+        var nextChars = val === "all"
+          ? ["Odysseus", "Telemachus", "Menelaus", "Suitors"]
+          : [val];
+
+        var patch = {
+          activeCharacters: nextChars,
+          isPlaying: false
+        };
+
+        // If tracking a single character, jump straight to their first active step if current step isn't theirs
+        if (val !== "all") {
+          var curObj = self._getCurrentContainerObj(st);
+          var curEv = (curObj && curObj.events) ? curObj.events[st.activeStep] : null;
+          if (!self._eventMatchesCharacters(curEv, nextChars)) {
+            var curNum = st.timelineMode === "narrative" ? st.activeBook : st.activeChronoPhase;
+            var match = self._findMatchingContainer(st, curNum, 1, nextChars)
+                     || self._findMatchingContainer(st, 1, 1, nextChars);
+            if (match) {
+              if (st.timelineMode === "narrative") patch.activeBook = match.num;
+              else patch.activeChronoPhase = match.num;
+              patch.activeStep = match.stepIdx;
+            }
+          }
+          if (st.filterScope === "all") {
+            patch.filterScope = "cumulative";
+          }
+          window.OdysseyAtlas.showToast("Tracking " + (val === "Suitors" ? "Suitors & Hermes" : val) + " only");
+        } else {
+          window.OdysseyAtlas.showToast("Showing all travelers");
+        }
+
+        self.state.update(patch);
+      });
+    }
 
     // Mode Buttons
     var modeBtns = this.container.querySelectorAll("[data-mode-btn]");
@@ -93,12 +206,19 @@
         var m = e.currentTarget.getAttribute("data-mode-btn");
         var st = self.state.get();
         var nextScope = st.filterScope === "all" ? "cumulative" : st.filterScope;
-        self.state.update({
+        var nextSt = Object.assign({}, st, { timelineMode: m });
+        var firstMatch = self._findMatchingContainer(nextSt, 1, 1, st.activeCharacters);
+        var patch = {
           timelineMode: m,
           filterScope: nextScope,
-          activeStep: 0,
+          activeStep: firstMatch ? firstMatch.stepIdx : 0,
           isPlaying: false
-        });
+        };
+        if (firstMatch) {
+          if (m === "narrative") patch.activeBook = firstMatch.num;
+          else patch.activeChronoPhase = firstMatch.num;
+        }
+        self.state.update(patch);
       });
     }
 
@@ -134,7 +254,22 @@
       var st = self.state.get();
       var nextPlay = !st.isPlaying;
       var nextScope = (nextPlay && st.filterScope === "all") ? "cumulative" : st.filterScope;
-      self.state.update({ isPlaying: nextPlay, filterScope: nextScope }, { skipUrlSync: true });
+      var patch = { isPlaying: nextPlay, filterScope: nextScope };
+      if (nextPlay) {
+        var curObj = self._getCurrentContainerObj(st);
+        var curEv = (curObj && curObj.events) ? curObj.events[st.activeStep] : null;
+        if (!self._eventMatchesCharacters(curEv, st.activeCharacters)) {
+          var startNum = st.timelineMode === "narrative" ? st.activeBook : st.activeChronoPhase;
+          var match = self._findMatchingContainer(st, startNum, 1, st.activeCharacters)
+                   || self._findMatchingContainer(st, 1, 1, st.activeCharacters);
+          if (match) {
+            if (st.timelineMode === "narrative") patch.activeBook = match.num;
+            else patch.activeChronoPhase = match.num;
+            patch.activeStep = match.stepIdx;
+          }
+        }
+      }
+      self.state.update(patch, { skipUrlSync: true });
     });
     document.getElementById("tl-btn-speed").addEventListener("click", function () {
       var st = self.state.get();
@@ -144,6 +279,21 @@
     document.getElementById("tl-cb-autofocus").addEventListener("change", function (e) {
       self.state.update({ autoFocusCamera: e.target.checked }, { skipUrlSync: true });
     });
+
+    var collapseBtn = document.getElementById("tl-btn-collapse");
+    if (collapseBtn) {
+      collapseBtn.addEventListener("click", function () {
+        self._isCollapsed = !self._isCollapsed;
+        self.container.classList.toggle("collapsed", self._isCollapsed);
+        collapseBtn.innerHTML = self._isCollapsed ? "&#9652; Timeline" : "&#9662; Hide";
+        collapseBtn.setAttribute("aria-expanded", self._isCollapsed ? "false" : "true");
+        if (self.mapView && self.mapView.engine) {
+          setTimeout(function () {
+            self.mapView.engine._updateViewTransform();
+          }, 220);
+        }
+      });
+    }
   };
 
   TimelineBar.prototype._bindKeyboard = function () {
@@ -153,11 +303,10 @@
       if (tag === "input" || tag === "textarea" || tag === "select") return;
 
       if (e.code === "Space") {
+        if (tag === "summary" || tag === "button" || tag === "a") return;
         e.preventDefault();
-        var st = self.state.get();
-        var nextPlay = !st.isPlaying;
-        var nextScope = (nextPlay && st.filterScope === "all") ? "cumulative" : st.filterScope;
-        self.state.update({ isPlaying: nextPlay, filterScope: nextScope }, { skipUrlSync: true });
+        var playBtn = document.getElementById("tl-btn-play");
+        if (playBtn) playBtn.click();
       } else if (e.key === "ArrowRight") {
         e.preventDefault();
         self.stepSub(1, false);
@@ -171,54 +320,44 @@
   TimelineBar.prototype.stepMajor = function (delta) {
     var st = this.state.get();
     var nextScope = st.filterScope === "all" ? "cumulative" : st.filterScope;
-    if (st.timelineMode === "narrative") {
-      var nb = Math.max(1, Math.min(24, st.activeBook + delta));
-      this.state.update({ activeBook: nb, activeStep: 0, filterScope: nextScope });
-    } else {
-      var np = Math.max(1, Math.min(7, st.activeChronoPhase + delta));
-      this.state.update({ activeChronoPhase: np, activeStep: 0, filterScope: nextScope });
+    var curNum = st.timelineMode === "narrative" ? st.activeBook : st.activeChronoPhase;
+    var match = this._findMatchingContainer(st, curNum + delta, delta, st.activeCharacters);
+    if (match) {
+      var patch = { activeStep: match.stepIdx, filterScope: nextScope };
+      if (st.timelineMode === "narrative") patch.activeBook = match.num;
+      else patch.activeChronoPhase = match.num;
+      this.state.update(patch);
     }
   };
 
   TimelineBar.prototype.stepSub = function (delta, fromAutoPlay) {
     var st = this.state.get();
-    var nextScope = st.filterScope === "all" ? "cumulative" : st.filterScope;
+    var wasAllScope = (st.filterScope === "all");
+    var nextScope = wasAllScope ? "cumulative" : st.filterScope;
     var curObj = this._getCurrentContainerObj(st);
-    var evs = (curObj && curObj.events) ? curObj.events : [];
-    var nextStep = st.activeStep + delta;
 
-    if (nextStep >= 0 && nextStep < evs.length) {
-      this.state.update({ activeStep: nextStep, filterScope: nextScope }, { skipUrlSync: fromAutoPlay });
+    // If starting from Full Map overview with Next (>), activate Step 1 instead of skipping it
+    var searchStart = (wasAllScope && delta > 0) ? st.activeStep : (st.activeStep + delta);
+    var nextMatchingIdx = this._findMatchingStepIndex(curObj, st.activeCharacters, searchStart, delta);
+    if (nextMatchingIdx >= 0) {
+      this.state.update({ activeStep: nextMatchingIdx, filterScope: nextScope }, { skipUrlSync: fromAutoPlay });
       return;
     }
 
-    // Roll over to next or previous Book / Phase
-    if (delta > 0) {
-      if (st.timelineMode === "narrative") {
-        if (st.activeBook < 24) {
-          this.state.update({ activeBook: st.activeBook + 1, activeStep: 0, filterScope: nextScope }, { skipUrlSync: fromAutoPlay });
-        } else if (fromAutoPlay) {
-          this.state.update({ isPlaying: false }, { skipUrlSync: true });
-          window.OdysseyAtlas.showToast("Completed Narrative Journey (Books 1–24)");
-        }
-      } else {
-        if (st.activeChronoPhase < 7) {
-          this.state.update({ activeChronoPhase: st.activeChronoPhase + 1, activeStep: 0, filterScope: nextScope }, { skipUrlSync: fromAutoPlay });
-        } else if (fromAutoPlay) {
-          this.state.update({ isPlaying: false }, { skipUrlSync: true });
-          window.OdysseyAtlas.showToast("Completed Chronological Journey (Phases 1–7)");
-        }
-      }
-    } else if (delta < 0) {
-      if (st.timelineMode === "narrative" && st.activeBook > 1) {
-        var prevB = this.data.bookByNumber[st.activeBook - 1];
-        var lastIdx = (prevB && prevB.events && prevB.events.length) ? (prevB.events.length - 1) : 0;
-        this.state.update({ activeBook: st.activeBook - 1, activeStep: lastIdx, filterScope: nextScope });
-      } else if (st.timelineMode === "chronological" && st.activeChronoPhase > 1) {
-        var prevP = this.data.phaseByNumber[st.activeChronoPhase - 1];
-        var lastPIdx = (prevP && prevP.events && prevP.events.length) ? (prevP.events.length - 1) : 0;
-        this.state.update({ activeChronoPhase: st.activeChronoPhase - 1, activeStep: lastPIdx, filterScope: nextScope });
-      }
+    // Otherwise roll over to the next/previous Book or Phase that has a matching event
+    var curNum = st.timelineMode === "narrative" ? st.activeBook : st.activeChronoPhase;
+    var nextContainer = this._findMatchingContainer(st, curNum + delta, delta, st.activeCharacters);
+    if (nextContainer) {
+      var patch = { activeStep: nextContainer.stepIdx, filterScope: nextScope };
+      if (st.timelineMode === "narrative") patch.activeBook = nextContainer.num;
+      else patch.activeChronoPhase = nextContainer.num;
+      this.state.update(patch, { skipUrlSync: fromAutoPlay });
+    } else if (delta > 0 && fromAutoPlay) {
+      this.state.update({ isPlaying: false }, { skipUrlSync: true });
+      var who = (st.activeCharacters && st.activeCharacters.length === 1)
+        ? (st.activeCharacters[0] === "Suitors" ? "Suitors & Hermes" : st.activeCharacters[0]) + "'s"
+        : (st.timelineMode === "narrative" ? "Narrative" : "Chronological");
+      window.OdysseyAtlas.showToast("Completed " + who + " Journey");
     }
   };
 
@@ -259,6 +398,29 @@
     var afCb = document.getElementById("tl-cb-autofocus");
     if (afCb) afCb.checked = !!st.autoFocusCamera;
 
+    // Sync Follow Traveler Dropdown with activeCharacters
+    var travelerSel = document.getElementById("tl-select-traveler");
+    if (travelerSel) {
+      var customOpt = travelerSel.querySelector('option[value="custom"]');
+      var chars = st.activeCharacters || [];
+      if (chars.length >= 4) {
+        if (customOpt) customOpt.remove();
+        travelerSel.value = "all";
+      } else if (chars.length === 1 && ["Odysseus", "Telemachus", "Menelaus", "Suitors"].indexOf(chars[0]) >= 0) {
+        if (customOpt) customOpt.remove();
+        travelerSel.value = chars[0];
+      } else {
+        if (!customOpt) {
+          customOpt = document.createElement("option");
+          customOpt.value = "custom";
+          travelerSel.appendChild(customOpt);
+        }
+        customOpt.textContent = chars.length === 0 ? "None Selected" : ("Custom (" + chars.length + ")");
+        travelerSel.value = "custom";
+      }
+      travelerSel.classList.toggle("is-solo", chars.length === 1);
+    }
+
     // 2. Story Banner
     var bannerEl = document.getElementById("timeline-story-banner");
     var curObj = this._getCurrentContainerObj(st);
@@ -285,18 +447,18 @@
           );
         }
 
-        // Check if active character filter excludes all characters in this Book/Phase
-        var activeCharsInObj = curObj.activeCharacters || [];
-        var hasCharOverlap = activeCharsInObj.some(function (c) { return st.activeCharacters.indexOf(c) >= 0; });
-        if (!hasCharOverlap && activeCharsInObj.length > 0) {
-          var missingChar = activeCharsInObj[0];
+        // Check if active character filter has any matching events in this Book/Phase
+        var hasEventMatch = this._findMatchingStepIndex(curObj, st.activeCharacters, 0, 1) >= 0;
+        if (!hasEventMatch && evs.length > 0) {
+          var firstEvChar = evs[0].character || (curObj.activeCharacters && curObj.activeCharacters[0]) || "Odysseus";
           bannerParts.push(
-            '<button type="button" class="flashback-frame-pill" id="btn-enable-missing-char">' +
-            'Selected travelers absent here — [Enable ' + missingChar + ']' +
+            '<button type="button" class="flashback-frame-pill" id="btn-enable-missing-char" data-enable-char="' + firstEvChar + '">' +
+            'Selected traveler(s) have no stops here — [Enable ' + firstEvChar + ']' +
             '</button>'
           );
         } else {
-          var descText = activeEv ? activeEv.summary : curObj.summary;
+          var matchingActiveEv = (activeEv && this._eventMatchesCharacters(activeEv, st.activeCharacters)) ? activeEv : null;
+          var descText = matchingActiveEv ? matchingActiveEv.summary : curObj.summary;
           bannerParts.push('<span class="story-banner-desc">' + descText + '</span>');
         }
       }
@@ -309,22 +471,35 @@
         });
       }
       var enableCharBtn = document.getElementById("btn-enable-missing-char");
-      if (enableCharBtn && curObj.activeCharacters && curObj.activeCharacters.length) {
+      if (enableCharBtn) {
         enableCharBtn.addEventListener("click", function () {
-          self.state.toggleCharacter(curObj.activeCharacters[0], true);
+          var targetChar = enableCharBtn.getAttribute("data-enable-char") || "Odysseus";
+          self.state.toggleCharacter(targetChar, true);
         });
       }
     }
 
-    // 3. Tier 2 — Sub-Step Episode Strip
+    // 3. Tier 2 — Sub-Step Episode Strip (filtered to active travelers)
     var stripEl = document.getElementById("timeline-substep-strip");
     if (stripEl && curObj) {
-      stripEl.innerHTML = evs.map(function (ev, idx) {
-        var isAct = (st.filterScope !== "all" && idx === st.activeStep);
-        return '<button type="button" class="substep-chip' + (isAct ? " active" : "") + '" data-substep-idx="' + idx + '" title="' + (ev.summary || "").replace(/"/g, "&quot;") + '">' +
-               (idx + 1) + ". " + ev.label +
-               '</button>';
-      }).join("");
+      var visibleNum = 0;
+      var stripHtml = [];
+      for (var ei = 0; ei < evs.length; ei++) {
+        var ev = evs[ei];
+        if (!this._eventMatchesCharacters(ev, st.activeCharacters)) continue;
+        visibleNum++;
+        var isAct = (st.filterScope !== "all" && ei === st.activeStep);
+        stripHtml.push(
+          '<button type="button" class="substep-chip' + (isAct ? " active" : "") + '" data-substep-idx="' + ei + '" title="' + (ev.summary || "").replace(/"/g, "&quot;") + '">' +
+          visibleNum + ". " + ev.label +
+          '</button>'
+        );
+      }
+      if (stripHtml.length === 0) {
+        stripEl.innerHTML = '<span class="substep-empty-note">No stops for the selected traveler(s) in this ' + (st.timelineMode === "narrative" ? "book" : "phase") + '.</span>';
+      } else {
+        stripEl.innerHTML = stripHtml.join("");
+      }
 
       var chips = stripEl.querySelectorAll("[data-substep-idx]");
       for (var c = 0; c < chips.length; c++) {
@@ -354,19 +529,37 @@
 
     if (st.timelineMode === "narrative") {
       trackEl.classList.remove("chrono-mode");
+      trackEl.classList.add("arc-grouped-mode");
       var books = this.data.timeline.narrativeBooks || [];
-      trackEl.innerHTML = books.map(function (bObj) {
-        var bNum = bObj.book;
-        var cls = "scrubber-cell";
-        if (bNum === 4 || (bNum >= 9 && bNum <= 12)) cls += " is-flashback-book";
-        if (st.filterScope !== "all") {
-          if (bNum === st.activeBook) cls += " active";
-          else if (st.filterScope === "cumulative" && bNum < st.activeBook) cls += " cumulative-visited";
-        }
-        var hasChar = (bObj.activeCharacters || []).some(function (ch) { return st.activeCharacters.indexOf(ch) >= 0; });
-        if (!hasChar) cls += " char-dimmed";
+      var bookMap = {};
+      for (var bi = 0; bi < books.length; bi++) {
+        bookMap[books[bi].book] = books[bi];
+      }
 
-        return '<div class="' + cls + '" data-book-cell="' + bNum + '" title="Book ' + bNum + ': ' + bObj.title.replace(/"/g, "&quot;") + '">Bk ' + bNum + '</div>';
+      trackEl.innerHTML = HOMERIC_ARCS.map(function (arc) {
+        var cellsHtml = [];
+        for (var bNum = arc.start; bNum <= arc.end; bNum++) {
+          var bObj = bookMap[bNum];
+          if (!bObj) continue;
+          var cls = "scrubber-cell";
+          if (bNum === 4 || (bNum >= 9 && bNum <= 12)) cls += " is-flashback-book";
+          if (st.filterScope !== "all") {
+            if (bNum === st.activeBook) cls += " active";
+            else if (st.filterScope === "cumulative" && bNum < st.activeBook) cls += " cumulative-visited";
+          }
+          var hasChar = self._findMatchingStepIndex(bObj, st.activeCharacters, 0, 1) >= 0;
+          if (!hasChar) cls += " char-dimmed";
+
+          cellsHtml.push(
+            '<div class="' + cls + '" data-book-cell="' + bNum + '" title="Book ' + bNum + ': ' + bObj.title.replace(/"/g, "&quot;") + '">' + bNum + '</div>'
+          );
+        }
+        return [
+          '<div class="scrubber-arc-group' + (arc.isFlashback ? ' is-flashback-arc' : '') + '">',
+          '  <div class="scrubber-arc-label">' + arc.label + '</div>',
+          '  <div class="scrubber-arc-cells">' + cellsHtml.join("") + '</div>',
+          '</div>'
+        ].join("");
       }).join("");
 
       var bCells = trackEl.querySelectorAll("[data-book-cell]");
@@ -374,10 +567,13 @@
         bCells[bc].addEventListener("click", function (e) {
           var bNum = parseInt(e.currentTarget.getAttribute("data-book-cell"), 10);
           var nextScope = st.filterScope === "all" ? "cumulative" : st.filterScope;
-          self.state.update({ activeBook: bNum, activeStep: 0, filterScope: nextScope, isPlaying: false });
+          var targetBook = self.data.bookByNumber[bNum];
+          var firstIdx = self._findMatchingStepIndex(targetBook, st.activeCharacters, 0, 1);
+          self.state.update({ activeBook: bNum, activeStep: firstIdx >= 0 ? firstIdx : 0, filterScope: nextScope, isPlaying: false });
         });
       }
     } else {
+      trackEl.classList.remove("arc-grouped-mode");
       trackEl.classList.add("chrono-mode");
       var phases = this.data.timeline.chronologicalPhases || [];
       trackEl.innerHTML = phases.map(function (pObj) {
@@ -387,7 +583,7 @@
           if (pNum === st.activeChronoPhase) cls += " active";
           else if (st.filterScope === "cumulative" && pNum < st.activeChronoPhase) cls += " cumulative-visited";
         }
-        var hasChar = (pObj.activeCharacters || []).some(function (ch) { return st.activeCharacters.indexOf(ch) >= 0; });
+        var hasChar = self._findMatchingStepIndex(pObj, st.activeCharacters, 0, 1) >= 0;
         if (!hasChar) cls += " char-dimmed";
 
         var shortLbl = SHORT_PHASE_LABELS[pNum] || ("Phase " + pNum);
@@ -403,7 +599,9 @@
         pCells[pc].addEventListener("click", function (e) {
           var pNum = parseInt(e.currentTarget.getAttribute("data-phase-cell"), 10);
           var nextScope = st.filterScope === "all" ? "cumulative" : st.filterScope;
-          self.state.update({ activeChronoPhase: pNum, activeStep: 0, filterScope: nextScope, isPlaying: false });
+          var targetPhase = self.data.phaseByNumber[pNum];
+          var firstIdx = self._findMatchingStepIndex(targetPhase, st.activeCharacters, 0, 1);
+          self.state.update({ activeChronoPhase: pNum, activeStep: firstIdx >= 0 ? firstIdx : 0, filterScope: nextScope, isPlaying: false });
         });
       }
     }

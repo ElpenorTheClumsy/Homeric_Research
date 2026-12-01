@@ -256,6 +256,70 @@ html, body {
   display: none !important;
 }
 
+/* Custom Parchment & Dark Bronze Scrollbars */
+.panel-scroll-body,
+.detail-drawer-content,
+.passage-box,
+.search-results-dropdown,
+.drawer-art-thumbs {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(140, 109, 70, 0.55) rgba(223, 208, 174, 0.35);
+}
+
+.panel-scroll-body::-webkit-scrollbar,
+.detail-drawer-content::-webkit-scrollbar,
+.passage-box::-webkit-scrollbar,
+.search-results-dropdown::-webkit-scrollbar,
+.drawer-art-thumbs::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.panel-scroll-body::-webkit-scrollbar-track,
+.detail-drawer-content::-webkit-scrollbar-track,
+.passage-box::-webkit-scrollbar-track,
+.search-results-dropdown::-webkit-scrollbar-track,
+.drawer-art-thumbs::-webkit-scrollbar-track {
+  background: rgba(223, 208, 174, 0.35);
+  border-radius: 4px;
+}
+
+.panel-scroll-body::-webkit-scrollbar-thumb,
+.detail-drawer-content::-webkit-scrollbar-thumb,
+.passage-box::-webkit-scrollbar-thumb,
+.search-results-dropdown::-webkit-scrollbar-thumb,
+.drawer-art-thumbs::-webkit-scrollbar-thumb {
+  background: rgba(140, 109, 70, 0.52);
+  border-radius: 4px;
+}
+
+.panel-scroll-body::-webkit-scrollbar-thumb:hover,
+.detail-drawer-content::-webkit-scrollbar-thumb:hover,
+.passage-box::-webkit-scrollbar-thumb:hover,
+.search-results-dropdown::-webkit-scrollbar-thumb:hover,
+.drawer-art-thumbs::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 109, 70, 0.8);
+}
+
+.substep-strip {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(184, 139, 74, 0.5) rgba(255, 255, 255, 0.06);
+}
+
+.substep-strip::-webkit-scrollbar {
+  height: 5px;
+}
+
+.substep-strip::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+.substep-strip::-webkit-scrollbar-thumb {
+  background: rgba(184, 139, 74, 0.5);
+  border-radius: 3px;
+}
+
 /* Toast Notification */
 .atlas-toast {
   position: absolute;
@@ -274,6 +338,33 @@ html, body {
   pointer-events: none;
 }
 
+.help-trigger-btn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.mobile-region-select {
+  display: none;
+  background: rgba(246, 237, 217, 0.12);
+  color: #f8eedb;
+  border: 1px solid rgba(184, 139, 74, 0.45);
+  border-radius: 5px;
+  padding: 4px 7px;
+  font-size: 11.5px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+.mobile-region-select option {
+  background: #221810;
+  color: #f6edd9;
+}
+
 @media (max-width: 1150px) {
   .atlas-subtitle, .jumps-label {
     display: none;
@@ -286,5 +377,8 @@ html, body {
 @media (max-width: 860px) {
   .camera-jumps {
     display: none;
+  }
+  .mobile-region-select {
+    display: inline-block;
   }
 }
